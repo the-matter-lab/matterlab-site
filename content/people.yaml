@@ -5,8 +5,16 @@
 title: People
 intro: |-
   The Matter lab is a diverse and multidisciplinary group of researchers of different career stages and disciplines.
-
-  See our full constellation of alumni at [Matter.world](https://matterlab.world/)!
+# The lab's wider communities, shown as pills under the intro (text = the tooltip). Add or reorder entries here.
+networks:
+  - id: world
+    title: Matter Lab World
+    text: The full constellation of Matter Lab alumni and friends, around the world.
+    url: https://matterlab.world/
+  - id: latam
+    title: LATAM Community
+    text: Latin American researchers in theoretical and computational chemistry and AI.
+    url: https://latam.matterlab.world/
 groups:
   - id: principal-investigators
     title: Principal Investigators

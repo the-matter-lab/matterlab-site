@@ -48,6 +48,7 @@ export interface People {
   intro?: string;
   introHtml?: string;
   groups: PeopleGroup[];
+  networks?: { id: string; title: string; text: string; url: string }[];
   alumni: { title: string; categories: { title: string; people: (string | { name: string; url: string })[] }[] };
 }
 export interface Publication {

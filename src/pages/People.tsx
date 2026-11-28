@@ -2,6 +2,7 @@ import { people, type Person } from '../content';
 import PageHero from '../components/PageHero';
 import SmartLink from '../components/SmartLink';
 import Markdown from '../components/Markdown';
+import Networks from '../components/Networks';
 
 const ACCENTS = ['var(--blue)', 'var(--blue)', 'var(--green)', 'var(--blue)'];
 
@@ -61,6 +62,7 @@ export default function PeoplePage() {
     <>
       <PageHero title={people.title} light>
         {people.introHtml && <Markdown html={people.introHtml} className="page-intro" />}
+        <Networks />
         <nav className="jump-links" aria-label="Sections">
           {people.groups.map((g) => (
             <a key={g.id} href={`#${g.id}`} className="btn btn-small btn-green">
