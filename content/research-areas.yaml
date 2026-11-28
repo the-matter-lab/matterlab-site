@@ -6,30 +6,30 @@
 - id: quantum-computing
   title: Quantum Computing
   label: quantum computing
-  color: "#02ceff"
+  color: "#9ED8DC"
   icon: /images/areas/quantum.svg
   page: quantum-computing
 - id: energy-and-functional-materials
   title: Energy & Functional Materials
   label: energy & functional materials
-  color: "#ff3f3c"
+  color: "#CDB4E8"
   icon: /images/areas/energy.svg
   page: energy-and-functional-materials
 - id: ai-for-discovery-and-self-driving-labs
   title: AI for Discovery & Self-Driving Labs
   label: ai for discovery & self-driving labs
-  color: "#ffeb00"
+  color: "#F2E0A0"
   icon: /images/areas/ai.svg
   page: ai-for-discovery-and-self-driving-labs
 - id: electronic-structure-methods
   title: Electronic Structure Methods
   label: electronic structure methods
-  color: "#12f98b"
+  color: "#EB83A7"
   icon: /images/areas/electronic.svg
   page: electronic-structure-methods
 - id: biophysics-molecular-computers-and-other-topics
   title: Biophysics, Molecular Computers & Other Topics
   label: biophysics, molecular computers & other topics
-  color: "#ff4a96"
+  color: "#9FD3B8"
   icon: /images/areas/biophysics.svg
   page: biophysics-molecular-computers-and-other-topics

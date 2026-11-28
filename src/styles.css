@@ -8,19 +8,21 @@
 }
 
 :root {
+  /* Soft palette (28 Nov 2026): the dark green base with rose, aqua, butter, lavender and sage.
+     The variable names are historical: --green is the main accent (rose), --blue aqua, --yellow butter, --red lavender, --pink sage. */
   --dark-green: #192b28;
   --dark-green-2: #22393a;
   --card: #243d39;
-  --green: #12f98b;
-  --blue: #02ceff;
-  --yellow: #ffeb00;
-  --red: #ff3f3c;
-  --pink: #ff4a96;
-  --link-pink: #e30060;
-  --gray: #f2f2f2;
-  --mid-gray: #e2e2e2;
-  --text-dark: #13201e;
-  --muted-dark: #4a5a57;
+  --green: #EB83A7;
+  --blue: #9ED8DC;
+  --yellow: #F2E0A0;
+  --red: #CDB4E8;
+  --pink: #9FD3B8;
+  --link-pink: #b4396d;
+  --gray: #f3f4f8;
+  --mid-gray: #e1e4ec;
+  --text-dark: #1f2433;
+  --muted-dark: #646b7d;
   --muted-light: #a9bbb7;
   --white: #fff;
 
