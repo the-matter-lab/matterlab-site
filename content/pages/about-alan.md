@@ -17,7 +17,7 @@ buttons:
 
 **Co-founder,** [**Kebotix, Inc**](https://www.kebotix.com/)**.**
 
-**Co-founder, Zapata AI.**
+**Co-founder, [Zapata Quantum](https://www.zapataquantum.com/) (formerly Zapata AI).**
 
 **Co-founder,** [**Intrepid Labs**](https://intrepidlabs.tech/)**.**
 
@@ -33,7 +33,7 @@ Alán conducts research in the interfaces of quantum information, machine learni
 
 Among other recognitions, he received the Google Focused Award for Quantum Computing, the Sloan Research Fellowship, and the Camille and Henry Dreyfus Teacher-Scholar Award. He was the Winner of the [Heinrich Emanuel Merck Award](https://www.emdgroup.com/en/research/grants-and-awards/heinrich-emanuel-merck-award.html) for Innovations in the Computational Sciences in 2025. Alán was selected as one of the best innovators under the age of 35 by the MIT Technology Review and received the Early Career Award in Theoretical Chemistry from the [American Chemical Society](https://phys-acs.org/all-winners/).  He is an elected Distinguished fellow of the [International Engineering and Technology Institute](https://www.ieti.net/news/detail.aspx?id=507) (class of 2026) and an elected fellow of the [Royal Society of Canada](https://rsc-src.ca/sites/default/files/25_New%20Members_EN-combined.pdf) (class of 2025), the American Physical Society, and the American Association for the Advancement of Science (AAAS). Alán appeared as one of the top 100 most powerful Canadians in 2024 by [Maclean’s](https://macleans.ca/society/the-power-list-2024/) Magazine under the [AI Category](https://macleans.ca/society/the-power-list-ai).
 
-Alán is editor-in-chief of the journal [Digital Discovery](https://www.rsc.org/journals-books-databases/about-journals/digital-discovery/), as well as co-founder of Zapata AI, [Kebotix](https://www.kebotix.com/), [Intrepid Labs](https://intrepidlabs.tech/), and [Axiomatic AI](https://www.axiomatic-ai.com/).
+Alán is editor-in-chief of the journal [Digital Discovery](https://www.rsc.org/journals-books-databases/about-journals/digital-discovery/), as well as co-founder of [Zapata Quantum](https://www.zapataquantum.com/) (formerly Zapata AI), [Kebotix](https://www.kebotix.com/), [Intrepid Labs](https://intrepidlabs.tech/), and [Axiomatic AI](https://www.axiomatic-ai.com/).
 
 See also [**Alán's profile at the Discover Research Portal**](https://discover.research.utoronto.ca/3663-alan-aspuruguzik) at the University of Toronto for current media, research, and awards.
 
