@@ -1409,9 +1409,10 @@ button {
 /* ==========================================================================
    Text pages: a portrait with the person's titles beside it (About Alán)
    ========================================================================== */
-.profile-head { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(20px, 4vw, 44px); align-items: center; margin: 0 0 28px; }
+.profile-head { display: grid; grid-template-columns: 210px 1fr; gap: 28px; align-items: center; margin: 0 0 28px; }
 .profile-head > p { margin: 0; }
 .profile-head img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
-.profile-titles p { margin: 0 0 10px; }
-.profile-titles p:first-child { font-size: 1.35em; margin-bottom: 14px; }
-@media (max-width: 700px) { .profile-head { grid-template-columns: 1fr; } }
+.profile-titles p { margin: 0 0 3px; line-height: 1.4; font-size: 14.5px; white-space: nowrap; }
+.profile-titles p:first-child { font-size: 22px; margin-bottom: 8px; }
+@media (max-width: 900px) { .profile-titles p { white-space: normal; } }
+@media (max-width: 600px) { .profile-head { grid-template-columns: 1fr; } .profile-head img { max-width: 260px; } }

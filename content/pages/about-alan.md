@@ -13,19 +13,19 @@ buttons:
 
 **Alán Aspuru-Guzik**
 
-**Department of Chemistry and Department of Computer Science, University of Toronto**
+Department of Chemistry and Department of Computer Science, University of Toronto
 
-**CIFAR AI Chair, Vector Institute for Artificial Intelligence**
+CIFAR AI Chair, Vector Institute for Artificial Intelligence
 
-**Director, Acceleration Consortium (**[**accelerationconsortium.ai**](http://accelerationconsortium.ai/)**)**
+Director, Acceleration Consortium ([accelerationconsortium.ai](http://accelerationconsortium.ai/))
 
-**Co-founder,** [**Kebotix, Inc**](https://www.kebotix.com/)**.**
+Co-founder, [Kebotix, Inc](https://www.kebotix.com/).
 
-**Co-founder, [Zapata Quantum](https://www.zapataquantum.com/) (formerly Zapata AI).**
+Co-founder, [Zapata Quantum](https://www.zapataquantum.com/) (formerly Zapata AI).
 
-**Co-founder,** [**Intrepid Labs**](https://intrepidlabs.tech/)**.**
+Co-founder, [Intrepid Labs](https://intrepidlabs.tech/).
 
-**Co-founder,** [**Axiomatic AI**](https://www.axiomatic-ai.com/)**.**
+Co-founder, [Axiomatic AI](https://www.axiomatic-ai.com/).
 
 </div>
 
