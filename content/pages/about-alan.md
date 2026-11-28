@@ -5,7 +5,11 @@ buttons:
     url: /basic-content-page/biography
 ---
 
-![](/images/pages/5ea89c6840aa7e7f29fcb1c6_alan-colorful-crop2-8bac87.png)
+<div class="profile-head">
+
+![Alán Aspuru-Guzik](/images/pages/5ea89c6840aa7e7f29fcb1c6_alan-colorful-crop2-8bac87.png)
+
+<div class="profile-titles">
 
 **Alán Aspuru-Guzik**
 
@@ -22,6 +26,10 @@ buttons:
 **Co-founder,** [**Intrepid Labs**](https://intrepidlabs.tech/)**.**
 
 **Co-founder,** [**Axiomatic AI**](https://www.axiomatic-ai.com/)**.**
+
+</div>
+
+</div>
 
 **Biography**:
 
