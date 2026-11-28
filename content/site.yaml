@@ -8,8 +8,6 @@ url: https://www.matter.toronto.edu
 nav:
   - label: About Alán
     url: /basic-content-page/about-alan
-  - label: Contact Alán
-    url: /basic-content-page/contact-alan
   - label: About Varinia
     url: https://bernales.org
   - label: People
@@ -47,7 +45,7 @@ footer:
     - Toronto, ON, M5S 3H6
   button:
     label: How to contact Alán
-    url: /basic-content-page/contact-alan
+    url: /basic-content-page/about-alan
   social:
     - label: Bluesky
       url: https://bsky.app/profile/thematterlab.bsky.social
