@@ -1433,6 +1433,13 @@ button {
 .gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); display: block; }
 .gallery .g-big { grid-column: span 2; grid-row: span 2; }
 .gallery .g-tall { grid-row: span 2; }
+/* Group Photos page: each photo large, newest first, with its year and place underneath */
+.group-photos { display: grid; gap: 36px; margin: 0 0 40px; }
+.group-photos figure { margin: 0; }
+.group-photos img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+.hero-photos-link { position: absolute; right: 0; top: 100%; margin-top: 10px; font-size: 14px; z-index: 2; }
+.hero-photos-link a { color: var(--white); text-decoration: underline; text-decoration-color: var(--green); text-underline-offset: 4px; }
+.group-photos figcaption { margin-top: 10px; font-size: 15px; color: var(--muted-dark); text-align: center; }
 .gallery .g-right { object-position: 78% 40%; }
 @media (max-width: 700px) { .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 140px; } }
 /* Gallery alternatives: masonry (photos keep their shape) and an even grid (same-size tiles) */

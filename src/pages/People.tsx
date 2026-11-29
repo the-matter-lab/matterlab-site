@@ -72,6 +72,9 @@ export default function PeoplePage() {
           <a href="#alumni" className="btn btn-small btn-green">
             {people.alumni.title}
           </a>
+          <SmartLink to="/basic-content-page/group-photos" className="btn btn-small btn-green">
+            Group Photos
+          </SmartLink>
         </nav>
       </PageHero>
 

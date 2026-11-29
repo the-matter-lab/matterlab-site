@@ -12,6 +12,11 @@ nav:
     url: /basic-content-page/about-varinia
   - label: People
     url: /people
+    children:
+      - label: Members
+        url: /people
+      - label: Group Photos
+        url: /basic-content-page/group-photos
   - label: Research
     url: /basic-content-page/research
     children:
