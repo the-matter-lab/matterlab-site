@@ -1432,3 +1432,8 @@ button {
     -webkit-hyphens: auto;
   }
 }
+
+/* ==========================================================================
+   Publications: the round badge of a paper's research area
+   ========================================================================== */
+.pub-badge { display: block; width: 72px; height: 72px; }
