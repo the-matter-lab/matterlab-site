@@ -1403,10 +1403,8 @@ button {
    ========================================================================== */
 .net { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 22px 0 26px; max-width: 900px; }
 .net-kicker { font-family: var(--display); letter-spacing: 0.04em; text-transform: uppercase; font-size: 15px; color: var(--dark-green); margin: 0 6px 0 0; }
-.net-pill { display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--c); color: var(--text-dark); font-weight: 600; font-size: 15px; background: var(--white); text-decoration: none; transition: background 0.15s ease; }
-.net-pill:hover { background: var(--c); }
-.net-world { --c: var(--pink); }
-.net-latam { --c: var(--blue); }
+.net-pill { display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--pink); color: var(--text-dark); font-weight: 600; font-size: 15px; background: var(--pink); text-decoration: none; transition: filter 0.15s ease, transform 0.15s ease; }
+.net-pill:hover { filter: brightness(0.94); transform: translateY(-1px); }
 
 /* ==========================================================================
    Text pages: a portrait with the person's titles beside it (About Alán)
