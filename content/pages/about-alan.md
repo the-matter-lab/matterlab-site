@@ -29,6 +29,9 @@ Co-founder, [Axiomatic AI](https://www.axiomatic-ai.com/).
 </div>
 
 <div class="profile-links">
+<a class="btn btn-small btn-accent" href="https://www.matterlab.world" target="_blank" rel="noreferrer">Matter Lab World</a>
+<a class="btn btn-small btn-accent" href="https://latam.matterlab.world" target="_blank" rel="noreferrer">LATAM Community</a>
+<a class="btn btn-small btn-accent" href="/basic-content-page/matter-lab-international-conference">Matter Lab International Conference</a>
 <a class="btn btn-small btn-accent" href="/basic-content-page/biography">Gallery</a>
 </div>
 
