@@ -56,7 +56,7 @@ export interface Publication {
   year: number;
   venue?: string;
   authors?: string;
-  badge?: string;
+  badge?: string | string[];
   area?: string;
   url?: string;
   scholar?: string;

@@ -1479,3 +1479,7 @@ button {
 .footer-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(100%, 470px); }
 .footer-buttons .btn { width: 100%; padding-left: 18px; padding-right: 18px; white-space: nowrap; font-size: 14.5px; }
 @media (max-width: 520px) { .footer-buttons { grid-template-columns: 1fr; } }
+
+/* Publications: two badges on one paper, stacked */
+.pub-badges { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; }
+.pub-badges.two .pub-badge { width: 60px; height: 60px; }
