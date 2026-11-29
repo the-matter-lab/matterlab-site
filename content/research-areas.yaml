@@ -28,7 +28,7 @@
 - id: electronic-structure-methods
   title: Electronic Structure Methods
   label: electronic structure methods
-  color: "#EB83A7"
+  color: "#F4B6CC"
   icon: /images/areas/electronic.svg
   badge: /images/badges/electronic.svg
   page: electronic-structure-methods

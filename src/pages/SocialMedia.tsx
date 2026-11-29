@@ -38,7 +38,7 @@ export default function SocialMedia() {
               'link-target': '_blank',
               'link-image': 'true',
               'load-more': 'true',
-              'custom-styles': '.border-slate-300 { border-color: #EB83A7; }',
+              'custom-styles': '.border-slate-300 { border-color: #F4B6CC; }',
             })}
             <noscript>
               <a href={`https://bsky.app/profile/${handle}`}>See our posts on Bluesky</a>
