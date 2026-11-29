@@ -84,6 +84,7 @@ export interface Page extends MarkdownDoc {
   buttons?: Link[];
   description?: string;
   band?: { title: string; anchor: string; image: string }[];
+  papers?: string[];
 }
 export interface NewsItem extends MarkdownDoc {
   date?: string;

@@ -2,7 +2,7 @@
 title: Quantum Computing
 ---
 
-![](/images/pages/qc_slide-1-67ba4e.png)
+![Quantum computing](/images/research/quantum.webp)
 
 Our group is one of the pioneering groups of quantum computing algorithm research. Alán began research at the interface of quantum computing and chemistry and materials since 2004.
 

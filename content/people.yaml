@@ -74,15 +74,30 @@ groups:
         photo: /images/people/63595ebc4015708ba668d473_jingbang-20liang-66e8ff.jpeg
         address:
           - "Office: LM 421E"
+      - name: Maga Gimeno
+        role: Laboratory Technician and Coordinator
+        email: magali.gimeno@utoronto.ca
+        photo: /images/people/maga-gimeno.jpg
+        address:
+          - "Office: LM 421E"
+      - name: Matthew Chow
+        role: System Administrator
       - name: Mukesh Dodain
         role: Research Group Coordinator
         email: aspuru.admin@utoronto.ca
         photo: /images/people/5f91bda10dbf76ecd37ba235_mukesh-20dodain_4-1-20-20mukesh-20d-8438c9.jpeg
         address:
           - "Office: SF 3305"
+      - name: Nancy Yang
+        role: Software Engineer
   - id: postdocs
     title: Postdocs
     members:
+      - name: Andrew Wang
+        areas:
+          - Self-driving labs
+          - Agents for science
+          - Computational chemistry
       - name: Felix Katzenburg
         email: felix.katzenburg@utoronto.ca
         photo: /images/people/people_image-9c1b77.jpeg
@@ -123,6 +138,9 @@ groups:
         links:
           - label: Google Scholar
             url: https://scholar.google.com/citations?hl=en&authuser=3&user=8_YttUQAAAAJ
+      - name: Rui (Sam) Zhang
+        areas:
+          - Self-driving labs
       - name: Seongmin Kim
         email: seongmin.kim@utoronto.ca
         photo: /images/people/people_image-fabc22.jpeg
@@ -186,6 +204,10 @@ groups:
             url: https://www.cs.toronto.edu/~aiweiyin/
           - label: LinkedIn
             url: https://www.linkedin.com/in/aiwei-yin/
+      - name: Alex Cross
+        areas:
+          - Quantum chemistry
+          - AI for science
       - name: Andreas Burger
         email: andreas.burger@mail.utoronto.ca
         photo: /images/people/672b96eaded1fa3a0e732e24_2ef880e9f3a14d02a9e7938fc936ccea_we-5bcb33.jpeg
@@ -222,6 +244,9 @@ groups:
         links:
           - label: LinkedIn
             url: https://www.linkedin.com/in/muhammad-ebad-noman-2851a9174/
+      - name: Fangshi Du
+        areas:
+          - AI for science
       - name: Haowei Lai
         email: harvey.lai@mail.utoronto.ca
         photo: /images/people/people_image-e98c58.jpeg
@@ -257,6 +282,9 @@ groups:
         links:
           - label: Personal Website
             url: https://lui.so
+      - name: Luka Mucko
+        areas:
+          - AI for science
       - name: Manav Ramprasad
         email: manav@cs.toronto.edu
         photo: /images/people/people_image-5fa6aa.jpeg
@@ -396,7 +424,6 @@ alumni:
         - Philipp Schleich
         - Ella Miray Rajaonson
         - Marta Skreta
-        - Andrew Wang
         - Gary Tom
         - Michael Lindner-D'Addario
         - Edwin Yu
