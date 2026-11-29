@@ -20,7 +20,7 @@ export default function PublicationItem({ pub }: { pub: Publication }) {
 
   return (
     <li className="pub" style={area ? { ['--c' as string]: area.color } : undefined}>
-      <div className="pub-media">{pub.image ? <img src={pub.image} alt="" loading="lazy" /> : area?.badge ? <span className="area-tile"><img className="pub-badge" src={area.badge} alt="" loading="lazy" /></span> : area ? <AreaIcon area={area} size={72} /> : <span className="area-tile" />}</div>
+      <div className="pub-media">{pub.image ? <img src={pub.image} alt="" loading="lazy" /> : (pub.badge ?? area?.badge) ? <span className="area-tile"><img className="pub-badge" src={pub.badge ?? area?.badge} alt="" loading="lazy" /></span> : area ? <AreaIcon area={area} size={72} /> : <span className="area-tile" />}</div>
       <div className="pub-body">
         <p className="pub-meta">
           <span className="pub-year">{pub.year}</span>
