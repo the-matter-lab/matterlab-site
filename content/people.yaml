@@ -80,12 +80,16 @@ groups:
         photo: /images/people/maga-gimeno.jpg
         address:
           - "Office: LM 421E"
+      - name: Matthew Chow
+        role: System Administrator
       - name: Mukesh Dodain
         role: Research Group Coordinator
         email: aspuru.admin@utoronto.ca
         photo: /images/people/5f91bda10dbf76ecd37ba235_mukesh-20dodain_4-1-20-20mukesh-20d-8438c9.jpeg
         address:
           - "Office: SF 3305"
+      - name: Nancy Yang
+        role: Software Engineer
   - id: postdocs
     title: Postdocs
     members:
