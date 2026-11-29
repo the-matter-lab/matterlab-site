@@ -69,6 +69,7 @@ export interface ResearchArea {
   label: string;
   color: string;
   icon: string;
+  badge?: string;
   page: string;
 }
 export interface MarkdownDoc {
