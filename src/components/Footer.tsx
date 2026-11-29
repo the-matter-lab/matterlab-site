@@ -16,11 +16,13 @@ export default function Footer() {
           ))}
         </address>
         <div className="footer-actions">
-          {f.button && (
-            <SmartLink to={f.button.url} className="btn btn-green">
-              {f.button.label}
-            </SmartLink>
-          )}
+          <div className="footer-buttons">
+            {[...(f.buttons ?? []), ...(f.button ? [f.button] : [])].map((b) => (
+              <SmartLink key={b.url} to={b.url} className="btn btn-green">
+                {b.label}
+              </SmartLink>
+            ))}
+          </div>
           {f.social?.length ? (
             <ul className="footer-social">
               {f.social.map((s) => (

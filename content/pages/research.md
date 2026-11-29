@@ -5,27 +5,21 @@ band:
   - title: Agents for science
     anchor: agents-for-science
     image: /images/research/agents.webp
-    tint: "#FBEBD8"
   - title: Drug discovery
     anchor: drug-discovery
     image: /images/research/drug-discovery.webp
-    tint: "#F6E9DC"
   - title: Electronic structure methods
     anchor: electronic-structure-methods
     image: /images/research/electronic.webp
-    tint: "#E4F1E8"
   - title: Energy & functional materials
     anchor: energy-and-functional-materials
     image: /images/research/energy.webp
-    tint: "#EEE7F6"
   - title: Quantum computing
     anchor: quantum-computing
     image: /images/research/quantum.webp
-    tint: "#DDF1F2"
   - title: Self-driving laboratories
     anchor: self-driving-labs
     image: /images/research/self-driving-labs.webp
-    tint: "#F6E4EB"
 ---
 
 <a id="agents-for-science"></a>

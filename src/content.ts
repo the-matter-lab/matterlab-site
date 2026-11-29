@@ -20,7 +20,7 @@ export interface Site {
   description: string;
   url: string;
   nav: NavItem[];
-  footer: { title: string; address: string[]; button?: Link; social?: Link[] };
+  footer: { title: string; address: string[]; button?: Link; buttons?: Link[]; social?: Link[] };
   social: { title: string; intro?: string; bluesky?: string };
 }
 export interface Home {
@@ -83,7 +83,7 @@ export interface Page extends MarkdownDoc {
   image?: string;
   buttons?: Link[];
   description?: string;
-  band?: { title: string; anchor: string; image: string; tint?: string }[];
+  band?: { title: string; anchor: string; image: string }[];
 }
 export interface NewsItem extends MarkdownDoc {
   date?: string;
