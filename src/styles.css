@@ -18,7 +18,7 @@
   --yellow: #F2E0A0;
   --red: #CDB4E8;
   --pink: #9FD3B8;
-  --link-pink: #b4396d;
+  --link-pink: var(--text-dark); /* links in text: dark ink with a soft rose underline (no dark pink) */
   --gray: #f3f4f8;
   --mid-gray: #e1e4ec;
   --text-dark: #1f2433;
@@ -767,10 +767,24 @@ button {
   background: var(--dark-green);
   color: var(--white);
 }
-.prose a {
+.prose a,
+.pub-citation a,
+.pub-count .link-btn {
   color: var(--link-pink);
   font-weight: 500;
+  text-decoration-line: underline;
+  text-decoration-color: var(--green);
+  text-decoration-thickness: 2px;
   text-underline-offset: 3px;
+  transition: background 0.15s ease;
+}
+.prose a:hover,
+.pub-citation a:hover,
+.pub-count .link-btn:hover {
+  background: color-mix(in srgb, var(--green) 28%, transparent);
+}
+.prose h6 a:hover {
+  background: var(--green);
 }
 .prose img {
   margin: 1.6em auto;

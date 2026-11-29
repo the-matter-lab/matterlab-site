@@ -10,6 +10,8 @@ One central research direction of our group is **building intelligent, accessibl
 
 ###### [More about Agents for Science](/basic-content-page/agents-for-science)
 
+###### [To learn more about El Agente](https://elagente.ca/)
+
 # Drug discovery
 
 ![Drug discovery](/images/research/drug-discovery.webp)
