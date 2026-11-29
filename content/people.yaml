@@ -21,7 +21,7 @@ groups:
     members:
       - name: Alán Aspuru-Guzik
         email: aspuru@utoronto.ca
-        photo: /images/people/5f985961eebfa2b9038bb575_aspuru-guzik-guatto2-min-55e98c.jpeg
+        photo: /images/people/alan-aspuru-guzik-square.jpg
         address:
           - 421D - Lash Miller Chemical Laboratories
           - 80 St. George Street
@@ -56,6 +56,28 @@ groups:
   - id: staff
     title: Staff
     members:
+      - name: Matthew Chow
+        role: System Administrator
+      - name: Mukesh Dodain
+        role: Research Group Coordinator
+        email: aspuru.admin@utoronto.ca
+        photo: /images/people/5f91bda10dbf76ecd37ba235_mukesh-20dodain_4-1-20-20mukesh-20d-8438c9.jpeg
+        address:
+          - "Office: SF 3305"
+      - name: Maga Gimeno
+        role: Laboratory Technician and Coordinator
+        email: magali.gimeno@utoronto.ca
+        photo: /images/people/maga-gimeno.jpg
+        address:
+          - "Office: LM 421E"
+      - name: Jingbang Liang
+        role: Laboratory Technician and Coordinator
+        email: jingbang.liang@utoronto.ca
+        photo: /images/people/63595ebc4015708ba668d473_jingbang-20liang-66e8ff.jpeg
+        address:
+          - "Office: LM 421E"
+      - name: Nancy Yang
+        role: Software Engineer
       - name: Angela Zhao
         role: Group Administrative Assistant
         email: aspuru.assistant@utoronto.ca
@@ -68,36 +90,19 @@ groups:
         photo: /images/people/63877c68e59411c018ae7be7_dsc03748small-20-20irene-20zuniga-5c3580.jpeg
         address:
           - "Office: SF 3206"
-      - name: Jingbang Liang
-        role: Laboratory Technician and Coordinator
-        email: jingbang.liang@utoronto.ca
-        photo: /images/people/63595ebc4015708ba668d473_jingbang-20liang-66e8ff.jpeg
-        address:
-          - "Office: LM 421E"
-      - name: Maga Gimeno
-        role: Laboratory Technician and Coordinator
-        email: magali.gimeno@utoronto.ca
-        photo: /images/people/maga-gimeno.jpg
-        address:
-          - "Office: LM 421E"
-      - name: Matthew Chow
-        role: System Administrator
-      - name: Mukesh Dodain
-        role: Research Group Coordinator
-        email: aspuru.admin@utoronto.ca
-        photo: /images/people/5f91bda10dbf76ecd37ba235_mukesh-20dodain_4-1-20-20mukesh-20d-8438c9.jpeg
-        address:
-          - "Office: SF 3305"
-      - name: Nancy Yang
-        role: Software Engineer
   - id: postdocs
     title: Postdocs
     members:
-      - name: Andrew Wang
+      - name: Jiaru Bai
+        email: jiaru.bai@utoronto.ca
+        photo: /images/people/d615f5eb98324adc98ab2e2dc50a134b_compressed-ce1a32.jpeg
         areas:
-          - Self-driving labs
-          - Agents for science
-          - Computational chemistry
+          - AI for discovery & self-driving labs
+        links:
+          - label: Google Scholar
+            url: https://scholar.google.co.uk/citations?user=Sn71MO8AAAAJ&hl=en
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/jiaru-bai/
       - name: Felix Katzenburg
         email: felix.katzenburg@utoronto.ca
         photo: /images/people/people_image-9c1b77.jpeg
@@ -109,38 +114,6 @@ groups:
             url: https://www.linkedin.com/in/felix-katzenburg-8900b9225/
           - label: Google Scholar
             url: https://scholar.google.com/citations?user=SmZMv5QAAAAJ&hl=en
-      - name: Jesus Valdes Hernandez
-        email: jesus.valdeshernandez@utoronto.ca
-        photo: /images/people/people_image-326f38.jpeg
-        areas:
-          - Materials Science
-          - Photonics/Optical Materials
-          - Self-Driving Labs
-          - Cryobiology
-        links:
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/jesus-valdeshernandez
-      - name: Jiaru Bai
-        email: jiaru.bai@utoronto.ca
-        photo: /images/people/d615f5eb98324adc98ab2e2dc50a134b_compressed-ce1a32.jpeg
-        areas:
-          - AI for discovery & self-driving labs
-        links:
-          - label: Google Scholar
-            url: https://scholar.google.co.uk/citations?user=Sn71MO8AAAAJ&hl=en
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/jiaru-bai/
-      - name: Juan Bernardo Perez Sanchez
-        email: juan.perez@utoronto.ca
-        photo: /images/people/juan-028db4.png
-        areas:
-          - AI for discovery & self-driving labs
-        links:
-          - label: Google Scholar
-            url: https://scholar.google.com/citations?hl=en&authuser=3&user=8_YttUQAAAAJ
-      - name: Rui (Sam) Zhang
-        areas:
-          - Self-driving labs
       - name: Seongmin Kim
         email: seongmin.kim@utoronto.ca
         photo: /images/people/people_image-fabc22.jpeg
@@ -151,14 +124,6 @@ groups:
             url: https://www.linkedin.com/in/seongmin-kim-91875039a
           - label: Google Scholar
             url: https://scholar.google.com/citations?user=HXcbuWQAAAAJ
-      - name: Sven Papidocha
-        photo: /images/people/aspuru-guzik_group_photos_2025_098-c3527c.jpg
-        areas:
-          - AI for discovery & self-driving labs
-          - Organic Synthesis
-        links:
-          - label: Google Scholar
-            url: https://scholar.google.com/citations?user=ywgOVCcAAAAJ&hl=de
       - name: Tsz Wai Ko (Kenko)
         email: tszwai.ko@vectorinstitute.ai
         photo: /images/people/kenko_headshot-ba285c.jpg
@@ -179,35 +144,44 @@ groups:
             url: https://www.linkedin.com/in/yoshihiro-ogura
           - label: Google Scholar
             url: https://scholar.google.co.jp/citations?user=5Zo-Y6YAAAAJ&hl=en
+      - name: Sven Papidocha
+        photo: /images/people/aspuru-guzik_group_photos_2025_098-c3527c.jpg
+        areas:
+          - AI for discovery & self-driving labs
+          - Organic Synthesis
+        links:
+          - label: Google Scholar
+            url: https://scholar.google.com/citations?user=ywgOVCcAAAAJ&hl=de
+      - name: Juan Bernardo Perez Sanchez
+        email: juan.perez@utoronto.ca
+        photo: /images/people/juan-028db4.png
+        areas:
+          - AI for discovery & self-driving labs
+        links:
+          - label: Google Scholar
+            url: https://scholar.google.com/citations?hl=en&authuser=3&user=8_YttUQAAAAJ
+      - name: Jesus Valdes Hernandez
+        email: jesus.valdeshernandez@utoronto.ca
+        photo: /images/people/people_image-326f38.jpeg
+        areas:
+          - Materials Science
+          - Photonics/Optical Materials
+          - Self-Driving Labs
+          - Cryobiology
+        links:
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/jesus-valdeshernandez
+      - name: Andrew Wang
+        areas:
+          - Self-driving labs
+          - Agents for science
+          - Computational chemistry
+      - name: Rui (Sam) Zhang
+        areas:
+          - Self-driving labs
   - id: graduate-students
     title: Graduate Students
     members:
-      - name: Abhijoy Mandal
-        email: a.mandal@mail.utoronto.ca
-        photo: /images/people/people_image-113b93.jpeg
-        areas:
-          - Robotics
-          - AI for SDLs and Material Discovery
-        links:
-          - label: Google Scholar
-            url: https://scholar.google.ca/citations?user=JBNWN4IAAAAJ&hl=en
-          - label: Linkedin
-            url: https://www.linkedin.com/in/abhijoy-mandal-7b77b718a/
-      - name: Aiwei Yin
-        email: aiweiyin@cs.toronto.edu
-        photo: /images/people/98261d7c-7407-4d9c-a73d-5f20896eaada-1f5a1e.jpeg
-        areas:
-          - Agent Infrastructure
-          - Self Driving Labs
-        links:
-          - label: Personal Webpage
-            url: https://www.cs.toronto.edu/~aiweiyin/
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/aiwei-yin/
-      - name: Alex Cross
-        areas:
-          - Quantum chemistry
-          - AI for science
       - name: Andreas Burger
         email: andreas.burger@mail.utoronto.ca
         photo: /images/people/672b96eaded1fa3a0e732e24_2ef880e9f3a14d02a9e7938fc936ccea_we-5bcb33.jpeg
@@ -216,92 +190,6 @@ groups:
         links:
           - label: website
             url: http://andreas-burger.com
-      - name: Brandon Wong
-        email: brandonhy.wong@mail.utoronto.ca
-        photo: /images/people/dsc05541-38b046.jpg
-        areas:
-          - Machine Learning
-        links:
-          - label: Linkedin
-            url: https://www.linkedin.com/in/brandon-wong-731a48260/
-          - label: Google Scholar
-            url: https://scholar.google.ca/citations?user=ecUQPxgAAAAJ&hl=en&authuser=1
-      - name: Carlos Jimenez Zepeda
-        email: carlos.jimenezzepeda@mail.utoronto.ca
-        photo: /images/people/people_image-8e9969.jpeg
-        areas:
-          - Quantum Computing
-          - Quantum Machine Learning
-        links:
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/carlos-jimenez-zepeda
-      - name: Ebad Noman
-        email: ebad.noman@mail.utoronto.ca
-        photo: /images/people/4fa70c2d-8316-414f-93d8-f365a5b9ee0c-67955c.jpeg
-        areas:
-          - MOFs for Organic Emitters
-          - Functional Coatings (Formulations)
-        links:
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/muhammad-ebad-noman-2851a9174/
-      - name: Fangshi Du
-        areas:
-          - AI for science
-      - name: Haowei Lai
-        email: harvey.lai@mail.utoronto.ca
-        photo: /images/people/people_image-e98c58.jpeg
-        areas:
-          - Quantum Computing
-          - Quantum Machine Learning
-      - name: Haozhe (Marko) Huang
-        email: marko@cs.toronto.edu
-        photo: /images/people/63726fe30a65a34a086dd447_profile_pic-20-20marko-20daffodil-792468.jpeg
-        areas:
-          - AI for discovery & self-driving labs
-      - name: Karthik Panicker
-        email: karthik.panicker@mail.utoronto.ca
-        photo: /images/people/66e0833c596d448772af56fb_dscf8293-1-20-20karthik-20panicker-ac34d4.jpeg
-        areas:
-          - Quantum computing
-      - name: Kimia Hosseini
-        email: kimia.hosseini@mail.utoronto.ca
-        photo: /images/people/kimia-hosseini.jpeg
-        areas:
-          - Energy storage and redox flow batteries
-        links:
-          - label: LinkedIn
-            url: https://www.linkedin.com/in/kimia-hosseini-1208411a9/
-          - label: Google Scholar
-            url: https://scholar.google.com/citations?user=ZH8mUqkAAAAJ&hl=en
-      - name: Luis Mantilla Calderon
-        email: luismantilla1999@gmail.com
-        photo: /images/people/650321362e0dea863c29420a_prof_pic-20-20luis-20carlos-20manti-cf4b19.jpeg
-        areas:
-          - AI for discovery & self-driving labs
-          - Quantum computing
-        links:
-          - label: Personal Website
-            url: https://lui.so
-      - name: Luka Mucko
-        areas:
-          - AI for science
-      - name: Manav Ramprasad
-        email: manav@cs.toronto.edu
-        photo: /images/people/people_image-5fa6aa.jpeg
-        areas:
-          - Quantum Computing
-          - ML for Materials
-        links:
-          - label: Personal Website
-            url: https://manavramprasad.github.io
-          - label: Google Scholar
-            url: https://scholar.google.com/citations?user=T46xE1sAAAAJ&hl=en
-      - name: Manuel Sebastian Drehwald
-        email: manuel.drehwald@utoronto.ca
-        photo: /images/people/72587dbd98a04eda81aec50d82889100_manuel-9f147b.jpeg
-        links:
-          - label: Google Scholar
-            url: https://scholar.google.com/citations?user=eyzlJRYAAAAJ&hl=en
       - name: Pan Chen
         email: panchen@cs.toronto.edu
         photo: /images/people/66f1c27f81440e762db0a65e_panchen-a9f15d.jpeg
@@ -310,6 +198,10 @@ groups:
         links:
           - label: Pan Chen's Personal Website
             url: https://www.panchen.ca
+      - name: Alex Cross
+        areas:
+          - Quantum chemistry
+          - AI for science
       - name: Prabhav Desai
         email: prabhav.desai@mail.utoronto.ca
         photo: /images/people/7223d986-f876-4419-aa19-fbfbcef6da95-b2ddc5.jpeg
@@ -322,6 +214,15 @@ groups:
             url: https://scholar.google.com/citations?user=C8sBWuEAAAAJ&hl=en
           - label: LinkedIn
             url: https://www.linkedin.com/in/prabhav-desai
+      - name: Manuel Sebastian Drehwald
+        email: manuel.drehwald@utoronto.ca
+        photo: /images/people/72587dbd98a04eda81aec50d82889100_manuel-9f147b.jpeg
+        links:
+          - label: Google Scholar
+            url: https://scholar.google.com/citations?user=eyzlJRYAAAAJ&hl=en
+      - name: Fangshi Du
+        areas:
+          - AI for science
       - name: Robert Gerstner
         email: robert.gerstner@mail.utoronto.ca
         photo: /images/people/people_image-865d8a.jpeg
@@ -334,6 +235,36 @@ groups:
             url: https://scholar.google.com/citations?user=TYEYABoAAAAJ&hl=en
           - label: LinkedIn
             url: https://www.linkedin.com/in/robbie-gerstner-697018173?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+      - name: Kimia Hosseini
+        email: kimia.hosseini@mail.utoronto.ca
+        photo: /images/people/kimia-hosseini.jpeg
+        areas:
+          - Energy storage and redox flow batteries
+        links:
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/kimia-hosseini-1208411a9/
+          - label: Google Scholar
+            url: https://scholar.google.com/citations?user=ZH8mUqkAAAAJ&hl=en
+      - name: Haozhe (Marko) Huang
+        email: marko@cs.toronto.edu
+        photo: /images/people/63726fe30a65a34a086dd447_profile_pic-20-20marko-20daffodil-792468.jpeg
+        areas:
+          - AI for discovery & self-driving labs
+      - name: Carlos Jimenez Zepeda
+        email: carlos.jimenezzepeda@mail.utoronto.ca
+        photo: /images/people/people_image-8e9969.jpeg
+        areas:
+          - Quantum Computing
+          - Quantum Machine Learning
+        links:
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/carlos-jimenez-zepeda
+      - name: Haowei Lai
+        email: harvey.lai@mail.utoronto.ca
+        photo: /images/people/people_image-e98c58.jpeg
+        areas:
+          - Quantum Computing
+          - Quantum Machine Learning
       - name: Stanley Lo
         email: stanley.lo@mail.utoronto.ca
         photo: /images/people/2025_10_headshot_unedited-76a5e4.jpg
@@ -343,11 +274,29 @@ groups:
         links:
           - label: Stanley Lo
             url: https://stanlo229.github.io/
-      - name: Yuchi(Allan) Zhao
-        email: allan.zhao@mail.utoronto.ca
-        photo: /images/people/yuchi-allan-_zhao_headshot-4e0785.jpg
+      - name: Abhijoy Mandal
+        email: a.mandal@mail.utoronto.ca
+        photo: /images/people/people_image-113b93.jpeg
+        areas:
+          - Robotics
+          - AI for SDLs and Material Discovery
+        links:
+          - label: Google Scholar
+            url: https://scholar.google.ca/citations?user=JBNWN4IAAAAJ&hl=en
+          - label: Linkedin
+            url: https://www.linkedin.com/in/abhijoy-mandal-7b77b718a/
+      - name: Luis Mantilla Calderon
+        email: luismantilla1999@gmail.com
+        photo: /images/people/650321362e0dea863c29420a_prof_pic-20-20luis-20carlos-20manti-cf4b19.jpeg
         areas:
           - AI for discovery & self-driving labs
+          - Quantum computing
+        links:
+          - label: Personal Website
+            url: https://lui.so
+      - name: Luka Mucko
+        areas:
+          - AI for science
       - name: Yuma Nakamura
         email: yuma.nakamura@mail.utoronto.ca
         photo: /images/people/5171af548fdd41068555ae0a949119e9_icon-29eda4.jpeg
@@ -360,6 +309,57 @@ groups:
             url: https://www.linkedin.com/in/yuma-nakamura-59978195/
           - label: Google Scholar
             url: https://scholar.google.com/citations?user=CfIt8owAAAAJ&hl=en
+      - name: Ebad Noman
+        email: ebad.noman@mail.utoronto.ca
+        photo: /images/people/4fa70c2d-8316-414f-93d8-f365a5b9ee0c-67955c.jpeg
+        areas:
+          - MOFs for Organic Emitters
+          - Functional Coatings (Formulations)
+        links:
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/muhammad-ebad-noman-2851a9174/
+      - name: Karthik Panicker
+        email: karthik.panicker@mail.utoronto.ca
+        photo: /images/people/66e0833c596d448772af56fb_dscf8293-1-20-20karthik-20panicker-ac34d4.jpeg
+        areas:
+          - Quantum computing
+      - name: Manav Ramprasad
+        email: manav@cs.toronto.edu
+        photo: /images/people/people_image-5fa6aa.jpeg
+        areas:
+          - Quantum Computing
+          - ML for Materials
+        links:
+          - label: Personal Website
+            url: https://manavramprasad.github.io
+          - label: Google Scholar
+            url: https://scholar.google.com/citations?user=T46xE1sAAAAJ&hl=en
+      - name: Brandon Wong
+        email: brandonhy.wong@mail.utoronto.ca
+        photo: /images/people/dsc05541-38b046.jpg
+        areas:
+          - Machine Learning
+        links:
+          - label: Linkedin
+            url: https://www.linkedin.com/in/brandon-wong-731a48260/
+          - label: Google Scholar
+            url: https://scholar.google.ca/citations?user=ecUQPxgAAAAJ&hl=en&authuser=1
+      - name: Aiwei Yin
+        email: aiweiyin@cs.toronto.edu
+        photo: /images/people/98261d7c-7407-4d9c-a73d-5f20896eaada-1f5a1e.jpeg
+        areas:
+          - Agent Infrastructure
+          - Self Driving Labs
+        links:
+          - label: Personal Webpage
+            url: https://www.cs.toronto.edu/~aiweiyin/
+          - label: LinkedIn
+            url: https://www.linkedin.com/in/aiwei-yin/
+      - name: Yuchi(Allan) Zhao
+        email: allan.zhao@mail.utoronto.ca
+        photo: /images/people/yuchi-allan-_zhao_headshot-4e0785.jpg
+        areas:
+          - AI for discovery & self-driving labs
       - name: Yunheng Zou
         email: yunheng.zou@mail.utoronto.ca
         photo: /images/people/66e0831c766e8ad4303773ef_profile-20photo-202_square3-20-20ja-90c4af.jpeg
@@ -373,71 +373,71 @@ alumni:
   categories:
     - title: Postdoc
       people:
-        - Marcel Müller
-        - Ignacio Gustin
-        - Yeonghun Kang
-        - Ishrath Mohamed Irshadeen
-        - Mahdi Mazaheri
+        - Andrés Aguilar Granda
+        - Matteo Aldeghi
         - Abdul Aldossary
-        - Leong Shi Xuan
         - Davide Avagliano
-        - Changhyeok Choi
-        - Kouhei Nakaji
-        - Han Hao
-        - Yang Cao
-        - Sergio Pablo-García Carrillo
-        - Martin Seifrid
+        - Mohsen Bagherimehrab
+        - Carlota Bozal-Ginesta
         - Jorge Arturo Campos Gonzalez Angulo
+        - Yang Cao
+        - Alba Cervera Lierta
+        - Zamyla Morgan Chan
+        - Changhyeok Choi
+        - Matthias Degroote
+        - Sagi Eppel
+        - Daniel Flam-Shepherd
+        - Martha Flores
         - Mohammad Ghazi Vakili
         - Christoph Gorgulla
-        - Mohsen Bagherimehrab
-        - Felix Strieth-Kalthoff
-        - Carlota Bozal-Ginesta
-        - Chong Sun
-        - Daniel Flam-Shepherd
-        - Zhenpeng Yao
-        - Tony Wu
-        - Jenya Vestfrid
-        - Robert Pollice
-        - Jose Dario Perea Ospina
-        - Luis Martin Mejia-Mendoza
-        - Alba Cervera Lierta
-        - Cyrille Lavigne
-        - Thi Ha Kyaw
-        - Mario Krenn
-        - Jakob Kottmann
-        - Kazuhiro Hotta
         - Si Yue Guo
-        - Andrés Aguilar Granda
+        - Ignacio Gustin
+        - Han Hao
+        - Kazuhiro Hotta
+        - Ishrath Mohamed Irshadeen
+        - Yeonghun Kang
+        - Jakob Kottmann
+        - Mario Krenn
+        - Thi Ha Kyaw
+        - Cyrille Lavigne
+        - Leong Shi Xuan
+        - Mahdi Mazaheri
+        - Luis Martin Mejia-Mendoza
+        - Marcel Müller
+        - Kouhei Nakaji
+        - Sergio Pablo-García Carrillo
         - Gabriel dos Passos Gomes
-        - Martha Flores
-        - Sagi Eppel
-        - Matthias Degroote
-        - Zamyla Morgan Chan
-        - Matteo Aldeghi
+        - Jose Dario Perea Ospina
+        - Robert Pollice
+        - Martin Seifrid
+        - Felix Strieth-Kalthoff
+        - Chong Sun
+        - Jenya Vestfrid
+        - Tony Wu
+        - Zhenpeng Yao
     - title: Graduate students
       people:
-        - Zijian Zhang
-        - Cher-Tian Ser
-        - Austin Cheng
-        - Sean Park
-        - Philipp Schleich
-        - Ella Miray Rajaonson
-        - Marta Skreta
-        - Gary Tom
-        - Michael Lindner-D'Addario
-        - Edwin Yu
-        - Liam Fortier
-        - Matthew Choi
-        - Haoping Xu
-        - Teresa Tamayo
-        - Sukin (Hannah) Sim
-        - Tim Menke
-        - Douglas Mendoza
-        - Sai Govind Hari Kumar
-        - Phillip W. K. Jensen
-        - Riley Hickman
-        - Florian Hase
-        - Theophile Gaudin
-        - Abhinav Anand
         - Sumner Alperin
+        - Abhinav Anand
+        - Austin Cheng
+        - Matthew Choi
+        - Liam Fortier
+        - Theophile Gaudin
+        - Sai Govind Hari Kumar
+        - Florian Hase
+        - Riley Hickman
+        - Phillip W. K. Jensen
+        - Michael Lindner-D'Addario
+        - Douglas Mendoza
+        - Tim Menke
+        - Sean Park
+        - Ella Miray Rajaonson
+        - Philipp Schleich
+        - Cher-Tian Ser
+        - Sukin (Hannah) Sim
+        - Marta Skreta
+        - Teresa Tamayo
+        - Gary Tom
+        - Haoping Xu
+        - Edwin Yu
+        - Zijian Zhang

@@ -1,18 +1,26 @@
 ---
-title: Photos and biography for talks
+title: Gallery
 ---
 
-![](/images/pages/webp-net-compress-image-e5daf3.jpg)
+<div class="gallery">
+<img class="g-big" src="/images/pages/gallery/alan-stage.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-tall" src="/images/pages/gallery/alan-portrait-hat.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-talk-bw.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-lab-tour.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-big" src="/images/pages/gallery/alan-budget-2024.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-talk-stage.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-lunch.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-lecture.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-question-crowd.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-question-mic.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-big" src="/images/pages/gallery/alan-courtyard.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-tall g-right" src="/images/pages/gallery/alan-lab-coat.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img src="/images/pages/gallery/alan-speaker.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-big" src="/images/pages/gallery/alan-lab-hat.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+<img class="g-big" src="/images/pages/gallery/alan-dinner.jpg" alt="Alán Aspuru-Guzik" loading="lazy">
+</div>
 
-**Biography**
-
-**Alán Aspuru-Guzik**  
-**Professor at the University of Toronto**  
-**Faculty Member, Vector Institute**
-
-Alán Aspuru-Guzik’s research lies at the interface of computer science with chemistry and physics. He works in the integration of robotics, machine learning and high-throughput quantum chemistry for the development of materials acceleration platforms. These “self-driving laboratories¨ promise to accelerate the rate of scientific discovery, with applications to clean energy and optoelectronic materials. Alán also develops quantum computer algorithms for quantum machine learning and has pioneered quantum algorithms for the simulation of matter. He is jointly appointed as a Professor of Chemistry and Computer Science at the University of Toronto. Alán is a faculty member of the Vector Institute for Artificial Intelligence. Previously, Alán was a full professor at Harvard University where he started his career in 2006. Alán is currently the Canada 150 Research Chair in Quantum Chemistry as well as a CIFAR AI Chair at the Vector Institute. Amongst other awards, Alán is a recipient of the Google Focused Award in Quantum Computing, the MIT Technology Review 35 under 35, and the Sloan and Camille and Henry Dreyfus Fellowships. Alán is a fellow of the American Association of the Advancement of Science and the American Physical Society. He is a co-founder of Zapata Computing and Kebotix, two early-stage ventures in quantum computing and self-driving laboratories respectively.
-
-![](/images/pages/2020_04_17_al__n_asp_kihfg-7818bc.jpg)
+## Talks
 
 **“Quantum algorithms for near-term quantum computers.”**  
 We are in the NISQ era of quantum computing. NISQ stands for “Near-term intermediate-scale quantum computer”. These machines are not error corrected and have of the order of tens of quantum bits. In this talk, I will discuss a family of quantum algorithms that are promising applications for these devices that my group and others have developed. I will discuss potential applications for the simulation of chemistry and materials and quantum machine learning.

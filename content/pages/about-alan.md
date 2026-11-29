@@ -1,13 +1,10 @@
 ---
 title: About Alán
-buttons:
-  - label: Photos & Biography
-    url: /basic-content-page/biography
 ---
 
 <div class="profile-head">
 
-![Alán Aspuru-Guzik](/images/pages/5ea89c6840aa7e7f29fcb1c6_alan-colorful-crop2-8bac87.png)
+![Alán Aspuru-Guzik](/images/pages/alan-aspuru-guzik-square.jpg)
 
 <div class="profile-titles">
 
@@ -29,6 +26,10 @@ Co-founder, [Axiomatic AI](https://www.axiomatic-ai.com/).
 
 </div>
 
+</div>
+
+<div class="profile-links">
+<a class="btn btn-small btn-accent" href="/basic-content-page/biography">Gallery</a>
 </div>
 
 **Biography**:
