@@ -1,8 +1,5 @@
 ---
 title: About Varinia
-buttons:
-  - label: Visit Varinia's website
-    url: https://bernales.org
 ---
 
 <div class="profile-head">
