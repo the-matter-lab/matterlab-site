@@ -55,6 +55,17 @@ export default function Header() {
               </li>
             ))}
           </ul>
+          {site.navExtra?.length ? (
+            <ul className="nav-extra">
+              {site.navExtra.map((b) => (
+                <li key={b.url}>
+                  <a href={b.url} target="_blank" rel="noopener noreferrer">
+                    {b.label} <span aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </nav>
       </div>
     </header>

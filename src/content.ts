@@ -20,6 +20,7 @@ export interface Site {
   description: string;
   url: string;
   nav: NavItem[];
+  navExtra?: Link[];
   footer: { title: string; address: string[]; button?: Link; buttons?: Link[]; social?: Link[] };
   social: { title: string; intro?: string; bluesky?: string };
 }

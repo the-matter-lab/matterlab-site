@@ -65,8 +65,8 @@ export default function Home() {
             <div className="bubbles">
               {areas.map((a, i) => (
                 <Link key={a.id} to={`/basic-content-page/${a.page}`} className={`bubble bubble-${i}`} style={{ ['--c' as string]: a.color }}>
-                  <span className="bubble-disc">
-                    <img src={a.icon} alt="" />
+                  <span className={`bubble-disc${a.badge ? ' badge' : ''}`}>
+                    <img src={a.badge ?? a.icon} alt="" />
                   </span>
                   <span className="bubble-label">{a.label}</span>
                 </Link>

@@ -38,6 +38,13 @@ nav:
   - label: Social Media
     url: /social-media
 
+# Buttons shown at the end of the menu on phones and tablets (the lab's networks).
+navExtra:
+  - label: Matter Lab World
+    url: https://matterlab.world/
+  - label: LATAM Community
+    url: https://latam.matterlab.world/
+
 footer:
   title: Aspuru-Guzik and Bernales Group
   address:

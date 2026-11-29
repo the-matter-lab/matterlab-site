@@ -379,12 +379,19 @@ button {
   .menu-toggle {
     display: block;
   }
+  /* The header has a backdrop filter, which makes it the containing block of fixed children:
+     a fixed panel would get zero height. So the panel hangs below the header instead. */
   .site-nav {
-    position: fixed;
-    inset: var(--header-h) 0 0 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: calc(100vh - var(--header-h));
+    height: calc(100dvh - var(--header-h));
     background: var(--dark-green);
     overflow-y: auto;
-    padding: 12px var(--gutter) 40px;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px var(--gutter) 48px;
     display: none;
   }
   .open .site-nav {
@@ -1432,17 +1439,15 @@ button {
 @media (max-width: 600px) { .profile-head { grid-template-columns: 1fr; } .profile-head img { max-width: 260px; } }
 
 /* ==========================================================================
-   Long text: justified paragraphs on text pages and news articles
-   (desktop and tablet only; on a phone the lines are too short to justify well)
+   Long text: justified paragraphs on text pages and news articles, on every screen
+   size (phones included), with automatic hyphenation so the lines stay even
    ========================================================================== */
-@media (min-width: 700px) {
-  .content-section .prose > p,
-  .content-section .prose > ul > li,
-  .content-section .prose > ol > li {
-    text-align: justify;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-  }
+.content-section .prose > p,
+.content-section .prose > ul > li,
+.content-section .prose > ol > li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 /* ==========================================================================
@@ -1500,4 +1505,34 @@ button {
   .hero-grid.stacked .hero-copy { display: block; }
   .hero-grid.stacked .hero-copy .hero-title { margin-bottom: 20px; }
   .hero-figure.wide { aspect-ratio: 16 / 9; }
+}
+
+/* ==========================================================================
+   Menu on small screens: the two network buttons at the end
+   ========================================================================== */
+.nav-extra { display: none; }
+@media (max-width: 1180px) {
+  .site-nav .nav-extra { display: flex; flex-wrap: wrap; gap: 20px 16px; margin: 30px 0 0; padding: 0; list-style: none; }
+  .nav-extra a { display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 22px; border-radius: 999px; background: var(--pink); color: var(--dark-green); font-weight: 600; font-size: 16px; text-decoration: none; }
+}
+
+/* ==========================================================================
+   Research areas shown with their round badge (home circles, news and paper tiles)
+   ========================================================================== */
+.bubble-disc.badge { background: transparent; box-shadow: none; }
+.bubble-disc.badge img { width: 100%; height: 100%; }
+.bubble:hover .bubble-disc.badge,
+.bubble:focus-visible .bubble-disc.badge { background: transparent; }
+.bubble:hover .bubble-disc.badge img { filter: none; }
+.area-disc.badge { background: transparent; }
+
+/* ==========================================================================
+   Phones: a paper's badge sits in the coloured band above the text, not over it
+   ========================================================================== */
+@media (max-width: 640px) {
+  .pub-media { height: auto; min-height: 0; display: flex; align-items: center; padding: 10px 18px; }
+  .pub-media > .area-tile { display: flex; flex-direction: row; justify-content: flex-start; gap: 10px; width: auto; height: auto; padding: 0; background: transparent; }
+  .pub-media .pub-badge, .pub-badges.two .pub-badge { width: 48px; height: 48px; }
+  .pub-media .area-disc { width: 48px !important; height: 48px !important; }
+  .pub-media .area-disc img { width: 100% !important; height: 100% !important; }
 }
