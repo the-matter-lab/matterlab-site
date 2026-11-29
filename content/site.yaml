@@ -9,7 +9,7 @@ nav:
   - label: About Alán
     url: /basic-content-page/about-alan
   - label: About Varinia
-    url: https://bernales.org
+    url: /basic-content-page/about-varinia
   - label: People
     url: /people
   - label: Research
@@ -56,7 +56,7 @@ footer:
     - label: How to contact Alán
       url: /basic-content-page/about-alan
     - label: How to contact Varinia
-      url: https://bernales.org/#contact
+      url: /basic-content-page/about-varinia
   social:
     - label: Bluesky
       url: https://bsky.app/profile/thematterlab.bsky.social
