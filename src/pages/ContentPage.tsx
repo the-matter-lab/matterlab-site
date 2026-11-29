@@ -11,6 +11,8 @@ export default function ContentPage() {
   if (!page) return <NotFound />;
   const area = areaByPage[slug];
   const areaPubs = area ? publications.filter((p) => p.area === area.id) : [];
+  // Papers named in the page's own header (papers:), in the order given.
+  const picked = (page.papers ?? []).map((t) => publications.find((p) => p.title === t)).filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <>
@@ -20,6 +22,23 @@ export default function ContentPage() {
           <Markdown html={page.html} />
         </div>
       </section>
+      {picked.length > 0 && (
+        <section className="section light area-pubs">
+          <div className="container narrow">
+            <div className="section-head">
+              <h2 className="display section-title dark">Selected papers</h2>
+              <Link to="/publications" className="btn btn-dark">
+                All publications
+              </Link>
+            </div>
+            <ul className="pub-list">
+              {picked.map((p) => (
+                <PublicationItem key={p.title} pub={p} />
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
       {area && areaPubs.length > 0 && (
         <section className="section light area-pubs">
           <div className="container narrow">

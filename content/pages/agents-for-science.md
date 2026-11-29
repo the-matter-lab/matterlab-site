@@ -1,5 +1,11 @@
 ---
 title: Agents for Science
+# papers: titles exactly as in content/publications.yaml, shown as cards under the text
+papers:
+  - "El Agente: An Autonomous Agent for Quantum Chemistry"
+  - "The Rise of Agents: Computational Chemistry Is Ready for (R)evolution"
+  - "La Agente Óptima: Towards Agentic Self-Driving Laboratories"
+  - "Large language models for chemistry robotics"
 ---
 
 ![Agents for science](/images/research/agents.webp)
