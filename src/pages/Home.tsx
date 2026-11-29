@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { home, areas, publications, news, site } from '../content';
 import SmartLink from '../components/SmartLink';
@@ -8,13 +8,21 @@ import NewsCard from '../components/NewsCard';
 export default function Home() {
   const [slide, setSlide] = useState(0);
   const hero = home.hero[slide] ?? home.hero[0];
+  // The group photos of the hero: several alternate with a cross-fade (not when the visitor asks for reduced motion).
+  const photos = hero.images?.length ? hero.images : hero.image ? [hero.image] : [];
+  const [photo, setPhoto] = useState(0);
+  useEffect(() => {
+    if (photos.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const t = window.setInterval(() => setPhoto((p) => (p + 1) % photos.length), 6000);
+    return () => window.clearInterval(t);
+  }, [photos.length]);
   const latestPubs = publications.slice(0, home.latestPublications);
   const latestNews = news.slice(0, home.latestNews);
 
   return (
     <>
       <section className="hero dots-bg">
-        <div className="container hero-grid">
+        <div className={`container hero-grid${hero.images?.length ? ' stacked' : ''}`}>
           <div className="hero-copy">
             <p className="eyebrow">{site.group} · University of Toronto</p>
             <h1 className="display hero-title">{hero.title}</h1>
@@ -35,9 +43,11 @@ export default function Home() {
               </div>
             )}
           </div>
-          {hero.image && (
-            <figure className="hero-figure">
-              <img src={hero.image} alt={`${site.name} group photo`} fetchPriority="high" />
+          {photos.length > 0 && (
+            <figure className={`hero-figure${hero.images?.length ? ' wide' : ''}`}>
+              {photos.map((src, i) => (
+                <img key={src} src={src} alt={i === 0 ? `${site.name} group photo` : ''} className={`hero-photo${i === photo ? ' on' : ''}`} fetchPriority={i === 0 ? 'high' : 'low'} />
+              ))}
               <img className="hero-dots" src={`${import.meta.env.BASE_URL}images/brand/dots-green.svg`} alt="" aria-hidden />
             </figure>
           )}

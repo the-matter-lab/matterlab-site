@@ -483,7 +483,7 @@ button {
   position: relative;
   margin: 0;
 }
-.hero-figure img:first-child {
+.hero-figure:not(.wide) img:first-child {
   position: relative;
   z-index: 1;
   width: 100%;
@@ -1483,3 +1483,21 @@ button {
 /* Publications: two badges on one paper, stacked */
 .pub-badges { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 10px 0; }
 .pub-badges.two .pub-badge { width: 60px; height: 60px; }
+
+/* ==========================================================================
+   Home: the group photo shown large under the text, alternating between photos
+   ========================================================================== */
+.hero-grid.stacked { grid-template-columns: 1fr; gap: clamp(26px, 3.5vw, 44px); }
+.hero-grid.stacked .hero-copy { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(28px, 5vw, 80px); align-items: end; }
+.hero-grid.stacked .hero-copy .eyebrow, .hero-grid.stacked .hero-copy .hero-title { grid-column: 1; }
+.hero-grid.stacked .hero-copy .hero-title { margin-bottom: 0; }
+.hero-grid.stacked .hero-copy .hero-text { grid-column: 2; grid-row: 1 / span 2; align-self: end; max-width: 46ch; }
+.hero-grid.stacked .hero-copy .btn-row { grid-column: 2; margin-top: 18px; }
+.hero-figure.wide { aspect-ratio: 2.6 / 1; border-radius: var(--radius); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
+.hero-figure.wide .hero-photo { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); opacity: 0; transition: opacity 1.2s ease; }
+.hero-figure.wide .hero-photo.on { opacity: 1; }
+@media (max-width: 800px) {
+  .hero-grid.stacked .hero-copy { display: block; }
+  .hero-grid.stacked .hero-copy .hero-title { margin-bottom: 20px; }
+  .hero-figure.wide { aspect-ratio: 16 / 9; }
+}

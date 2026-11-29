@@ -24,7 +24,7 @@ export interface Site {
   social: { title: string; intro?: string; bluesky?: string };
 }
 export interface Home {
-  hero: { title: string; text: string; image?: string }[];
+  hero: { title: string; text: string; image?: string; images?: string[] }[];
   research: { title: string; text: string; button?: Link };
   latestPublications: number;
   latestNews: number;
