@@ -74,6 +74,12 @@ groups:
         photo: /images/people/63595ebc4015708ba668d473_jingbang-20liang-66e8ff.jpeg
         address:
           - "Office: LM 421E"
+      - name: Maga Gimeno
+        role: Laboratory Technician and Coordinator
+        email: magali.gimeno@utoronto.ca
+        photo: /images/people/maga-gimeno.jpg
+        address:
+          - "Office: LM 421E"
       - name: Mukesh Dodain
         role: Research Group Coordinator
         email: aspuru.admin@utoronto.ca
