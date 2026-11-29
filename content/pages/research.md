@@ -8,13 +8,15 @@ title: Research
 
 One central research direction of our group is **building intelligent, accessible scientific agents that accelerate scientific discovery**. We explore how large language models, tool-augmented reasoning, and modular agentic architectures can be combined to create systems that understand scientific intent and orchestrate complex workflows. Our work aims to enable researchers to leverage state-of-the-art methods in fields such as chemistry, physics, and materials science.
 
-# Quantum computing
+###### [More about Agents for Science](/basic-content-page/agents-for-science)
 
-![Quantum computing](/images/research/quantum.webp)
+# Drug discovery
 
-In our quantum subgroup within the Matter Lab, we focus on advancing both NISQ and fault-tolerant quantum chemistry algorithms. We develop and implement NISQ algorithms, such as the Variational Quantum Eigensolver (VQE) and Generative Quantum Eigensolver (GQE), while also exploring fault-tolerant methods like Hamiltonian simulation and methods for solving partial differential equations (PDEs). Our mission is to maximize the utility of current quantum processors by optimizing compilation, minimizing noise, and running efficient, smart algorithms. We find novel ways of combining machine learning algorithms with quantum processes and apply these techniques to quantum chemistry, drug discovery, and more, pushing the current boundaries of quantum computing applications.
+![Drug discovery](/images/research/drug-discovery.webp)
 
-###### [More about Quantum Computing](/basic-content-page/quantum-computing)
+We apply generative models, quantum algorithms and large-scale screening to the search for new medicines. With collaborators, the group used deep generative models to identify potent DDR1 kinase inhibitors in a matter of weeks, and a quantum-computing-enhanced algorithm to propose inhibitors of KRAS, a cancer target long considered hard to drug. We build open tools for screening at very large scale, such as VirtualFlow 2.0, which can search tens of billions of molecules, and we study what makes a designed molecule practical: whether it can be synthesized, and how it can be formulated. We also argue that artificial intelligence will change drug discovery only when design, synthesis and testing are joined in one closed loop, which is where this work meets our self-driving laboratories.
+
+###### [More about Drug Discovery](/basic-content-page/drug-discovery)
 
 # Electronic structure methods
 
@@ -31,6 +33,14 @@ We work on developing computational tools to accelerate standard electronic stru
 The group performs simulations, experiments, and statistical learning on a wide variety of molecular and solid-state materials. Modelling and experimentation often go hand-in-hand - the former helps us “see” information at the level of detail often not attainable by experiments and can serve as a powerful tool for predicting novel materials or providing experimental support, while the latter is indispensable for realizing theoretical predictions or producing real materials with practical applications. The results from modelling and experimentation are then coupled with statistical learning to accelerate the discovery of novel molecules and materials.
 
 ###### [Energy and Functional Materials](/basic-content-page/energy-and-functional-materials)
+
+# Quantum computing
+
+![Quantum computing](/images/research/quantum.webp)
+
+In our quantum subgroup within the Matter Lab, we focus on advancing both NISQ and fault-tolerant quantum chemistry algorithms. We develop and implement NISQ algorithms, such as the Variational Quantum Eigensolver (VQE) and Generative Quantum Eigensolver (GQE), while also exploring fault-tolerant methods like Hamiltonian simulation and methods for solving partial differential equations (PDEs). Our mission is to maximize the utility of current quantum processors by optimizing compilation, minimizing noise, and running efficient, smart algorithms. We find novel ways of combining machine learning algorithms with quantum processes and apply these techniques to quantum chemistry, drug discovery, and more, pushing the current boundaries of quantum computing applications.
+
+###### [More about Quantum Computing](/basic-content-page/quantum-computing)
 
 # Self-driving lab
 
