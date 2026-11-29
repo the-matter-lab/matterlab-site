@@ -1514,7 +1514,7 @@ button {
    ========================================================================== */
 .nav-extra { display: none; }
 @media (max-width: 1180px) {
-  .site-nav .nav-extra { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; padding: 0; list-style: none; }
+  .site-nav .nav-extra { display: flex; flex-wrap: wrap; gap: 20px 16px; margin: 30px 0 0; padding: 0; list-style: none; }
   .nav-extra a { display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 22px; border-radius: 999px; background: var(--pink); color: var(--dark-green); font-weight: 600; font-size: 16px; text-decoration: none; }
 }
 
