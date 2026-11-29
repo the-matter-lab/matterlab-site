@@ -1,30 +1,31 @@
-# The five research areas. Used for the home-page bubbles, the Research menu,
-# publication tags/filters and colours.
+# The research areas. Used for the home-page circles, publication tags/filters and colours.
+# The home page shows the areas of the Research page, in its order: an area appears there when
+# its id is the `anchor` of an item in the `band:` of content/pages/research.md.
 #   id    : used by publications.yaml (`area:`) — don't rename without updating those
 #   page  : content/pages/<page>.md is the area's page
-#   color : accent colour for tags / bubbles
-#   badge : the round badge shown beside each paper of this area on the Publications page (optional)
-- id: quantum-computing
-  title: Quantum Computing
-  label: quantum computing
-  color: "#9ED8DC"
-  icon: /images/areas/quantum.svg
-  badge: /images/badges/quantum.webp
-  page: quantum-computing
-- id: energy-and-functional-materials
-  title: Energy & Functional Materials
-  label: energy & functional materials
-  color: "#CDB4E8"
-  icon: /images/areas/energy.svg
-  badge: /images/badges/energy.svg
-  page: energy-and-functional-materials
+#   color : accent colour for tags / circles
+#   badge : the round badge shown in the home circle and beside each paper of this area
+- id: agents-for-science
+  title: Agents for Science
+  label: agents for science
+  color: "#9FD3B8"
+  icon: /images/badges/agents.svg
+  badge: /images/badges/agents.svg
+  page: agents-for-science
 - id: ai-for-discovery-and-self-driving-labs
-  title: AI for Discovery & Self-Driving Labs
-  label: ai for discovery & self-driving labs
+  title: AI & Machine Learning for Chemistry
+  label: ai & machine learning for chemistry
   color: "#F2E0A0"
   icon: /images/areas/ai.svg
   badge: /images/badges/ai.svg
   page: ai-for-discovery-and-self-driving-labs
+- id: drug-discovery
+  title: Drug Discovery
+  label: drug discovery
+  color: "#F3C9A8"
+  icon: /images/badges/drug-discovery.svg
+  badge: /images/badges/drug-discovery.svg
+  page: drug-discovery
 - id: electronic-structure-methods
   title: Electronic Structure Methods
   label: electronic structure methods
@@ -32,10 +33,24 @@
   icon: /images/areas/electronic.svg
   badge: /images/badges/electronic.svg
   page: electronic-structure-methods
-- id: biophysics-molecular-computers-and-other-topics
-  title: Biophysics, Molecular Computers & Other Topics
-  label: biophysics, molecular computers & other topics
-  color: "#9FD3B8"
-  icon: /images/areas/biophysics.svg
-  badge: /images/badges/biophysics.svg
-  page: biophysics-molecular-computers-and-other-topics
+- id: energy-and-functional-materials
+  title: Energy & Functional Materials
+  label: energy & functional materials
+  color: "#CDB4E8"
+  icon: /images/areas/energy.svg
+  badge: /images/badges/energy.svg
+  page: energy-and-functional-materials
+- id: quantum-computing
+  title: Quantum Computing
+  label: quantum computing
+  color: "#9ED8DC"
+  icon: /images/areas/quantum.svg
+  badge: /images/badges/quantum.webp
+  page: quantum-computing
+- id: self-driving-labs
+  title: Self-Driving Labs
+  label: self-driving labs
+  color: "#B9C6EE"
+  icon: /images/badges/self-driving-labs.svg
+  badge: /images/badges/self-driving-labs.svg
+  page: self-driving-lab

@@ -3,10 +3,10 @@
 # Fields (only title + year are required):
 #   title, year, venue, authors, url, scholar, image, citation (Markdown)
 #   area: one of the ids in content/research-areas.yaml
-#   badge: optional; a badge from public/images/badges/ to show instead of the area's own
-#          (for example /images/badges/self-driving-labs.svg), or a list of two badges.
-#          House rule: a paper about El Agente takes agents.svg alone, even when it is also
-#          about self-driving labs.
+#   badge: optional; a badge from public/images/badges/ to show instead of the area's own,
+#          or a list of two badges. Normally not needed: the area gives the badge.
+#          House rule: a paper about El Agente has area agents-for-science, even when it is
+#          also about self-driving labs.
 #
 # To add a paper, copy an existing entry to the top of the list and edit it.
 
@@ -32,8 +32,7 @@
   year: 2026
   venue: "arXiv"
   authors: "Y. Liu, E. Isbrandt, F. Katzenburg, K.P. Greenman, H. Hao, Y. Cao, V. Bernales, A. Aspuru-Guzik"
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://arxiv.org/abs/2611.25043v1
 - title: "MAPPA: Mapping of Atoms by Progressive Pattern Assembly with Molecular Symmetry"
   year: 2026
@@ -69,15 +68,13 @@
   year: 2026
   venue: "arXiv"
   authors: "M. Müller, M. Ghazi Vakili, Y. Ogura, E. Ashoori, S. Wang, A.S. Nascimento, E. Calleja, Y. Zhao, Y. Liu, E.M. Rajaonson, A. Yin, J. Bai, Y. Zou, A.C. Stern, V. Bernales, A. Aspuru-Guzik"
-  area: biophysics-molecular-computers-and-other-topics
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2611.03832v1
 - title: "El Agente Quntur: Agentic Active-Space Selection for CASSCF"
   year: 2026
   venue: "arXiv"
   authors: "J.B. Pérez-Sánchez, V. Roman-Ventura, O. Nieto Faza, A. Yin, A. Aspuru-Guzik, V. Bernales"
-  area: electronic-structure-methods
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2610.38145v2
 - title: "Agentic AI systems for scientific discovery"
   year: 2026
@@ -89,7 +86,7 @@
   year: 2026
   venue: "ChemRxiv"
   authors: "S.M. Papidocha, Y. Ogura, J. Ren, M. Saykin, S. Green, V. Bernales, A. Aspuru-Guzik"
-  area: biophysics-molecular-computers-and-other-topics
+  area: drug-discovery
   url: https://doi.org/10.26434/chemrxiv.15010755/v1
 - title: "HIP: Hessian Interatomic Potentials without derivatives"
   year: 2026
@@ -101,15 +98,13 @@
   year: 2026
   venue: "Chem"
   authors: "J.B. Pérez-Sánchez, Y. Zou, J.A. Campos-González-Angulo, M. Müller, I. Gustin, A. Wang, H. Hao, T.W. Ko, C. Choi, E.S. Isbrandt, M. Ghazi Vakili, H. Xu, C. Crebolder, V. Bernales, A. Aspuru-Guzik"
-  area: electronic-structure-methods
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://doi.org/10.1016/j.chempr.2026.103259
 - title: "El Agente Potente: High-Throughput Agentic Atomistic Simulations"
   year: 2026
   venue: "arXiv"
   authors: "T.W. Ko, J. Bai, T. Swanick, Y. Kang, C. Choi, A.Q. Jiang, A. Yin, V. Bernales, A. Aspuru-Guzik"
-  area: electronic-structure-methods
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/html/2609.14840v1
 - title: "Accelerating synthesis at scale requires a coordinated ecosystem"
   year: 2026
@@ -121,8 +116,7 @@
   year: 2026
   venue: "Reports on Progress in Physics"
   authors: "I. Gustin, L.C. Mantilla Calderón, J.B. Pérez-Sánchez, C. Crebolder, J.F. Gonthier, M.G. Vakili, Y. Nakamura, K. Panicker, M. Ramprasad, A. Yin, Z.-J. Zhang, Y. Zou, V. Bernales, A. Aspuru-Guzik"
-  area: quantum-computing
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://doi.org/10.1088/1361-6633/ae8933
 - title: "Reaction: Building trust infrastructure for agentic experimental science beyond fragile eloquence"
   year: 2026
@@ -146,14 +140,13 @@
   year: 2026
   venue: "Advanced Science"
   authors: "D. Wilczok, J. Valdés-Hernández, V. Bernales, A. Aspuru-Guzik, A. Zhavoronkov"
-  area: biophysics-molecular-computers-and-other-topics
+  area: drug-discovery
   url: https://doi.org/10.1002/advs.75947
 - title: "El Agente Seguro: An Agent for Chemical Safety"
   year: 2026
   venue: "ChemRxiv"
   authors: "Y. Kang, S.X. Leong, H.S. Park, J. Bai, S. Papidocha, Y. Zhao, R. Zhang, M. Gimeno, S. Lo, E.S. Isbrandt, H. Hao, Y. Cao, F. Katzenburg, F. Du, A. Aspuru-Guzik, V. Bernales"
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://doi.org/10.26434/chemrxiv.15004378/v2
 - title: "Molecular Knowledge Representations in the Era of Artificial Intelligence"
   year: 2026
@@ -177,8 +170,7 @@
   year: 2026
   venue: "arXiv"
   authors: "Z. Zhang, A. Yin, A. Baweja, J. Bai, I. Gustin, V. Bernales, A. Aspuru-Guzik"
-  area: quantum-computing
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2604.14609
 - title: "Reimagining Metal-Organic Framework Discovery: Integrating Experiment, Computation, and Artificial Intelligence"
   year: 2026
@@ -190,22 +182,19 @@
   year: 2026
   venue: "arXiv"
   authors: "J. Bai, A. Aldossary, T. Swanick, M. Müller, Y. Kang, C. Choi, N. Yoshikawa, Z. Zhang, J.W. Lee, T.W. Ko, A. Yin, M. Ghazi Vakili, C. Crebolder, V. Bernales, A. Aspuru-Guzik"
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2602.17902v2
 - title: "El Agente Sólido: A New Age(nt) for Solid State Simulations"
   year: 2026
   venue: "arXiv"
   authors: "S.G. Hari Kumar, Y. Zou, A. Wang, J. Valdés-Hernández, T.W. Ko, N. Yue, O. Leng, H. Xu, C. Crebolder, A. Aspuru-Guzik, V. Bernales"
-  area: energy-and-functional-materials
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2602.17886
 - title: "El Agente Estructural: An Artificially Intelligent Molecular Editor"
   year: 2026
   venue: "Angewandte Chemie International Edition (accepted)"
   authors: "C. Choi, Y. Zou, M. Müller, H. Hao, Y. Kang, J.B. Pérez-Sánchez, I. Gustin, H. Xu, A. Wang, M. Ghazi Vakili, C. Crebolder, A. Aspuru-Guzik, V. Bernales"
-  area: electronic-structure-methods
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2602.04849
 - title: "Accelerating Catalytic Advancements through the Precision of High-Throughput Experiments & Calculations"
   year: 2026
@@ -223,8 +212,7 @@
   year: 2026
   venue: arXiv
   authors: Jiaru Bai, Yuchi Zhao, Han Hao, Elia Savino, Miroslav Bogdanovic, Derk H.W. ten Klooster, Simone Pilon, Timothy Noël, Yang Cao, Varinia Bernales, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://arxiv.org/abs/2610.23826
   citation: Jiaru Bai, Yuchi Zhao, Han Hao, Elia Savino, Miroslav Bogdanovic, Derk H.W. ten Klooster, Simone Pilon, Timothy Noël, Yang Cao, Varinia Bernales, Alán Aspuru-Guzik. (2026). Self-Building Labs. 10.48550/arXiv.2610.23826.
 - title: "Colour me shocked: Exact Molecular Hessians from local MLIPs in O(N) time using sparse differentiation!"
@@ -237,15 +225,13 @@
   year: 2026
   venue: arXiv
   authors: Marcel Müller, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, Sujoy Das, Sergio Pablo García Carrillo, Yeonghun Kang, Juan B. Pérez-Sánchez, Simone Pilon, Martin Fitzner, Timothy Noël, Frank Gu, Varinia Bernales, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://arxiv.org/abs/2609.04564
   citation: "Müller, Marcel, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, et al. ‘La Agente Óptima: Towards Agentic Self-Driving Laboratories’. *arXiv \\[Cs.AI\\]*, 2026. arXiv. http://arxiv.org/abs/2609.04564."
 - title: MoSeS Enables Autonomous Chromatography Operation through Programmable Analytical Expertise
   year: 2026
   authors: Mohammad Haddadnia, Malcolm Sim, Han Hao, Kazuhiro Hotta, Martin Seifrid, Dennis Fedotov, Tony C. Wu, Shi Xuan Leong, Felix Strieth-Kalthoff, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008042/v1
   citation: "Mohammad Haddadnia, Malcolm Sim, Han Hao, Kazuhiro Hotta, Martin Seifrid, Dennis Fedotov, Tony C. Wu, Shi Xuan Leong, Felix Strieth-Kalthoff, Alán Aspuru-Guzik MoSeS Enables Autonomous Chromatography Operation through Programmable Analytical Expertise. *ChemRxiv*. 30 August 2026.DOI: [https://doi.org/10.26434/chemrxiv.15008042/v1](https://doi.org/10.26434/chemrxiv.15008042/v1)"
 - title: Active Learning‐Accelerated Discovery of Fibrous Hydrogels with Tissue‐Mimetic Viscoelasticity
@@ -260,7 +246,7 @@
   year: 2026
   venue: Expert Opinion
   authors: Mohammad Ghazi Vakili, Alessandro S. Nascimento, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
+  area: drug-discovery
   url: https://doi.org/10.1080/17460441.2026.2629854
   citation: Mohammad Ghazi Vakili, Alessandro S. Nascimento, Alán Aspuru-Guzik. Expert Opinion (2026)
 - title: Photochemical post-functionalization of polystyrene enables accelerated chemical recycling
@@ -274,8 +260,7 @@
   year: 2025
   venue: "Digital Discovery"
   authors: "M.A. Gaidimas, A. Mandal, P. Chen, S.X. Leong, G.-H. Kim, A. Talekar, K.O. Kirlikovali, K. Darvish, O.K. Farha, V. Bernales, A. Aspuru-Guzik"
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1039/d5dd00384a
 - title: "Schema for In-Context Learning"
   year: 2025
@@ -322,7 +307,7 @@
   year: 2025
   venue: arXiv
   authors: Luis Mantilla Calderón, Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://arxiv.org/abs/2508.19015
   citation: Luis Mantilla Calderón, Alán Aspuru-Guzik. arXiv (2025)
 - title: Boosting the predictive power of protein representations with a corpus of text annotations
@@ -364,16 +349,14 @@
   year: 2025
   venue: Polyhedron
   authors: Alan Aspuru-Guzik, Varinia Bernales
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://www.sciencedirect.com/journal/polyhedron
   citation: Alan Aspuru-Guzik, Varinia Bernales. Polyhedron (2025)
 - title: Material intelligence by the convergence of artificial intelligence and robotic platforms
   year: 2025
   venue: Nexus
   authors: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert L.Z. Hoye, Xiaobo Li, Samantha Y. Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.cell.com/nexus/fulltext/S2950-1601(25)00030-0
   citation: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert L.Z. Hoye, Xiaobo Li, Samantha Y. Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao. Nexus (2025)
 - title: Arbitrary Boundary Conditions and Constraints in Quantum Algorithms for Differential Equations via Penalty Projections
@@ -415,16 +398,14 @@
   year: 2025
   venue: Matter
   authors: Yunheng Zou, Austin H. Cheng, Abdulrahman Aldossary, Jiaru Bai, Shi Xuan Leong, Jorge Arturo Campos-Gonzalez-Angulo, Changhyeok Choi, Cher Tian Ser, Gary Tom, Andrew Wang, Zijian Zhang, Ilya Yakavets, Han Hao, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/agents.svg
+  area: agents-for-science
   url: https://www.cell.com/matter/fulltext/S2590-2385(25)00306-6
   citation: Yunheng Zou, Austin H. Cheng, Abdulrahman Aldossary, Jiaru Bai, Shi Xuan Leong, Jorge Arturo Campos-Gonzalez-Angulo, Changhyeok Choi, Cher Tian Ser, Gary Tom, Andrew Wang, Zijian Zhang, Ilya Yakavets, Han Hao, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik. Arxiv (2025)
 - title: A self-driving lab for discovering tunable and soluble organic lasers
   year: 2025
   venue: ChemRxiv
   authors: Hyun Suk Park, Mahdi Mazaheri, Changhyeok Choi, Han Hao, Davide Avagliano, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.26434/chemrxiv-2025-0vr9f
   citation: Hyun Suk Park, Mahdi Mazaheri, Changhyeok Choi, Han Hao, Davide Avagliano, and Alán Aspuru-Guzik. "A self-driving lab for discovering tunable and soluble organic lasers." (2025).
 - title: Faster Algorithmic Quantum and Classical Simulations by Corrected Product Formulas
@@ -438,16 +419,14 @@
   year: 2025
   venue: arXiv preprint
   authors: Yuchi Zhao, Miroslav Bogdanovic, Chengyuan Luo, Steven Tohme, Kourosh Darvish, Alán Aspuru-Guzik, Florian Shkurti, Animesh Garg
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.arxiv.org/abs/2502.04531
   citation: 'Yuchi Zhao, Miroslav Bogdanovic, Chengyuan Luo, Steven Tohme, Kourosh Darvish, Alán Aspuru-Guzik, Florian Shkurti, and Animesh Garg. "AnyPlace: Learning Generalized Object Placement for Robot Manipulation." (2025).'
 - title: "ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization"
   year: 2025
   venue: Matter
   authors: Kourosh Darvish, Marta Skreta, Yuchi Zhao, Naruki Yoshikawa, Sagnik Som, Miroslav Bogdanovic , Yang Cao, Han Hao, Haoping Xu, Al´an Aspuru-Guzik, Animesh Garg, Florian Shkurti
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.cell.com/matter/fulltext/S2590-2385(24)00542-3
   citation: "Darvish, Kourosh, Marta Skreta, Yuchi Zhao, Naruki Yoshikawa, Sagnik Som, Miroslav Bogdanovic, Yang Cao, et al. ‘ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization’. Matter 8, no. 2 (5 February 2025). https://doi.org/10.1016/j.matt.2024.10.015."
 - title: "Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts"
@@ -482,8 +461,7 @@
   year: 2025
   venue: Nature Reviews Chemistry
   authors: Shi Xuan Leong, Caleb E. Griesbach, Rui Zhang, Kourosh Darvish, Yuchi Zhao, Abhijoy Mandal, Yunheng Zou, Han Hao, Varinia Bernales, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1038/s41570-025-00747-x
   citation: Shi Xuan Leong, Caleb E. Griesbach, Rui Zhang, Kourosh Darvish, Yuchi Zhao, Abhijoy Mandal, Yunheng Zou, Han Hao, Varinia Bernales, Alán Aspuru-Guzik. ChemRxiv (2024)
 - title: Stiefel Flow Matching for Moment-Constrained Structure Elucidation
@@ -518,8 +496,7 @@
   year: 2024
   venue: Device
   authors: Sergio Pablo-García, Ángel García, Gun Deniz Akkoc, Malcolm Sim, Yang Cao, Maxine Somers, Chance Hattrick, Naruki Yoshikawa, Dominik Dworschak, Han Hao, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1016/j.device.2024.100567
   citation: Pablo-García, Sergio, Ángel García, Gun Deniz Akkoc, Dominik Dworschak, Han Hao, and Alán Aspuru-Guzik. "An Affordable Platform for Automated Synthesis and Electrochemical Characterization." Device, 2024
 - title: Automated electrosynthesis reaction mining with multimodal large language models (MLLMs)
@@ -533,15 +510,14 @@
   year: 2024
   venue: Science
   authors: Felix Strieth-Kalthoff, Han Hao, Vandana Rathore, Joshua Derasp, Théophile Gaudin, Nicholas H. Angello, Martin Seifrid, Ekaterina Trushina, Mason Guy, Junliang Liu, Xun Tang, Masashi Mamada, Wesley Wang, Tuul Tsagaantsooj, Cyrille Lavigne, Robert Pollice, Tony C. Wu, Kazuhiro Hotta, Leticia Bodo, Shangyu Li, Mohammad Haddadnia, Agnieszka Wolos, Rafal Roszak, Cher-Tian Ser, Carlota Bozal-Ginesta, Riley J. Hickman, Jenya Vestfrid, Andrés Aguilar-Gránda, Elena L. Klimareva, Ralph C. Sigerson, Wenduan Hou, Daniel Gahler, Slawomir Lach, Adrian Warzybok, Oleg Borodin, Simon Rohrbach, Benjamin Sanchez-Lengeling, Chihaya Adachi, Bartosz A. Grzybowski, Leroy Cronin, Jason E. Hein, Martin D. Burke, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1126/science.adk9227
   citation: 'Felix Strieth-Kalthoff, Han Hao, et al., "Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters", Science (2024), 384, eadk9227. DOI: 10.1126/science.adk9227'
 - title: Application of Established Computational Techniques to Identify Potential SARS-CoV-2 Nsp14-MTase Inhibitors in Low Data Regimes
   year: 2024
   venue: Digital Discovery
   authors: AkshatKumar Nigam, Matthew F. D. Hurley, Fengling Li, Eva Konkoľová, Martin Klíma, Jana Trylčová, Robert Pollice, Süleyman Selim Çinaroǧlu, Roni Levin-Konigsberg, Jasemine Handjaya, Matthieu Schapira, Irene Chau, Sumera Perveen, Ho-Leung Ng, H. Ümit Kaniskan, Yulin Han, Sukrit Singh, Christoph Gorgulla, Anshul Kundaje, Jian Jin, Vincent A. Voelz, Jan Weber, Radim Nencka, Evzen Boura, Masoud Vedadi and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: drug-discovery
   url: https://doi.org/10.1039/D4DD00006D
   citation: Nigam, AkshatKumar, Matthew FD Hurley, Fengling Lu, Eva Konkoľová, Martin Klima, Jana Trylčová, Robert Pollice et al. "Application of Established Computational Techniques to Identify Potential SARS-CoV-2 Nsp14-MTase Inhibitors in Low Data Regimes." Digital Discovery (2024).
 - title: High-Order Randomized Compiler for Hamiltonian Simulation
@@ -604,8 +580,7 @@
   year: 2024
   venue: RSC Digital Discovery
   authors: Stanley Lo, Sterling Baird, Joshua Schrier, Ben J Blaiszik, Nessa Carson, Ian Foster, Andres Aguilar-Granda, Sergei V. Kalinin, Benji Maruyama, Maria Politi, Helen Tran, Taylor D. Sparks, Alan Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1039/D3DD00223C
   citation: "Lo, Stanley, Sterling Baird, Joshua Schrier, Ben J. Blaiszik, Nessa Carson, Ian Foster, Andrés Aguilar-Granda, et al. “Review of Low-Cost Self-Driving Laboratories in Chemistry and Materials Science: The ‘Frugal Twin’ Concept.” Digital Discovery, February 15, 2024. https://doi.org/10.1039/D3DD00223C."
 - title: Quantum Computing-Enhanced Algorithm Unveils Novel Inhibitors for KRAS
@@ -675,15 +650,14 @@
   year: 2023
   venue: Autonomous Robots
   authors: Naruki Yoshikawa, Marta Skreta, Kourosh Darvish, Sebastian Arellano-Rubach, Zhi Ji, Lasse Bjørn Kristensen, Andrew Zou Li, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Florian Shkurti, Animesh Garg
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1007/s10514-023-10136-2
   citation: Yoshikawa, Naruki, Marta Skreta, Kourosh Darvish, Sebastian Arellano-Rubach, Zhi Ji, Lasse Bjørn Kristensen, Andrew Zou Li, et al. “Large Language Models for ChemistLarge language models for chemistry roboticsry Robotics.” Autonomous Robots, 2023. https://doi.org/10.1007/s10514-023-10136-2.
 - title: Towards equilibrium molecular conformation generation with GFlowNets
   year: 2023
   venue: Digital Discovery
   authors: Alexandra Volokhova, Michał Koziarski, Alex Hernández-García, Cheng-Hao Liu, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alán Aspuru-Guzik, Yoshua Bengio
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://arxiv.org/abs/2310.14782
   citation: Volokhova, Alexandra, Michał Koziarski, Alex Hernández-García, Cheng-Hao Liu, Santiago Miret, Pablo Lemos, Luca Thiede, Zichao Yan, Alán Aspuru-Guzik, and Yoshua Bengio. "Towards equilibrium molecular conformation generation with GFlowNets." arXiv preprint arXiv:2310.14782 (2023).
 - title: Reflection-Equivariant Diffusion for 3D Structure Determination from Isotopologue Rotational Spectra in Natural Abundance
@@ -697,16 +671,14 @@
   year: 2023
   venue: Digital Discovery
   authors: Naruki Yoshikawa, Kourosh Darvish, Mohammad Ghazi Vakili, Animesh Garg, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1039/D3DD00115F
   citation: "‌Yoshikawa, Naruki, Kourosh Darvish, Animesh Garg, and Alan Aspuru-Guzik. “Digital Pipette: Open Hardware for Liquid Transfer in Self-Driving Laboratories,” Digital Discovery, (2023). https://doi.org/10.1039/D3DD00115F."
 - title: Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters
   year: 2023
   venue: ChemRxiv
   authors: Felix Strieth-Kalthoff, Han Hao, Vandana Rathore, Joshua Derasp, Théophile Gaudin, Nicholas H. Angello, Martin Seifrid, Ekaterina Trushina, Mason Guy, Junliang Liu, Xun Tang, Masashi Mamada, Wesley Wang, Tuul Tsagaantsooj, Cyrille Lavigne, Robert Pollice, Tony C. Wu, Kazuhiro Hotta, Leticia Bodo, Shangyu Li, Mohammad Haddadnia, Agnieszka Wolos, Rafal Roszak, Cher-Tian Ser, Carlota Bozal-Ginesta, Riley J. Hickman, Jenya Vestfrid, Andrés Aguilar-Gránda, Elena L. Klimareva, Ralph C. Sigerson, Wenduan Hou, Daniel Gahler, Slawomir Lach, Adrian Warzybok, Oleg Borodin, Simon Rohrbach, Benjamin Sanchez-Lengeling, Chihaya Adachi, Bartosz A. Grzybowski, Leroy Cronin, Jason E. Hein, Martin D. Burke, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://chemrxiv.org/engage/chemrxiv/article-details/6509b003ed7d0eccc3d2f70f
   citation: Felix Strieth-Kalthoff, Han Hao, et al., "Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters", ChemRxiv (2023), https://doi.org/10.26434/chemrxiv-2023-wqp0d
 - title: "DELFI: A computer oracle for recommending the best density functional for excited states calculations"
@@ -727,8 +699,7 @@
   year: 2023
   venue: ChemRxiv
   authors: Malcolm Sim, Mohammad Ghazi Vakili, Felix Street-Kalthoff, Han Hao, Riley Hickman, Santiago Miret, Sergio Pablo-Garcia, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://chemrxiv.org/engage/chemrxiv/article-details/64cbe80adfabaf06ffa61204
   citation: 'Sim, Malcolm et al. "ChemOS 2.0: an orchestration architecture for chemical self-driving laboratories." ChemRxiv, 10.26434. https://chemrxiv.org/engage/chemrxiv/article-details/64cbe80adfabaf06ffa61204'
 - title: Partitioning Quantum Chemistry Simulations with Clifford Circuits
@@ -784,7 +755,7 @@
   year: 2023
   venue: bioRxiv
   authors: Christoph Gorgulla, AkshatKumar Nigam, Matt Koop, Suleyman S Cinaroglu, Christopher Secker, Mohammad Haddadnia, Abhishek Kumar, Yehor Malets, Alexander Hasson, Roni Levin-Konigsberg, Dmitry Radchenko, Aditya Kumar, Minko Gehev, Ming Tang, Minkai Li, Pierre-Yves Aquilanti, Henry Gabb, Amr Alhossary, Gerhard Wagner, Alan Aspuru-Guzik, Yurii S Moroz, Konstantin Fackeldey, Haribabu Arthanari
-  area: ai-for-discovery-and-self-driving-labs
+  area: drug-discovery
   url: https://www.biorxiv.org/content/10.1101/2023.04.25.537981v1.abstract
   citation: Chicago style
 - title: "Group SELFIES: A Robust Fragment-Based Molecular String Representation"
@@ -798,8 +769,7 @@
   year: 2023
   venue: arXiv
   authors: Naruki Yoshikawa, Andrew Zou Li, Kourosh Darvish, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Animesh Garg, Florian Shkurti
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.48550/arXiv.2212.09672
   citation: Yoshikawa, Naruki, Andrew Zou Li, Kourosh Darvish, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Animesh Garg, and Florian Shkurti. “Chemistry Lab Automation via Constrained Task and Motion Planning.” arXiv preprint. March, 2023. https://doi.org/10.48550/arXiv.2212.09672.
 - title: "Errors are Useful Prompts: Instruction Guided Task Programming with Verifier-Assisted Iterative Prompting"
@@ -827,8 +797,7 @@
   year: 2022
   venue: Science
   authors: N.H. Angello, V. Rathore, W. Beker, A. Wolos, E.R. Jira, R. Roszak, T.C. Wu, C.M. Schroeder, A. Aspuru-Guzik, B.A. Grzybowski, M.D. Burke.
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.science.org/doi/10.1126/science.adc8743
   citation: "Angello, Nicholas H., Vandana Rathore, Wiktor Beker, Agnieszka Wołos, Edward R. Jira, Rafał Roszak, Tony C. Wu, et al. “Closed-Loop Optimization of General Reaction Conditions for Heteroaryl Suzuki-Miyaura Coupling.” *Science* 378, no. 6618 (October 28, 2022): 399–405. https://doi.org/10.1126/science.adc8743."
 - title: Reinforcement learning supercharges redox flow batteries
@@ -842,8 +811,7 @@
   year: 2022
   venue: Accounts of Chemical Research
   authors: Martin Seifrid, Robert Pollice, Andrés Aguilar-Granda, Zamyla Morgan Chan, Kazuhiro Hotta, Cher Tian Ser, Jenya Vestfrid, Tony C. Wu, and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1021/acs.accounts.2c00220
   citation: "M. Seifrid, R. Pollice, A. Aguilar-Granda, Z. Morgan Chan, K. Hotta, C. T. Ser, J. Vestfrid, T. C. Wu, A. Aspuru-Guzik, Autonomous Chemical Experiments: Challenges and Perspectives on Establishing a Self-Driving Lab. Acc. Chem. Res. (2022)"
 - title: "Curiosity in exploring chemical spaces: intrinsic rewards for molecular reinforcement learning"
@@ -913,7 +881,7 @@
   year: 2021
   venue: Advanced Drug Delivery Reviews
   authors: Pauric Bannigan, , Matteo Aldeghi, Zeqing Bao, Florian Häse, Alán Aspuru-Guzik, and Christine Allen
-  area: ai-for-discovery-and-self-driving-labs
+  area: drug-discovery
   url: https://www.sciencedirect.com/science/article/pii/S0169409X21001800
   citation: 'Pauric Bannigan, , Matteo Aldeghi, Zeqing Bao, Florian Häse, Alán Aspuru-Guzik, and Christine Allen. "Machine learning directed drug formulation development".*Advanced Drug Delivery Reviews* 175 (2021): 113806.'
 - title: "Routescore: Punching the Ticket to More Efficient Materials Development"
@@ -1039,8 +1007,7 @@
   year: 2021
   venue: arXiv
   authors: Riley J. Hickman, Florian Häse, Loïc M. Roch, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://arxiv.org/abs/2103.03391
   citation: 'Riley J. Hickman, , Florian Häse, Loïc M. Roch, and Alán Aspuru-Guzik. "Gemini: Dynamic Bias Correction for Autonomous Experimentation and Molecular Simulation." (2021).'
 - title: Assigning Confidence to Molecular Property Prediction
@@ -1208,8 +1175,7 @@
   year: 2020
   venue: Lab on a Chip
   authors: Zhong, Junjie, Jason, Riordon, Tony C., Wu, Harrison, Edwards, Aaron R., Wheeler, Keith, Pardee, Alán, Aspuru-Guzik, David, Sinton
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://pubs.rsc.org/en/content/articlelanding/2020/LC/C9LC01042D#!divAbstract
   citation: 'Zhong, Junjie, Jason, Riordon, Tony C., Wu, Harrison, Edwards, Aaron R., Wheeler, Keith, Pardee, Alán, Aspuru-Guzik, and David, Sinton. "When robotics met fluidics".*Lab Chip* 20 (2020): 709-716.'
 - title: Inverse Design of Nanoporous Crystalline Reticular Materials with Deep Generative Models
@@ -1271,8 +1237,7 @@
   year: 2020
   venue: Current Opinion in Green and Sustainable Chemistry
   authors: Martha M. Flores-Leonar, Luis M. Mejía-Mendoza, Andrés Aguilar-Granda, Benjamin Sanchez-Lengeling, Hermann Tribukait, Carlos Amador-Bedolla, Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.sciencedirect.com/science/article/pii/S2452223620300596
   citation: 'Martha M. Flores-Leonar, , Luis M. Mejía-Mendoza, Andrés Aguilar-Granda, Benjamin Sanchez-Lengeling, Hermann Tribukait, Carlos Amador-Bedolla, and Alán Aspuru-Guzik. "Materials Acceleration Platforms: on the way to autonomous experimentation".*Current Opinion in Green and Sustainable Chemistry* (2020): 100370.'
 - title: "Quantum computer-aided design: digital quantum simulation of quantum processors"
@@ -1341,7 +1306,7 @@
   year: 2020
   venue: ChemRxiv
   authors: Florian Häse, Teresa Tamayo-Mendoza, Carmen Boixo, Jonathan Romero, Loic Roch and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: self-driving-labs
   url: https://chemrxiv.org/articles/Autonomous_Titration_for_Chemistry_Classrooms_Preparing_Students_for_Digitized_Chemistry_Laboratories/12097908
   image: /images/publications/322-f978dc.png
   citation: "F. Häse, T. Tamayo-Mendoza, C. Boixo, J. Romero, L. Roch and A. Aspuru-Guzik, *Autonomous Titration for Chemistry Classrooms: Preparing Students for Digitized Chemistry Laboratories*, ChemRxiv: 12097908 (2020)"
@@ -1396,7 +1361,7 @@
   year: 2020
   venue: Journal of Chemical Education
   authors: Santiago Vargas, Siavash Zamirpour, Shreya Menon, Arielle Rothman, Florian Häse, Teresa Tamayo-Mendoza, Jonathan Romero, Sukin Sim, Tim Menke and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: self-driving-labs
   url: https://pubs.acs.org/doi/full/10.1021/acs.jchemed.9b00603
   image: /images/publications/picture_294-dd3226.png
   citation: "S. Vargas, S. Zamirpour, S. Menon, A. Rothman, F. Häse, T. Tamayo-Mendoza, J. Romero, S. Sim, T. Menke and A. Aspuru-Guzik, *Team-Based Learning for Scientific Computing and Automated Experimentation: Visualization of Colored Reactions*, Journal of Chemical Education **97**, 689-694 (2020)"
@@ -1404,7 +1369,7 @@
   year: 2020
   venue: ACS Applied Energy Materials
   authors: Graziela C. Sedenho, Diana De Porcellinis, Yan Jing, Emily Kerr, Luis Martin Mejia-Mendoza, Álvaro Vazquez-Mayagoitia, Alán Aspuru-Guzik, Roy G. Gordon, Frank N. Crespilho and Michael J. Aziz
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acsaem.9b02357
   image: /images/publications/picture_296-855986.png
   citation: G. C. Sedenho, D. De Porcellinis, Y. Jing, E. Kerr, L. M. Mejia-Mendoza, Á. Vazquez-Mayagoitia, A. Aspuru-Guzik, R. G. Gordon, F. N. Crespilho and M. J. Aziz, *Effect of Molecular Structure of Quinones and Carbon Electrode Surfaces on the Interfacial Electron Transfer Process*, ACS Applied Energy Materials **3**, 1933-1943 (2020)
@@ -1515,7 +1480,7 @@
   year: 2019
   venue: Nature Biotechnology
   authors: Alex Zhavoronkov, Yan A. Ivanenkov, Alex Aliper, Mark S. Veselov, Vladimir A. Aladinskiy, Anastasiya V. Aladinskaya, Victor A. Terentiev, Daniil A. Polykovskiy, Maksim D. Kuznetsov, Arip Asadulaev, Yury Volkov, Artem Zholus, Rim R. Shayakhmetov, Alexander Zhebrak, Lidiya I. Minaeva, Bogdan A. Zagribelnyy, Lennart H. Lee, Richard Soll, David Madge, Li Xing, Tao Guo, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: drug-discovery
   url: https://www.nature.com/articles/s41587-019-0224-x
   image: /images/publications/picture_284-82040f.png
   citation: A. Zhavoronkov, Y. A. Ivanenkov, A. Aliper, M. S. Veselov, V. A. Aladinskiy, A. V. Aladinskaya, V. A. Terentiev, D. A. Polykovskiy, M. D. Kuznetsov, A. Asadulaev, Y. Volkov, A. Zholus, R. R. Shayakhmetov, A. Zhebrak, L. I. Minaeva, B. A. Zagribelnyy, L. H. Lee, R. Soll, D. Madge, L. Xing, T. Guo and A. Aspuru-Guzik, *Deep learning enables rapid identification of potent DDR1 kinase inhibitors*, Nature Biotechnology **37,** 1038−1040, (2019)
@@ -1562,7 +1527,7 @@
   year: 2019
   venue: Chemical Science
   authors: Daniel P. Tabor, Valerie A. Chiykowski, Pascal Friederich, Yang Cao, David J. Dvorak, Curtis P. Berlinguette and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.rsc.org/en/Content/ArticleLanding/2019/SC/C9SC01491H#!divAbstract
   image: /images/publications/picture_280-6b3e9b.png
   citation: D. P. Tabor, V. Chiykowski, P. Friederich, Y. Cao, D. Dvorak, C. P. Berlinguette and A. Aspuru Guzik, *Design rules for high mobility xanthene-based hole transport materials*, Chemical Science **10**, 8360-8366 (2019)
@@ -1578,8 +1543,7 @@
   year: 2019
   venue: Science Advances
   authors: Benjamin P. MacLeod, Fraser G. L. Parlane, Thomas D. Morrissey, Florian Häse, Loïc M. Roch, Kevan E. Dettelbach, Raphaell Moreira, Lars P. E. Yunker, Michael B. Rooney, Joseph R. Deeth, Veronica Lai, Gordon J. Ng, Henry Situ, Ray H. Zhang, Michael S. Elliott, Ted H. Haley, David J. Dvorak, Alán Aspuru-Guzik, Jason E. Hein and Curtis P. Berlinguette
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://advances.sciencemag.org/content/6/20/eaaz8867
   image: /images/publications/picture_315-11b3d7.png
   citation: B. P. MacLeod, F. G. L. Parlane, T. D. Morrissey, F. Häse, L. M. Roch, K. E. Dettelbach, R. Moreira, L. P. E. Yunker, M. B. Rooney, J. R. Deeth, V. Lai, G. J. Ng, H. Situ, R. H. Zhang, M. S. Elliott, T. H. Haley, D. J. Dvorak, A. Aspuru-Guzik, J. E. Hein and C. P. Berlinguette, *Self-driving laboratory for accelerated discovery of thin-film materials*, *Science Advances 6. 20(2020)*
@@ -1606,7 +1570,7 @@
   year: 2019
   venue: arXiv
   authors: Mario Krenn, Florian Häse, AkshatKumar Nigam, Pascal Friederich and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://iopscience.iop.org/article/10.1088/2632-2153/aba947
   image: /images/publications/picture_314-2b0f01.png
   citation: "M. Krenn, F. Häse, A. Nigam, P. Friederich and A. Aspuru-Guzik, *Self-Referencing Embedded Strings (SELFIES): A 100% robust molecular string representation*, *Mach. Learn.: Sci. Technol.***1** 045024"
@@ -1622,7 +1586,7 @@
   year: 2019
   venue: Journal of Materials Chemistry A
   authors: Daniel P. Tabor, Rafael Gómez-Bombarelli, Liuchuan Tong, Roy G. Gordon, Michael J. Aziz and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.rsc.org/en/Content/ArticleLanding/2019/TA/C9TA03219C#!divAbstract
   image: /images/publications/picture_277-009a6e.png
   citation: "D. Tabor, R. Gómez-Bombarelli, L. Tong, R. G. Gordon, M. J. Aziz and A. Aspuru-Guzik, *Mapping the frontiers of quinone stability in aqueous media: implications for organic aqueous redox flow batteries*, Journal of Materials Chemistry A **7**, 12833-12841 (2019)"
@@ -1630,7 +1594,7 @@
   year: 2019
   venue: ChemRxiv
   authors: Si Yue Guo, Pascal Friederich, Yudong Cao, Tony Wu, Christopher Forman, Douglas Mendoza, Matthias Degroote, Andrew Cavell, Veronica Krasecki, Riley Hickman, Abhishek Sharma, Leroy Cronin, Nathan Gianneschi, Randall Goldsmith and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://chemrxiv.org/articles/A_Molecular_Computing_Approach_to_Solving_Optimization_Problems_via_Programmable_Microdroplet_Arrays/10250897
   image: /images/publications/picture_321-94b8ce.png
   citation: "S. Y. Guo, P. Friederich, Y. Cao, T. Wu, C. Forman, D. Mendoza, M. Degroote, A. Cavell, V. Krasecki, R. Hickman, A. Sharma, L. Cronin, N. Gianneschi, R. Goldsmith and A. Aspuru-Guzik, *A Molecular Computing Approach to Solving Optimization Problems via Programmable Microdroplet Arrays*, ChemRxiv: 10250897, (2019)"
@@ -1638,7 +1602,7 @@
   year: 2019
   venue: Journal of the American Chemical Society
   authors: Marc-Antoni Goulet, Liuchuan Tong, Daniel A. Pollack, Daniel P. Tabor, Susan A. Odom, Alán Aspuru-Guzik, Eugene E. Kwan, Roy G. Gordon and Michael J. Aziz
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/jacs.8b13295
   image: /images/publications/picture_279-287a86.png
   citation: M. Goulet, L. Tong, D. A. Pollack, D. P. Tabor, S. A. Odom, A. Aspuru-Guzik, E. E. Kwan, R. G. Gordon and M. J. Aziz, *Extending the Lifetime of Organic Flow Batteries via Redox State Management, Extending the Lifetime of Organic Flow Batteries via Redox State Management*, Journal of the American Chemical Society **141**, 8014-8019 (2019)
@@ -1646,7 +1610,7 @@
   year: 2019
   venue: Nature Chemistry
   authors: Alán Aspuru-Guzik, Mu-Hyun Baik, Shankar Balasubramanian, Rahul Banerjee, Suzanne Bart, Nadine Borduas-Dedekind, Sukbok Chang, Peng Chen, Clemence Corminboeuf, François-Xavier Coudert, Leroy Cronin, Cathleen Crudden, Tanja Cuk, Abigail G. Doyle, Chunhai Fan, Xinliang Feng, Danna Freedman, Shuhei Furukawa, Suhrit Ghosh, Frank Glorius, Malika Jeffries-EL, Nathalie Katsonis, Ang Li, Sara Snogerup Linse, Silvia Marchesan, Nuno Maulide, Anat Milo, Alison R. H. Narayan, Panče Naumov, Cristina Nevado, Tebello Nyokong, Rosa Palacin, Marc Reid, Carol Robinson, Gregory Robinson, Richmond Sarpong, Corinna Schindler, Gabriela S. Schlau-Cohen, Timothy W. Schmidt, Roberta Sessoli, Yang Shao-Horn, Hanadi Sleiman, John Sutherland, Annette Taylor, Akif Tezcan, Mariola Tortosa, Aron Walsh, Allan J. B. Watson, Bert M. Weckhuysen, Emily Weiss, Daniela Wilson, Vivian W.-W. Yam, Xueming Yang, Jackie Y. Ying, Tehshik Yoon, Shu-Li You, Aldo J. G. Zarbin and Hua Zhang
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://www.nature.com/articles/s41557-019-0236-7
   image: /images/publications/picture_275-d194aa.png
   citation: A. Aspuru-Guzik, M. Baik, S. Balasubramanian, R. Banerjee, S. Bart, N. Borduas-Dedekind, S. Chang, P. Chen, C. Corminboeuf, F. Coudert, L. Cronin, C. Crudden, T. Cuk, A. G. Doyle, C. Fan, X. Feng, D. Freedman, S. Furukawa, S. Ghosh, F. Glorius, M. Jeffries-EL, N. Katsonis, A. Li, S. S. Linse, S. Marchesan, N. Maulide, A. Milo, A. R. H. Narayan, P. Naumov, C. Nevado, T. Nyokong, R. Palacin, M. Reid, C. Robinson, G. Robinson, R. Sarpong, C. Schindler, G. S. Schlau-Cohen, T. W. Schmidt, R. Sessoli, Y. Shao-Horn, H. Sleiman, J. Sutherland, A. Taylor, A. Tezcan, M. Tortosa, A. Walsh, A. J. B. Watson, B. M. Weckhuysen, E. Weiss, D. Wilson, V. W.-W. Yam, X. Yang, J. Y. Ying, T. Yoon, S. You, A. J. G. Zarbin and H. Zhang, *Charting a course for chemistry*, Nature Chemistry **11**, 286–294 (2019)
@@ -1654,8 +1618,7 @@
   year: 2019
   venue: Trends in Chemistry
   authors: Florian Häse, Loïc M. Roch and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.cell.com/trends/chemistry/fulltext/S2589-5974(19)30019-X?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS258959741930019X%3Fshowall%3Dtrue
   image: /images/publications/picture_278-5c3891.png
   citation: F. Häse, L. M. Roch and A. Aspuru-Guzik, *Next-Generation Experimentation with Self-Driving Laboratories*, Trends in Chemistry **1**, 282-291 (2019)
@@ -1671,7 +1634,7 @@
   year: 2019
   venue: Advanced Energy Materials
   authors: Zhenpeng Yao, Vinay I. Hegde, Alán Aspuru‐Guzik and Chris Wolverton
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://onlinelibrary.wiley.com/doi/abs/10.1002/aenm.201802994
   image: /images/publications/picture_274-e2c362.png
   citation: Z. Yao,  V. I. Hegde, A. Aspuru‐Guzik and C. Wolverton, *Discovery of Calcium‐Metal Alloy Anodes for Reversible Ca‐Ion Batteries*, Advanced Energy Materials **9**, 1802994 (2019)
@@ -1742,8 +1705,7 @@
   year: 2018
   venue: Expert Opinion on Drug Discovery
   authors: Semion K. Saikin, Christoph Kreisbeck, Dennis Sheberla, Jill S. Becker and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://www.tandfonline.com/doi/full/10.1080/17460441.2019.1546690
   image: /images/publications/picture_272-0d9b80.png
   citation: S. K. Saikin, C. Kreisbeck, D. Sheberla, J. S. Becker and A. Aspuru-Guzik, *Closed-loop discovery platform integration is needed for artificial intelligence to make an impact in drug discovery*, Expert Opinion on Drug Discovery **14**, 1–4 (2019)
@@ -1759,7 +1721,7 @@
   year: 2018
   venue: "Journal of Physics D: Applied Physics"
   authors: Kirstin Alberi, Marco Buongiorno Nardelli, Andriy Zakutayev, Lubos Mitas, Stefano Curtarolo, Anubhav Jain, Marco Fornari, Nicola Marzari, Ichiro Takeuchi, Martin L Green, Mercouri Kanatzidis, Mike F Toney, Sergiy Butenko, Bryce Meredig, Stephan Lany, Ursula Kattner, Albert Davydov, Eric S Toberer, Vladan Stevanovic, Aron Walsh, Nam-Gyu Park, Alán Aspuru-Guzik, Daniel P Tabor, Jenny Nelson, James Murphy, Anant Setlur, John Gregoire, Hong Li, Ruijuan Xiao, Alfred Ludwig, Lane W Martin, Andrew M Rappe, Su-Huai Wei and John Perkins
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://iopscience.iop.org/article/10.1088/1361-6463/aad926
   image: /images/publications/picture_271-85a429.png
   citation: "K. Alberi, M. B. Nardelli, A. Zakutayev, L. Mitas, S. Curtarolo, A. Jain, M. Fornari, N. Marzari, I. Takeuchi, M. L Green, M. Kanatzidis, M. F Toney, S. Butenko, B. Meredig, S. Lany, U. Kattner, A. Davydov, E. S Toberer, V. Stevanovic, A. Walsh, N. Park, A. Aspuru-Guzik, D. P Tabor, J. Nelson, J. Murphy, A. Setlur, J. Gregoire, H. Li, R. Xiao, A. Ludwig, L. W Martin, A. M Rappe, S. Wei and J. Perkins, *The 2019 materials by design roadmap*, Journal of Physics D: Applied Physics **52**, 013001 (2019)"
@@ -1775,7 +1737,7 @@
   year: 2018
   venue: PLoS Computational Biology
   authors: Adrian Jinich,Avi Flamholz,Haniu Ren,Sung-Jin Kim,Benjamin Sanchez-Lengeling,Charles A. R. Cotton,Elad Noor,Alán Aspuru-Guzik, and Arren Bar-Even
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006471
   image: /images/publications/picture_260-4579ce.png
   citation: A. Jinich, A. Flamholz, H. Ren, S. Kim, B. Sanchez-Lengeling, C. A. R. Cotton, E. Noor, A. Aspuru-Guzik, and A. Bar-Even, *Quantum chemistry reveals thermodynamic principles of redox biochemistry*, PLoS Computational Biology **14**, e1006471, (2018)
@@ -1783,8 +1745,7 @@
   year: 2018
   venue: Chemical Science
   authors: Florian Häse, Loïc M. Roch, and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://doi.org/10.1039/C8SC02239A
   image: /images/publications/picture_259-cb9f9b.png
   citation: "F. Häse, L. Roch, and A. Aspuru-Guzik, *Chimera: Enabling Hierarchy Based Multi-Objective Optimization for Self-Driving Laboratories*, Chemical Science 9, 7642–7655, (2018)"
@@ -1863,8 +1824,7 @@
   year: 2018
   venue: Science Robotics
   authors: Loïc M. Roch, Florian Häse, Christoph Kreisbeck, Teresa Tamayo-Mendoza, Lars P. E. Yunker, Jason E. Hein and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://robotics.sciencemag.org/content/3/19/eaat5559
   image: /images/publications/picture_249-5647da.png
   citation: "L. M. Roch, F. Häse, C. Kreisbeck, T. Tamayo-Mendoza, L. P. E. Yunker, J. E. Hein, and A. Aspuru-Guzik, *ChemOS: Orchestrating autonomous experimentation*, Science Robotics **3**, aat5559, (2018)"
@@ -1904,7 +1864,7 @@
   year: 2018
   venue: The Journal of Physical Chemistry Letters
   authors: Doran I. G. Bennett, Pavel Malý, Christoph Kreisbeck, Rienk van Grondelle, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://doi.org/10.1021/acs.jpclett.8b00844
   image: /images/publications/picture_248-b73f01.png
   citation: D. I. G. Bennett, P. Malý, C. Kreisbeck, R. van Grondelle, and A. Aspuru-Guzik, *Mechanistic Regimes of Vibronic Transport in a Heterodimer and the Design Principle of Incoherent Vibronic Transport in Phycobiliproteins*, The Journal of Physical Chemistry Letters **9**, 2665, (2018)
@@ -1920,7 +1880,7 @@
   year: 2018
   venue: Proceedings of the National Academy of Sciences
   authors: Samuel M. Blau, Doran I. G. Bennett, Christoph Kreisbeck, Gregory D. Scholes, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://doi.org/10.1073/pnas.1800370115
   image: /images/publications/picture_262-27c5ad.png
   citation: S. M. Blau, D. I. G. Bennett, C. Kreisbeck, G. D. Scholes, and A. Aspuru-Guzik, *Local protein solvation drives direct down-conversion in phycobiliprotein PC645 via incoherent vibronic transport*, Proceedings of the National Academy of Sciences **115**, E3342–E3350, (2018)
@@ -1944,8 +1904,7 @@
   year: 2018
   venue: ChemRxiv
   authors: Loı̈c M. Roch, Florian Häse, Christoph Kreisbeck, Teresa Tamayo-Mendoza, Lars P. E. Yunker, Jason E. Hein and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: https://pubs.rsc.org/en/content/chapter/bk9781788015479-00349/978-1-78801-547-9
   image: /images/publications/picture_308-f39366.png
   citation: "L. M. Roch, F. Häse, C. Kreisbeck, T. Tamayo-Mendoza, L. P. E. Yunker, J. E. Hein and A. Aspuru-Guzik, *ChemOS: An Orchestration Software to Democratize Autonomous Discovery*, ChemRxiv: 5953606, (2018)"
@@ -1953,7 +1912,7 @@
   year: 2018
   venue: The Journal of Chemical Physics
   authors: Loni Kringle, Nicolas P. D. Sawaya, Julia Widom, Carson Adams, Michael G. Raymer, Alán Aspuru-Guzik, and Andrew H. Marcus
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://doi.org/10.1063/1.5020084
   image: /images/publications/picture_252-5eb43d.png
   citation: L. Kringle, N. P. D. Sawaya, J. Widom, C. Adams, M. G. Raymer, A. Aspuru-Guzik, and A. H. Marcus, *Temperature-dependent conformations of exciton-coupled Cy3 dimers in double-stranded DNA*, The Journal of Chemical Physics **148**, 085101, (2018)
@@ -1985,7 +1944,7 @@
   year: 2018
   venue: ACS Catalysis
   authors: P. Pagano, Qi Guo, F. Häse, H. Ye, K. Wickersham, A. Aspuru-Guzik, D. T. Major, L. Gakhar, A. Kohen, and C. M. Cheatum
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.acs.org/doi/abs/10.1021/acscatal.9b03345
   image: /images/publications/picture_307-e273f4.png
   citation: P. Pagano, Qi Guo, F. Häse, H. Ye, K. Wickersham, A. Aspuru-Guzik, D. T. Major, L. Gakhar, A. Kohen, and C. M. Cheatum, *Oscillatory Active-site Motions Correlate with Kinetic Isotope Effects in Enzymes*, Submitted, (2018)
@@ -2033,7 +1992,7 @@
   year: 2017
   venue: Physical Chemistry Chemical Physics
   authors: Liuchuan Tong, Qing Chen, Andrew A. Wong, Rafael Gómez-Bombarelli, Alán Aspuru-Guzik, Roy G. Gordon and Michael J. Aziz
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.rsc.org/en/content/articlelanding/2017/CP/C7CP05881K#!divAbstract
   image: /images/publications/picture_233-c67b0e.png
   citation: L. Tong, Q. Chen, A. A. Wong, R. Gómez-Bombarelli, A. Aspuru-Guzik, R. G. Gordon and M. J. Aziz, *UV-Vis spectrophotometry of quinone flow battery electrolyte for in situ monitoring and improved electrochemical modeling of potential and quinhydrone formation*, Physical Chemistry Chemical Physics **19**, 31684-31691 (2017)
@@ -2057,7 +2016,7 @@
   year: 2017
   venue: Joule
   authors: Steven A. Lopez, Benjamin Sanchez-Lengeling, Julio de Goes Soares and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.cell.com/joule/fulltext/S2542-4351(17)30130-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2542435117301307%3Fshowall%3Dtrue
   image: /images/publications/picture_234-f4bfad.png
   citation: S. A. Lopez, B. Sanchez-Lengeling, J. de Goes Soares and A. Aspuru-Guzik, *Design Principles and Top Non-Fullerene Acceptor Candidates for Organic Photovoltaics*, Joule **1**, 857-870 (2017)
@@ -2065,7 +2024,7 @@
   year: 2017
   venue: The Journal of Physical Chemistry C
   authors: Semion K. Saikin, Mars A. Shakirov, Christoph Kreisbeck, Uri Peskin, Yurii N. Proshin and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acs.jpcc.7b08933
   image: /images/publications/picture_231-9574ca.png
   citation: "S. K. Saikin, M. A. Shakirov, C. Kreisbeck, U. Peskin, Y. N. Proshin and A. Aspuru-Guzik, *On the Long-Range Exciton Transport in Molecular Systems: The Application to H-Aggregated Heterotriangulene Chains*, The Journal of Physical Chemistry C **121**, 24994-25002 (2017)"
@@ -2081,7 +2040,7 @@
   year: 2017
   venue: ACS Central Science
   authors: Stéphanie Valleau, Romain A. Studer, Florian Häse, Christoph Kreisbeck, Rafael G. Saer, Robert E. Blankenship, Eugene I. Shakhnovich and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acscentsci.7b00269
   image: /images/publications/picture_228-657d44.png
   citation: "S. Valleau, R. A. Studer, F. Häse, C. Kreisbeck, R. G. Saer, R. E. Blankenship, E. I. Shakhnovich and A. Aspuru-Guzik, *Absence of Selection for Quantum Coherence in the Fenna–Matthews–Olson Complex: A Combined Evolutionary and Excitonic Study*, ACS Central Science **3**, 1086-1095 (2017)"
@@ -2105,7 +2064,7 @@
   year: 2017
   venue: Small nano micro
   authors: David Coles, Lucas C. Flatten, Thomas Sydney, Emily Hounslow, Semion K. Saikin, Alán Aspuru‐Guzik, Vlatko Vedral, Joseph Kuo‐Hsiang Tang, Robert A. Taylor, Jason M. Smith and David G. Lidzey
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://onlinelibrary.wiley.com/doi/full/10.1002/smll.201701777
   image: /images/publications/picture_227-df3785.png
   citation: D. Coles, L. C. Flatten, T. Sydney, E. Hounslow, S. K. Saikin, A. Aspuru‐Guzik, V. Vedral, J. Kuo‐Hsiang Tang, R. A. Taylor, J. M. Smith and D. G. Lidzey, A Nanophotonic Structure Containing Living Photosynthetic Bacteria, Small nano micro 13, 1701777 (2017)
@@ -2113,7 +2072,7 @@
   year: 2017
   venue: The Journal of Physical Chemistry C
   authors: José Darío Perea, Stefan Langner, Michael Salvador, Benjamin Sanchez-Lengeling, Ning Li, Chaohong Zhang, Gabor Jarvas, Janos Kontos, Andras Dallos, Alán Aspuru-Guzik and Christoph J. Brabec
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acs.jpcc.7b03228
   image: /images/publications/picture_225-9f0c6b.png
   citation: J. D. Perea, S. Langner, M. Salvador, B. Sanchez-Lengeling, N. Li, C. Zhang, G. Jarvas, J. Kontos, A. Dallos, A. Aspuru-Guzik and C. J. Brabec, *Introducing a New Potential Figure of Merit for Evaluating Microstructure Stability in Photovoltaic Polymer-Fullerene Blends*, The Journal of Physical Chemistry C **121**, 18153-18161 (2017)
@@ -2121,7 +2080,7 @@
   year: 2017
   venue: Science
   authors: Joseph Goodknight and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://science.sciencemag.org/content/356/6345/1333
   image: /images/publications/picture_223-9e207f.png
   citation: J. Goodknight and A. Aspuru-Guzik, *Taking six-dimensional spectra in finite time*, Science **356**, 1333 (2017)
@@ -2153,7 +2112,7 @@
   year: 2017
   venue: Journal of the American Chemical Society
   authors: Mostafa Baghbanzadeh, Carleen M. Bowers, Dmitrij Rappoport, Tomasz Żaba, Li Yuan, Kyungtae Kang, Kung-Ching Liao, Mathieu Gonidec, Philipp Rothemund, Piotr Cyganik, Alán Aspuru-Guzik and George M. Whitesides
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/jacs.7b02770
   image: /images/publications/picture_222-7281af.png
   citation: "M. Baghbanzadeh, C. M. Bowers, D. Rappoport, T. Żaba, L. Yuan, K. Kang, K. Liao, M. Gonidec, P. Rothemund, P. Cyganik, A. Aspuru-Guzik and G. M. Whitesides, *Anomalously Rapid Tunneling: Charge Transport across Self-Assembled Monolayers of Oligo(ethylene glycol*), Journal of the American Chemical Society **139**, 7624-7631 (2017)"
@@ -2161,7 +2120,7 @@
   year: 2017
   venue: ACS Central Science
   authors: Benjamín Sánchez-Lengeling and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://pubs.acs.org/doi/10.1021/acscentsci.7b00153
   image: /images/publications/picture_220-f42a5b.png
   citation: B. Sánchez-Lengeling and A. Aspuru-Guzik, *Learning More, with Less*, ACS Central Science **3**, 275-277 (2017)
@@ -2177,7 +2136,7 @@
   year: 2017
   venue: Journal of Chemical Information and Modeling
   authors: Sungjin Kim, Adrián Jinich and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: ai-for-discovery-and-self-driving-labs
   url: https://pubs.acs.org/doi/10.1021/acs.jcim.6b00332
   image: /images/publications/picture_217-238ee8.png
   citation: "S. Kim, A. Jinich and A. Aspuru-Guzik, *MultiDK: A Multiple Descriptor Multiple Kernel Approach for Molecular Discovery and Its Application to Organic Flow Battery Electrolytes*, Journal of Chemical Information and Modeling **57**, 657-668 (2017)"
@@ -2185,7 +2144,7 @@
   year: 2017
   venue: ACS Central Science
   authors: Alexander J. Wagner, Dmitry Yu. Zubarev, Alán Aspuru-Guzik and Donna G. Blackmond
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.acs.org/doi/10.1021/acscentsci.7b00085
   image: /images/publications/picture_219-e569a7.png
   citation: A. J. Wagner, D. Yu. Zubarev, A. Aspuru-Guzik and D. G. Blackmond, *Chiral Sugars Drive Enantioenrichment in Prebiotic Amino Acid Synthesis*, ACS Central Science **3**, 322-328 (2017)
@@ -2201,14 +2160,14 @@
   year: 2017
   venue: La Recherche
   authors: Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: self-driving-labs
   image: /images/publications/picture_229-bec77b.png
   citation: A. Aspuru-Guzik, L’aube des robots chimistes autonomes, La Recherche **529**, (2017).
 - title: Using coherence to enhance function in chemical and biophysical systems
   year: 2017
   venue: Nature
   authors: Gregory D. Scholes, Graham R. Fleming, Lin X. Chen, Alán Aspuru-Guzik, Andreas Buchleitner, David F. Coker, Gregory S. Engel, Rienk van Grondelle, Akihito Ishizaki, David M. Jonas, Jeff S. Lundeen, James K. McCusker, Shaul Mukamel, Jennifer P. Ogilvie, Alexandra Olaya-Castro, Mark A. Ratner, Frank C. Spano, K. Birgitta Whaley and Xiaoyang Zhu
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://www.nature.com/articles/nature21425
   image: /images/publications/picture_216-ac0046.png
   citation: G. D. Scholes, G. R. Fleming, L. X. Chen, A. Aspuru-Guzik, A. Buchleitner, D. F. Coker, G. S. Engel, R. van Grondelle, A. Ishizaki, D. M. Jonas, J. S. Lundeen, J. K. McCusker, S. Mukamel, J. P. Ogilvie, A. Olaya-Castro, M. A. Ratner, F. C. Spano, K. B. Whaley and X. Zhu, *Using coherence to enhance function in chemical and biophysical systems*, Nature **543**, 647–656 (2017)
@@ -2224,7 +2183,7 @@
   year: 2016
   venue: Macromolecules
   authors: J. Terence Blaskovits, Thomas Bura, Serge Beaupré, Steven A. Lopez, Carl Roy, Julio de Goes Soares, Adam Oh, Jesse Quinn, Yuning Li, Alán Aspuru-Guzik and Mario Leclerc
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acs.macromol.6b02365
   image: /images/publications/picture_215-5f037c.png
   citation: J. T. Blaskovits, T. Bura, S. Beaupré, S. A. Lopez, C. Roy, J. de Goes Soares, A. Oh, J. Quinn, Y. Li, A. Aspuru-Guzik and M. Leclerc, *A Study of the Degree of Fluorination in Regioregular Poly(3-hexylthiophene)*, Macromolecules **50**, 162-174 (2017)
@@ -2232,7 +2191,7 @@
   year: 2016
   venue: Advanced Energy Materials
   authors: Michael R. Gerhardt, Liuchuan Tong, Rafael Gómez‐Bombarelli, Qing Chen, Michael P. Marshak, Cooper J. Galvin, Alán Aspuru‐Guzik, Roy G. Gordon and Michael J. Aziz
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://onlinelibrary.wiley.com/doi/abs/10.1002/aenm.201601488
   image: /images/publications/picture_221-51661d.png
   citation: M. R. Gerhardt, L. Tong, R. Gómez‐Bombarelli, Q. Chen, M. P. Marshak, C. J. Galvin, A. Aspuru‐Guzik, R. G. Gordon and M. J. Aziz, *Anthraquinone Derivatives in Aqueous Flow Batteries*, Advanced Energy Materials **7**, 1601488 (2017)
@@ -2240,7 +2199,7 @@
   year: 2016
   venue: Chemical Science
   authors: David Gelbwaser-Klimovsky and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.rsc.org/en/content/articlelanding/2017/SC/C6SC04350J#!divAbstract
   image: /images/publications/picture_214-808792.png
   citation: D. Gelbwaser-Klimovsky and  A. Aspuru-Guzik, *On thermodynamic inconsistencies in several photosynthetic and solar cell models and how to fix them*, Chemical Science **8**, 1008-1014 (2017)
@@ -2248,7 +2207,7 @@
   year: 2016
   venue: ACS Energy Letters
   authors: David Gelbwaser-Klimovsky, Semion K. Saikin, Randall H. Goldsmith and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acsenergylett.6b00443
   image: /images/publications/picture_209-431b0e.png
   citation: D. Gelbwaser-Klimovsky, S. K. Saikin, R. H. Goldsmith and A. Aspuru-Guzik, *Optical Spectra of p-Doped PEDOT Nanoaggregates Provide Insight into the Material Disorder*, ACS Energy Letters **1**, 1100-1105 (2016)
@@ -2264,7 +2223,7 @@
   year: 2016
   venue: Nature
   authors: Alan Bernstein, Edward H. Sargent, Alán Aspuru-Guzik, Richard Cogdell, Graham R. Fleming, Rienk Van Grondelle and Mario Molina
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/news/renewables-need-a-grand-challenge-strategy-1.20717
   image: /images/publications/picture_206-0736f5.png
   citation: A. Bernstein, E. H. Sargent, A. Aspuru-Guzik, R. Cogdell, G. R. Fleming, R. Van Grondelle and M. Molina, *Renewables need a grand-challenge strategy*, Nature **538**, 30 (2016)
@@ -2272,7 +2231,7 @@
   year: 2016
   venue: Physical Review Letters
   authors: Borja Peropadre, Gian Giacomo Guerreschi, Joonsuk Huh and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.140505
   image: /images/publications/picture_205-8ca0f3.png
   citation: B. Peropadre, G. G. Guerreschi, J. Huh and A. Aspuru-Guzik, *Proposal for Microwave Boson Sampling*, Physical Review Letters **117**, 140505 (2016)
@@ -2280,7 +2239,7 @@
   year: 2016
   venue: ACS Applied Materials and Interfaces
   authors: Hea Jung Park, Monica C. So, David Gosztola, Gary P. Wiederrecht, Jonathan D. Emery, Alex B. F. Martinson, Süleyman Er, Christopher E. Wilmer, Nicolaas A. Vermeulen, Alán Aspuru-Guzik, J. Fraser Stoddart, Omar K. Farha and Joseph T. Hupp
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/10.1021/acsami.6b03307
   image: /images/publications/picture_204-78d89a.png
   citation: "H. J. Park, M. C. So, D. Gosztola, G. P. Wiederrecht, J. D. Emery, A. B. F. Martinson, S. Er, C. E. Wilmer, N. A. Vermeulen, A. Aspuru-Guzik, J. F. Stoddart, O. K. Farha and J. T. Hupp, *Layer-by-Layer Assembled Films of Perylene Diimide- and Squaraine-Containing Metal–Organic Framework-like Materials: Solar Energy Capture and Directional Energy Transfer*, ACS Applied Materials and Interfaces **8**, 24983-24988 (2016)"
@@ -2328,7 +2287,7 @@
   year: 2016
   venue: arXiv
   authors: Thomas Markovich, Martin A. Blood-Forsythe, Dmitrij Rappoport, Dasol Kim and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://arxiv.org/abs/1605.04987
   image: /images/publications/picture_299-8dcf12.png
   citation: "T. Markovich, M. A. Blood-Forsythe, D. Rappoport, D. Kim and A. Aspuru-Guzik, *Calibration of the Many-Body Dispersion Range-Separation Parameter*, arXiv: 1605.04987 (2016)"
@@ -2336,7 +2295,7 @@
   year: 2016
   venue: International Journal of Quantum Chemistry
   authors: Thomas Markovich, Samuel M. Blau, Jacob N. Sanders and Alán Aspuru‐Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.25144
   image: /images/publications/picture_194-8282d2.png
   citation: T. Markovich, S. M. Blau, J. N. Sanders and A. Aspuru‐Guzik, *Benchmarking compressed sensing, super‐resolution, and filter diagonalization*, International Journal of Quantum Chemistry **116**, 1097-1106 (2016)
@@ -2344,7 +2303,7 @@
   year: 2016
   venue: The Journal of Physical Chemistry C
   authors: Carleen M. Bowers, Dmitrij Rappoport, Mostafa Baghbanzadeh, Felice C. Simeone, Kung-Ching Liao, Sergey N. Semenov, Tomasz Żaba, Piotr Cyganik, Alán Aspuru-Guzik and George M. Whitesides
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01253
   image: /images/publications/picture_193-a5e5ea.png
   citation: C. M. Bowers, D. Rappoport, M. Baghbanzadeh, F. C. Simeone, K. Liao, S. N. Semenov, T. Żaba, P. Cyganik, A. Aspuru-Guzik and G. M. Whitesides, *Tunneling across SAMs Containing Oligophenyl Groups*, The Journal of Physical Chemistry C **120**, 11331-11337 (2016)
@@ -2368,7 +2327,7 @@
   year: 2016
   venue: Journal of Physical Chemistry Letters
   authors: Takatoshi Fujita, Sule Atahan-Evrenk, Nicolas P. D. Sawaya and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/acs.jpclett.6b00364
   image: /images/publications/picture_191-de74cb.png
   citation: "T. Fujita, S. Atahan-Evrenk, N. P. D. Sawaya and A. Aspuru-Guzik, *Coherent Dynamics of Mixed Frenkel and Charge-Transfer Excitons in Dinaphtho\\[2,3-b:2′3′-f\\]thieno\\[3,2-b\\]-thiophene Thin Films: The Importance of Hole Delocalization*, Journal of Physical Chemistry Letters **7**, 1374-1380 (2016)"
@@ -2384,7 +2343,7 @@
   year: 2016
   venue: Chemical Science
   authors: Christoph Kreisbeck and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.rsc.org/en/content/articlelanding/2016/SC/C5SC04296H#!divAbstract
   image: /images/publications/picture_196-36a053.png
   citation: C. Kreisbeck and A. Aspuru-Guzik, *Efficiency of energy funneling in the photosystem II supercomplex of higher plants*, Chemical Science **7**, 4174-4183 (2016)
@@ -2416,7 +2375,7 @@
   year: 2016
   venue: SPIE Newsroom
   authors: Rafael Gómez-Bombarelli and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.spie.org/news/6747-computers-design-next-generation-oled-molecules?SSO=1
   image: /images/publications/picture_211-bd44d3.png
   citation: R. Gómez-Bombarelli and A. Aspuru-Guzik, *Computers design next-generation OLED molecules*, SPIE Newsroom, (2016)
@@ -2431,7 +2390,7 @@
   year: 2016
   venue: Nature Materials
   authors: Rafael Gómez-Bombarelli, Jorge Aguilera-Iparraguirre, Timothy D. Hirzel, David Duvenaud, Dougal Maclaurin, Martin A. Blood-Forsythe, Hyun Sik Chae, Markus Einzinger, Dong-Gwang Ha, Tony Wu, Georgios Markopoulos, Soonok Jeon, Hosuk Kang, Hiroshi Miyazaki, Masaki Numata, Sunghan Kim, Wenliang Huang, Seong Ik Hong, Marc Baldo, Ryan P. Adams and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/articles/nmat4717
   image: /images/publications/picture_207-05c7e5.png
   citation: R.l Gómez-Bombarelli, J. Aguilera-Iparraguirre, T. D. Hirzel, D. Duvenaud, D. Maclaurin, M. A. Blood-Forsythe, H. S. Chae, M. Einzinger, D. Ha, T. Wu, G. Markopoulos, S. Jeon, H. Kang, H. Miyazaki, M. Numata, S. Kim, W. Huang, S. I. Hong, M. Baldo, R. P. Adams and A. Aspuru-Guzik, *Design of efficient molecular organic light-emitting diodes by a high-throughput virtual screening and experimental approach*, Nature Materials **15**, 1120–1127 (2016)
@@ -2439,7 +2398,7 @@
   year: 2016
   venue: Scientific Data
   authors: Steven A. Lopez, Edward O. Pyzer-Knapp, Gregor N. Simm, Trevor Lutzow, Kewei Li, Laszlo R. Seress, Johannes Hachmann and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/articles/sdata201686
   image: /images/publications/picture_203-f18e90.png
   citation: S. A. Lopez, E. O. Pyzer-Knapp, G. N. Simm, T. Lutzow, K. Li, L. R. Seress, J. Hachmann and A. Aspuru-Guzik, *The Harvard organic photovoltaic dataset*, Scientific Data **3**, 160086 (2016)
@@ -2447,7 +2406,7 @@
   year: 2016
   venue: Theoretical Chemistry Accounts
   authors: Thomas Markovich, Samuel M. Blau, John Parkhill, Christoph Kreisbeck, Jacob N. Sanders, Xavier Andrade and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://link.springer.com/article/10.1007/s00214-016-1954-1
   image: /images/publications/picture_202-399642.png
   citation: T. Markovich, S. M. Blau, J. Parkhill, C. Kreisbeck, J. N. Sanders, X. Andrade and A. Aspuru-Guzik, *Accelerating the computation of bath spectral densities with super-resolution*, Theoretical Chemistry Accounts **135**, 215 (2016)
@@ -2455,7 +2414,7 @@
   year: 2016
   venue: Nature Energy
   authors: Kaixiang Lin, Rafael Gómez-Bombarelli, Eugene S. Beh, Liuchuan Tong, Qing Chen, Alvaro Valle, Alán Aspuru-Guzik, Michael J. Aziz and Roy G. Gordon
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/articles/nenergy2016102
   image: /images/publications/picture_199-0da140.png
   citation: K. Lin, R. Gómez-Bombarelli, E. S. Beh, L. Tong, Q. Chen, A. Valle, A. Aspuru-Guzik, M. J. Aziz and R. G. Gordon, *A redox-flow battery with an alloxazine-based organic electrolyte*, Nature Energy **1**, 16102 (2016)
@@ -2463,7 +2422,7 @@
   year: 2016
   venue: Optics express
   authors: Michael G. Moebius, Felipe Herrera, Sarah Griesse-Nascimento, Orad Reshef, Christopher C. Evans, Gian Giacomo Guerreschi, Alán Aspuru-Guzik and Eric Mazur
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://www.osapublishing.org/oe/abstract.cfm?uri=oe-24-9-9932
   image: /images/publications/picture_195-fa3010.png
   citation: M. G. Moebius, F. Herrera, S. Griesse-Nascimento, O. Reshef, C. C. Evans, G. G. Guerreschi, A. Aspuru-Guzik and E. Mazur, *Efficient photon triplet generation in integrated nanophotonic waveguides*, Optics express **24**, 9932-9954 (2016)
@@ -2487,7 +2446,7 @@
   year: 2015
   venue: Physical Chemistry Chemical Physics
   authors: Humberto G. Laguna, Robin P. Sagar, David G. Tempeld and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://pubs.rsc.org/en/content/articlelanding/2015/CP/C5CP05927E#!divAbstract
   image: /images/publications/picture_185-c5d732.png
   citation: H. G. Laguna, R. P. Sagar, D. G. Tempeld and A. Aspuru-Guzik, *The role of interparticle interaction and environmental coupling in a two-particle open quantum system*, Physical Chemistry Chemical Physics **18**, 436-447 (2016)
@@ -2511,7 +2470,7 @@
   year: 2015
   venue: Chemical Science
   authors: Martin A. Blood-Forsythe, Thomas Markovich, Robert A. DiStasio, Jr., Roberto Car and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.rsc.org/en/Content/ArticleLanding/2015/SC/C5SC03234B#!divAbstract
   image: /images/publications/picture_189-b319a7.png
   citation: M. A. Blood-Forsythe, T. Markovich, R. A. DiStasio, Jr., R. Car and A. Aspuru-Guzik, *Analytical nuclear gradients for the range-separated many-body dispersion model of noncovalent interactions*, Chemical Science **7**, 1712-1728 (2016)
@@ -2546,7 +2505,7 @@
   year: 2015
   venue: Journal of Physical Chemistry B
   authors: Suryanarayanan Chandrasekaran, Mortaza Aghtar, Stephanie Valleau, Alán Aspuru-Guzik, and Ulrich Kleinekathoefer
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.acs.org/doi/abs/10.1021/acs.jpcb.5b03654
   image: /images/publications/picture_176-6ba1f5.gif
   citation: S. Chandrasekaran, M. Aghtar, S. Valleau, A. Aspuru-Guzik, and U. Kleinekathoefer, Influence of Force Fields and Quantum Chemistry Approach on Spectral Densities of BChl a in Solution and in FMO Proteins, Journal of Physical Chemistry B 119, 9995-10004 (2015)
@@ -2554,7 +2513,7 @@
   year: 2015
   venue: Journal of Chemical Physics
   authors: Leonardo A. Pachon, Andrew H. Marcus, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://aip.scitation.org/doi/10.1063/1.4919954
   image: /images/publications/picture_174-050904.gif
   citation: L. A. Pachon, A. H. Marcus, and A. Aspuru-Guzik, *Quantum process tomography by 2D fluorescence spectroscopy*, Journal of Chemical Physics **142**, 212442(2015)
@@ -2602,7 +2561,7 @@
   year: 2015
   venue: Nano Letters
   authors: Nicolas P.D. Sawaya, Joonsuk Huh, Semion K. Saikin, Takatoshi Fujita, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/nl504399d
   image: /images/publications/picture_170-8cf5da.gif
   citation: N. P.D. Sawaya, J. Huh, S. K. Saikin, T. Fujita, and A. Aspuru-Guzik, *Fast Delocalization Leads To Robust Long-Range Excitonic Transfer in a Large Quantum Chlorosome Model*, Nano Letters **15**, 1722-1729 (2015)
@@ -2636,7 +2595,7 @@
   year: 2015
   venue: Scientific Reports
   authors: Dmitry Yu Zubarev, Dmitrij Rappoport, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://www.nature.com/articles/srep08009
   image: /images/publications/picture_166-294ce1.gif
   citation: "D. Y. Zubarev, D. Rappoport, and A. Aspuru-Guzik, *Uncertainty of Prebiotic Scenarios: The Case of the Non-Enzymatic Reverse Tricarboxylic Acid Cycle*, Scientific Reports 5, 8009 (2015)"
@@ -2660,7 +2619,7 @@
   year: 2014
   venue: Journal of Chemical Physics
   authors: Allan Johnson, Joel Yuen-Zhou, Alán Aspuru-Guzik, and Jacob Krich
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://aip.scitation.org/doi/full/10.1063/1.4903982
   image: /images/publications/picture_160-2a23b0.png
   citation: A. Johnson, J. Yuen-Zhou, A. Aspuru-Guzik, and J. Krich, *Practical witness for electronic coherences* , Journal of Chemical Physics **141**, 244109(2014)
@@ -2684,7 +2643,7 @@
   year: 2014
   venue: Nature Communications
   authors: David Coles, Yanshen Yang, Yaya Wang, Richard Grant, Robert Taylor, Semion Saikin, Alán Aspuru-Guzik, David Lidzey, Joseph Tang, and Jason Smith
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/articles/ncomms6561
   image: /images/publications/picture_156-176a07.png
   citation: D. Coles, Y. Yang, Y. Wang, R. Grant, R. Taylor, S. Saikin, A. Aspuru-Guzik, D. Lidzey, J. Tang, and J. Smith, *Strong coupling between chlorosomes of photosynthetic bacteria and a confined optical cavity mode*, Nature Communications **5** (2014)
@@ -2748,7 +2707,7 @@
   year: 2014
   venue: The Journal of Physical Chemistry A
   authors: Jerry B. Cabalo, Semion K. Saikin, Erik D. Emmons, Dmitrij Rappoport, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.acs.org/doi/abs/10.1021/jp506948h
   image: /images/publications/picture_153-2278c8.png
   citation: J. B. Cabalo, S. K. Saikin, E. D. Emmons, D. Rappoport, and A. Aspuru-Guzik, *State-by-State Investigation of Destructive Interference in Resonance Raman Spectra of Neutral Tyrosine and the Tyrosinate Anion with the Simplified Sum-over-States Approach*, The Journal of Physical Chemistry A **118**, 9675-9686 (2014)
@@ -2764,7 +2723,7 @@
   year: 2014
   venue: Journal of Chemical Theory and Computation
   authors: Christoph Kreisbeck, Tobias Kramer, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/ct500629s
   image: /images/publications/picture_154-8a7809.png
   citation: |-
@@ -2801,7 +2760,7 @@
   year: 2014
   venue: Scientific Reports
   authors: Semion Saikin, Yadana Khin, Joonsuk Huh, Moataz Hannout, Yaya Wang, Farrokh Zare, Alán Aspuru-Guzik, and Joseph Tang
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.nature.com/articles/srep05057
   image: /images/publications/picture_144-499588.png
   citation: S. Saikin, Y. Khin, J. Huh, M. Hannout, Y. Wang, F. Zare, A. Aspuru-Guzik, and J. Tang, *Chromatic acclimation and population dynamics of green sulfur bacteria grown with spectrally tailored light,* Scientific Reports 4 (2014)
@@ -2841,7 +2800,7 @@
   year: 2014
   venue: ACS Nano
   authors: Stéphanie Valleau, Semion Saikin, Davood Ansari-Oghol-Beig, Masoud Rostami, Hossein Mosallaei, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/nn500759k
   image: /images/publications/picture_139-1e89f8.png
   citation: S. Valleau, S. Saikin, D. Ansari-Oghol-Beig, M. Rostami, H. Mosallaei, and A. Aspuru-Guzik, *Electromagnetic Study of the Chlorosome Antenna Complex of Chlorobium tepidum*, ACS Nano **8**, 3884-3894 (2014)
@@ -2881,7 +2840,7 @@
   year: 2014
   venue: Photosynthesis Research
   authors: Takatoshi Fujita, Joonsuk Huh, Semion K. Saikin, Jennifer C. Brookes, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://link.springer.com/article/10.1007/s11120-014-9978-7
   image: /images/publications/picture_141-0584fe.png
   citation: T. Fujita, J. Huh, S. K. Saikin, J. C. Brookes, and A. Aspuru-Guzik, *Theoretical characterization of excitation energy transfer in chlorosome light-harvesting antennae from green sulfur bacteria,* Photosynthesis Research **120**, 273-289 (2014)
@@ -2897,7 +2856,7 @@
   year: 2014
   venue: Journal of the American Chemical Society
   authors: Joonsuk Huh, Semion K. Saikin, Jennifer C. Brookes, Stéphanie Valleau, Takatoshi Fujita, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/ja412035q
   image: /images/publications/picture_134-fe0fed.png
   citation: J. Huh, S. K. Saikin, J. C. Brookes, S. Valleau, T. Fujita, and A. Aspuru-Guzik, *Atomistic Study of Energy Funneling in the Light-Harvesting Complex of Green Sulfur Bacteria*, Journal of the American Chemical Society **136**, 2048-2057 (2014)
@@ -2928,7 +2887,7 @@
 - title: "Ultrafast Spectroscopy: Quantum information and wavepackets"
   year: 2014
   authors: Joel Yuen-Zhou, Jacob J. Krich, Ivan Kassal, Allan S. Johnson, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://iopscience.iop.org/book/978-0-750-31062-8
   image: /images/publications/picture_210-482c90.png
   citation: "J. Yuen-Zhou, J. J. Krich, I. Kassal, A. S. Johnson, and A. Aspuru-Guzik, *Ultrafast Spectroscopy: Quantum information and wavepackets*, IOP Publishing (2014)"
@@ -2976,7 +2935,7 @@
   year: 2013
   venue: Biophysical Journal
   authors: Joseph Kuo-Hsiang Tang, Semion K. Saikin, Sai Venkatesh Pingali, Miriam M. Enriquez, Joonsuk Huh, Harry A. Frank, Volker S. Urban, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://www.sciencedirect.com/science/article/pii/S000634951300845X
   image: /images/publications/picture_123-55e52f.png
   citation: J. Kuo-Hsiang Tang, S. K. Saikin, Sai V. Pingali, M. M. Enriquez, J. Huh, H. A. Frank, V. S. Urban, and A. Aspuru-Guzik, *Temperature and Carbon Assimilation Regulate the Chlorosome Biogenesis in Green Sulfur Bacteria*, Biophysical Journal **105**, 1346-1356 (2013)
@@ -3000,7 +2959,7 @@
   year: 2013
   venue: arXiv
   authors: César A. Rodríguez-Rosario, Thomas Frauenheim and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://arxiv.org/abs/1308.1245
   image: /images/publications/picture_297-45e921.png
   citation: "C. A. Rodríguez-Rosario, T. Frauenheim and A. Aspuru-Guzik, *Thermodynamics of quantum coherence*, arXiv: 1308.1245 (2013)"
@@ -3040,7 +2999,7 @@
   year: 2013
   venue: Journal of Physical Chemistry A
   authors: Julia Widom, Wonbae Lee, Alejandro Perdomo-Ortiz, Dmitrij Rappoport, Tadeusz Molinski, Alán Aspuru-Guzik, and Andrew Marcus
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://pubs.acs.org/doi/abs/10.1021/jp400394z
   image: /images/publications/picture_120-fb5db2.png
   citation: J. Widom,W. Lee, A. Perdomo-Ortiz, D. Rappoport, T. Molinski, A. Aspuru-Guzik, and A. Marcus, *Temperature-Dependent Conformations of a Membrane Supported Zinc Porphyrin Tweezer by 2D Fluorescence Spectroscopy*, Journal of Physical Chemistry A **117**, 6171-6184 (2013)
@@ -3056,7 +3015,7 @@
   year: 2013
   venue: Nucleic Acids Research
   authors: J. R. Widom, D. Rappoport, A. Perdomo-Ortiz, H. Thompsen, N. P. Johnson, P. H. Von Hippel, A. Aspuru-Guzik, and A. H. Marcus
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://academic.oup.com/nar/article/41/2/995/1066707
   image: /images/publications/picture_115-4f8f5c.png
   citation: Julia R. Widom, Dmitrij Rappoport, Alejandro Perdomo-Ortiz, Hanna Thompsen, Neil P. Johnson, Peter H. Von Hippel, Alán Aspuru-Guzik, and Andrew H. Marcus, *Electronic transition moments of 6-methyl isoxanthopterin—a fluorescent analogue of the nucleic acid base guanine*, Nucleic Acids Research **41**, 995-1004(2013)
@@ -3128,7 +3087,7 @@
   year: 2012
   venue: Compressed sensing for multidimensional spectroscopy experiments
   authors: Jacob N. Sanders, Semion K. Saikin, Sarah Mostame, Xavier Andrade, Julia R. Widom, Andrew H. Marcus, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: http://pubs.acs.org/doi/abs/10.1021/jz300988p
   image: /images/publications/picture_108-3b2f18.png
   citation: J. N. Sanders, S. K. Saikin, S. Mostame, X. Andrade, J. R. Widom, A. H. Marcus, and A. Aspuru-Guzik, *Compressed sensing for multidimensional spectroscopy experiments*, The Journal of Physical Chemistry Letters **3**, 2697-2702, (2012)
@@ -3136,7 +3095,7 @@
   year: 2012
   venue: Proceedings of the National Academy of Sciences
   authors: Xavier Andrade, Jacob N. Sanders, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: http://www.pnas.org/content/109/35/13928
   image: /images/publications/picture_105-1ef57e.png
   citation: X. Andrade, J. N. Sanders, and A. Aspuru-Guzik, *Application of compressed sensing to the simulation of atomic systems*, Proceedings of the National Academy of Sciences **109**, 13928-13933, (2012)
@@ -3144,7 +3103,7 @@
   year: 2012
   venue: Journal of Chemical Physics
   authors: Jing Zhu, Sabre Kais, Alán Aspuru-Guzik, Sam Rodriques, Ben Brock and Peter J. Love
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://doi.org/10.1063/1.4742333
   image: /images/publications/picture_103-005ab8.png
   citation: J. Zhu, S. Kais, A. Aspuru-Guzik, S. Rodriques, B. Brock and P. J. Love, *Multipartite quantum entanglement evolution in photosynthetic complexes*, Journal of Chemical Physics **137**, 074112, (2012)
@@ -3168,7 +3127,7 @@
   year: 2012
   venue: The Journal of Physical Chemistry Letters
   authors: Takatoshi Fujita, Jennifer C. Brookes, Semion K. Saikin, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: http://pubs.acs.org/doi/full/10.1021/jz3008326
   image: /images/publications/picture_104-63960f.png
   citation: T. Fujita, J. C. Brookes, S. K. Saikin, and A. Aspuru-Guzik, *Memory-assisted exciton diffusion in the chlorosome light-harvesting antenna of green sulfur bacteria*, The Journal of Physical Chemistry Letters **3**,  2357-2361, (2012)
@@ -3208,7 +3167,7 @@
   year: 2012
   venue: Journal of Chemical Physics
   authors: Joel Yuen-Zhou, Jacob J. Krich, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://doi.org/10.1063/1.4725498
   image: /images/publications/picture_95-176f69.png
   citation: J. Yuen-Zhou, J. J. Krich, and A. Aspuru-Guzik, *A Witness for Coherent Electronic vs Vibronic-Only Oscillations in Ultrafast Spectroscopy*, Journal of Chemical Physics **136**, 234501, (2012)
@@ -3240,7 +3199,7 @@
   year: 2012
   venue: New Journal of Physics
   authors: Ivan Kassal and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: http://iopscience.iop.org/1367-2630/14/5/053041/
   image: /images/publications/picture_92-dae68e.png
   citation: I. Kassal and A. Aspuru-Guzik, *Environment-Assisted Quantum Transport in Ordered Systems*, New Journal of Physics **14,** 053041, (2012)
@@ -3272,7 +3231,7 @@
   year: 2012
   venue: Physical Review B
   authors: Filippo Caruso, Semion K. Saikin, Enrique Solano, Susana F. Huelga, Alán Aspuru-Guzik and Martin B. Plenio
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://doi.org/10.1103/PhysRevB.85.125424
   image: /images/publications/picture_87-87a9b0.png
   citation: F. Caruso, S. K. Saikin, E. Solano, S. F. Huelga, A. Aspuru-Guzik and M. B. Plenio, *Probing biological light-harvesting phenomena by optical cavities*, Physical Review B **85**, 125424, (2012)
@@ -3288,7 +3247,7 @@
   year: 2012
   venue: Biophysical Journal
   authors: Sangwoo Shim, Patrick Rebentrost, Stéphanie Valleau, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: http://linkinghub.elsevier.com/retrieve/pii/S0006349511054233
   image: /images/publications/picture_86-941f07.png
   citation: S. Shim, P. Rebentrost, S. Valleau, and A. Aspuru-Guzik, *Atomistic Study of the Long-Lived Quantum Coherences in the Fenna-Matthews-Olson Complex*, Biophysical Journal **102**, 649–660, (2012)
@@ -3304,7 +3263,7 @@
   year: 2012
   venue: Solid State Communications
   authors: Roshan L. Aggarwal, Lewis W. Farrar, Semion K. Saikin, Xavier Andrade, Alán Aspuru-Guzik, and Dennis L. Polla
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: http://linkinghub.elsevier.com/retrieve/pii/S0038109811006016
   image: /images/publications/picture_60-064104.png
   citation: R. L. Aggarwal, L. W. Farrar, S. K. Saikin, X. Andrade, A. Aspuru-Guzik, and D. L. Polla, *Measurement of the Absolute Raman Cross Section of the Optical Phonons in Type Ia Natural Diamond*, Solid State Communications **152**, 204–209, (2012)
@@ -3335,8 +3294,7 @@
   year: 2012
   venue: Mission Innovation
   authors: Alán Aspuru-Guzik, and Kristin Persson
-  area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  area: self-driving-labs
   url: http://aspuru.chem.harvard.edu/blog/wp-content/uploads/2018/01/Mission-Innovation-IC6-Report-Materials-Acceleration-Platform-Jan-2018.pdf
   image: /images/publications/picture_237-4c86e1.png
   citation: "A. Aspuru-Guzik, and K. Persson, *Materials Acceleration Platform: Accelerating Advanced Energy Materials Discovery by Integrating High-Throughput Methods and Artificial Intelligence*, Mission Innovation, Innovation Challenge **6**, (2018)"
@@ -3368,7 +3326,7 @@
   year: 2011
   venue: Journal of Raman Spectroscopy
   authors: Roshan L. Aggarwal, Lewis W. Farrar, John Parkhill, Alán Aspuru-Guzik, and Dennis L. Polla
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: http://doi.wiley.com/10.1002/jrs.3102
   image: /images/publications/picture_100-091655.png
   citation: R. L. Aggarwal, L. W. Farrar, J. Parkhill, A. Aspuru-Guzik, and D. L. Polla, *Measurement of the Third-order Nonlinear Optical Susceptibility Χ(3) for the 1002-cm-1 Mode of Benzenethiol Using Coherent anti-Stokes Raman Scattering with Continuous-wave Diode Lasers*, Journal of Raman Spectroscopy **43**,  911–916, (2012)
@@ -3400,7 +3358,7 @@
   year: 2011
   venue: Proceedings of the National Academy of Sciences
   authors: Joel Yuen-Zhou, Jacob J. Krich, Masoud Mohseni, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: http://www.pnas.org/cgi/doi/10.1073/pnas.1110642108
   image: /images/publications/picture_75-61c4c6.png
   citation: J. Yuen-Zhou, J. J. Krich, M. Mohseni, and A. Aspuru-Guzik, *Quantum State and Process Tomography of Energy Transfer Systems via Ultrafast Spectroscopy,* Proceedings of the National Academy of Sciences **108**, 17615–17620, (2011)
@@ -3416,7 +3374,7 @@
   year: 2011
   venue: Proceedings of the National Academy of Sciences
   authors: Geoffrey A. Lott, Alejandro Perdomo-Ortiz, James K. Utterback, Julia R. Widom, Alán Aspuru-Guzik, and Andrew H. Marcus
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: http://www.pnas.org/cgi/doi/10.1073/pnas.1017308108
   image: /images/publications/picture_72-db44a4.png
   citation: G. A. Lott, A. Perdomo-Ortiz, J. K. Utterback, J. R. Widom, A. Aspuru-Guzik, and A. H. Marcus, *Conformation of Self-assembled Porphyrin Dimers in Liposome Vesicles by Phase-modulation 2D Fluorescence Spectroscopy*, Proceedings of the National Academy of Sciences **108**, 16521–16526, (2011)
@@ -3488,7 +3446,7 @@
   year: 2011
   venue: Physical Review Letters
   authors: Jacob Krich and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://doi.org/10.1103/PhysRevLett.106.156405
   image: /images/publications/picture_61-eab53a.png
   citation: J. Krich and A. Aspuru-Guzik, *Scaling and Localization Lengths of a Topologically Disordered System*, Physical Review Letters **106**, 156405, (2011)
@@ -3528,7 +3486,7 @@
   year: 2011
   venue: The Journal of Chemical Physics
   authors: Patrick Rebentrost and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://doi.org/10.1063/1.3563617
   image: /images/publications/picture_58-a94e91.png
   citation: "P. Rebentrost and A. Aspuru-Guzik, *Communication: Exciton–phonon Information Flow in the Energy Transfer Process of Photosynthetic Complexes*, The Journal of Chemical Physics **134**, 101103, (2011)"
@@ -3552,7 +3510,7 @@
   year: 2011
   venue: The Journal of Physical Chemistry B
   authors: Jing Zhu, Sabre Kais, Patrick Rebentrost, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: http://pubs.acs.org/doi/abs/10.1021/jp109559p
   image: /images/publications/picture_56-52d22e.png
   citation: J. Zhu, S. Kais, P. Rebentrost, and A. Aspuru-Guzik, *Modified Scaled Hierarchical Equation of Motion Approach for the Study of Quantum Coherence in Photosynthetic Complexes*, The Journal of Physical Chemistry B **115**, 1531–1537, (2011)
@@ -3560,7 +3518,7 @@
   year: 2011
   venue: Procedia Chemistry
   authors: Patrick Rebentrost, Sangwoo Shim, Joel Yuen-Zhou, and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: http://linkinghub.elsevier.com/retrieve/pii/S1876619611000805
   image: /images/publications/picture_54-f2b2c7.png
   citation: P. Rebentrost, S. Shim, J. Yuen-Zhou, and A. Aspuru-Guzik, *Characterization and Quantification of the Role of Coherence in Ultrafast Quantum Biological Experiments Using Quantum Master Equations, Atomistic Simulations, and Quantum Process Tomography*, Procedia Chemistry **3**, 332–346, (2011)
@@ -3726,7 +3684,7 @@
   year: 2009
   venue: The Journal of Physical Chemistry B
   authors: Patrick Rebentrost, Masoud Mohseni and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: energy-and-functional-materials
   url: https://pubs.acs.org/doi/abs/10.1021/jp901724d
   image: /images/publications/picture_32-2c9b79.png
   citation: P. Rebentrost, M. Mohseni and A. Aspuru-Guzik, *Role of Quantum Coherence and Environmental Fluctuations in Chromophoric Energy Transport*, The Journal of Physical Chemistry B **113**, 9942-9947 (2009)
@@ -3734,7 +3692,7 @@
   year: 2009
   venue: The Journal of Chemical Physics
   authors: Michele Ceotto, Sule Atahan, Gian Franco Tantardini and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   url: https://aip.scitation.org/doi/10.1063/1.3155062
   image: /images/publications/picture_31-845037.png
   citation: Michele Ceotto, Sule Atahan, Gian Franco Tantardini and Alán Aspuru-Guzik, *Multiple coherent states for first-principles semiclassical initial value representation molecular dynamics*, The Journal of Chemical Physics **130**, 234113 (2009)
@@ -3781,7 +3739,7 @@
   year: 2008
   venue: The Journal of Chemical Physics
   authors: Masoud Mohseni, Patrick Rebentrost, Seth Lloyd and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   url: https://aip.scitation.org/doi/10.1063/1.3002335
   image: /images/publications/picture_21-b6f028.png
   citation: M. Mohseni, P. Rebentrost, S. Lloyd and A. Aspuru-Guzik, *Environment-assisted Quantum Walks in Photosynthetic Energy Transfer*, The Journal of Chemical Physics **129**, 174106 (2008)
@@ -3829,7 +3787,7 @@
   year: 2008
   venue: Educacion Quimica
   authors: Carlos Amador-Bedolla and Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   image: /images/publications/picture_19-381e00.png
   citation: "C. Amador-Bedolla and A. Aspuru-Guzik, *Cuántica por cuántica: química cuántica por computadoras cuánticas*, Educacion Quimica **19**, 182-187 (2008)."
 - title: "Reagents for electrophilic amination: A quantum Monte Carlo study"
@@ -3844,7 +3802,7 @@
   year: 2007
   venue: Anuario Latinoamericano de Educación Química XXII
   authors: Alán Aspuru-Guzik and Carlos Amador-Bedolla
-  area: biophysics-molecular-computers-and-other-topics
+  area: quantum-computing
   citation: "A. Aspuru-Guzik and C. Amador-Bedolla, *Las computadoras cuánticas y la química cuántica*, Anuario Latinoamericano de Educación Química XXII (2007): 242-251."
 - title: Linear-Scaling Evaluation of the Local Energy in Quantum Monte Carlo
   year: 2006
@@ -3928,5 +3886,5 @@
   year: 1995
   venue: Educación Química
   authors: Alán Aspuru-Guzik
-  area: biophysics-molecular-computers-and-other-topics
+  area: electronic-structure-methods
   citation: A. Aspuru-Guzik, *El Sueño De La Química (The Dream of Chemistry)*, Educación Química **6**, 240 (1995).

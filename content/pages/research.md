@@ -84,6 +84,4 @@ Our Self-driving Lab subgroup explores a wide range of topics, including AI-driv
 
 More topics
 
-###### [AI for Discovery and Self-Driving Labs](/basic-content-page/ai-for-discovery-and-self-driving-labs)
-
-###### [Other Topics](/basic-content-page/biophysics-molecular-computers-and-other-topics)
+###### [AI and Machine Learning for Chemistry](/basic-content-page/ai-for-discovery-and-self-driving-labs)

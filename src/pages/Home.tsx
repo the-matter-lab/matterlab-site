@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { home, areas, publications, news, site } from '../content';
+import { home, areas, areaById, pages, publications, news, site } from '../content';
 import SmartLink from '../components/SmartLink';
 import PublicationItem from '../components/PublicationItem';
 import NewsCard from '../components/NewsCard';
 
 export default function Home() {
+  // The circles show the areas of the Research page (its band), in that order.
+  const fromBand = (pages['research']?.band ?? []).map((b) => areaById[b.anchor]).filter(Boolean);
+  const homeAreas = fromBand.length ? fromBand : areas;
   const [slide, setSlide] = useState(0);
   const hero = home.hero[slide] ?? home.hero[0];
   // The group photos of the hero: several alternate with a cross-fade (not when the visitor asks for reduced motion).
@@ -63,7 +66,7 @@ export default function Home() {
               areas
             </h2>
             <div className="bubbles">
-              {areas.map((a, i) => (
+              {homeAreas.map((a, i) => (
                 <Link key={a.id} to={`/basic-content-page/${a.page}`} className={`bubble bubble-${i}`} style={{ ['--c' as string]: a.color }}>
                   <span className={`bubble-disc${a.badge ? ' badge' : ''}`}>
                     <img src={a.badge ?? a.icon} alt="" />
