@@ -52,6 +52,9 @@ export default function Home() {
                 <img key={src} src={src} alt={i === 0 ? `${site.name} group photo` : ''} className={`hero-photo${i === photo ? ' on' : ''}`} fetchPriority={i === 0 ? 'high' : 'low'} />
               ))}
               <img className="hero-dots" src={`${import.meta.env.BASE_URL}images/brand/dots-green.svg`} alt="" aria-hidden />
+              <figcaption className="hero-photos-link">
+                <Link to="/basic-content-page/group-photos">See all group photos →</Link>
+              </figcaption>
             </figure>
           )}
         </div>
