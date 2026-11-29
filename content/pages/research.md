@@ -1,6 +1,28 @@
 ---
 title: Research
+# band: the row of research areas under the page title; each links to its section below (anchor = the id placed before that section's heading)
+band:
+  - title: Agents for science
+    anchor: agents-for-science
+    image: /images/research/agents.webp
+  - title: Drug discovery
+    anchor: drug-discovery
+    image: /images/research/drug-discovery.webp
+  - title: Electronic structure methods
+    anchor: electronic-structure-methods
+    image: /images/research/electronic.webp
+  - title: Energy & functional materials
+    anchor: energy-and-functional-materials
+    image: /images/research/energy.webp
+  - title: Quantum computing
+    anchor: quantum-computing
+    image: /images/research/quantum.webp
+  - title: Self-driving laboratories
+    anchor: self-driving-labs
+    image: /images/research/self-driving-labs.webp
 ---
+
+<a id="agents-for-science"></a>
 
 # Agents for Science
 
@@ -10,6 +32,8 @@ One central research direction of our group is **building intelligent, accessibl
 
 ###### [More about Agents for Science](/basic-content-page/agents-for-science) [To learn more about El Agente](https://elagente.ca/)
 
+<a id="drug-discovery"></a>
+
 # Drug discovery
 
 ![Drug discovery](/images/research/drug-discovery.webp)
@@ -17,6 +41,8 @@ One central research direction of our group is **building intelligent, accessibl
 We apply generative models, quantum algorithms and large-scale screening to the search for new medicines. With collaborators, the group used deep generative models to identify potent DDR1 kinase inhibitors in a matter of weeks, and a quantum-computing-enhanced algorithm to propose inhibitors of KRAS, a cancer target long considered hard to drug. We build open tools for screening at very large scale, such as VirtualFlow 2.0, which can search tens of billions of molecules, and we study what makes a designed molecule practical: whether it can be synthesized, and how it can be formulated. We also argue that artificial intelligence will change drug discovery only when design, synthesis and testing are joined in one closed loop, which is where this work meets our self-driving laboratories.
 
 ###### [More about Drug Discovery](/basic-content-page/drug-discovery)
+
+<a id="electronic-structure-methods"></a>
 
 # Electronic structure methods
 
@@ -26,6 +52,8 @@ We work on developing computational tools to accelerate standard electronic stru
 
 ###### [More about Electronic Structure Methods](/basic-content-page/electronic-structure-methods)
 
+<a id="energy-and-functional-materials"></a>
+
 # Energy and Functional material
 
 ![Energy and functional materials](/images/research/energy.webp)
@@ -34,6 +62,8 @@ The group performs simulations, experiments, and statistical learning on a wide 
 
 ###### [Energy and Functional Materials](/basic-content-page/energy-and-functional-materials)
 
+<a id="quantum-computing"></a>
+
 # Quantum computing
 
 ![Quantum computing](/images/research/quantum.webp)
@@ -41,6 +71,8 @@ The group performs simulations, experiments, and statistical learning on a wide 
 In our quantum subgroup within the Matter Lab, we focus on advancing both NISQ and fault-tolerant quantum chemistry algorithms. We develop and implement NISQ algorithms, such as the Variational Quantum Eigensolver (VQE) and Generative Quantum Eigensolver (GQE), while also exploring fault-tolerant methods like Hamiltonian simulation and methods for solving partial differential equations (PDEs). Our mission is to maximize the utility of current quantum processors by optimizing compilation, minimizing noise, and running efficient, smart algorithms. We find novel ways of combining machine learning algorithms with quantum processes and apply these techniques to quantum chemistry, drug discovery, and more, pushing the current boundaries of quantum computing applications.
 
 ###### [More about Quantum Computing](/basic-content-page/quantum-computing)
+
+<a id="self-driving-labs"></a>
 
 # Self-driving lab
 

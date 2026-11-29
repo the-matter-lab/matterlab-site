@@ -45,9 +45,11 @@ footer:
     - Department of Computer Science & Department of Chemistry
     - 80 St. George Street
     - Toronto, ON, M5S 3H6
-  button:
-    label: How to contact Alán
-    url: /basic-content-page/about-alan
+  buttons:
+    - label: How to contact Alán
+      url: /basic-content-page/about-alan
+    - label: How to contact Varinia
+      url: https://bernales.org/#contact
   social:
     - label: Bluesky
       url: https://bsky.app/profile/thematterlab.bsky.social
