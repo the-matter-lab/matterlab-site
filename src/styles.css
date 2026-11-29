@@ -1439,17 +1439,15 @@ button {
 @media (max-width: 600px) { .profile-head { grid-template-columns: 1fr; } .profile-head img { max-width: 260px; } }
 
 /* ==========================================================================
-   Long text: justified paragraphs on text pages and news articles
-   (desktop and tablet only; on a phone the lines are too short to justify well)
+   Long text: justified paragraphs on text pages and news articles, on every screen
+   size (phones included), with automatic hyphenation so the lines stay even
    ========================================================================== */
-@media (min-width: 700px) {
-  .content-section .prose > p,
-  .content-section .prose > ul > li,
-  .content-section .prose > ol > li {
-    text-align: justify;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-  }
+.content-section .prose > p,
+.content-section .prose > ul > li,
+.content-section .prose > ol > li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 /* ==========================================================================
