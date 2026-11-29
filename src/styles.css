@@ -565,9 +565,6 @@ button {
   text-decoration: none;
   text-align: center;
 }
-.bubble-3 {
-  grid-column: 2 / span 2;
-}
 .bubble-disc {
   position: relative;
   display: grid;
@@ -610,14 +607,8 @@ button {
   .bubbles {
     grid-template-columns: repeat(2, 1fr);
   }
-  .bubble,
-  .bubble-3 {
+  .bubble {
     grid-column: auto;
-  }
-  .bubble-4 {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: 50%;
   }
 }
 
