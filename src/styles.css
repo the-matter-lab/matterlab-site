@@ -1329,7 +1329,7 @@ button {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr 1fr;
+  grid-template-columns: 1.1fr 0.9fr 1.35fr;
   gap: 40px;
   align-items: start;
 }
@@ -1476,4 +1476,6 @@ button {
 @media (max-width: 520px) { .rband-row { grid-template-columns: repeat(2, 1fr); } }
 
 /* Footer: one or more contact buttons */
-.footer-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.footer-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(100%, 470px); }
+.footer-buttons .btn { width: 100%; padding-left: 18px; padding-right: 18px; white-space: nowrap; font-size: 14.5px; }
+@media (max-width: 520px) { .footer-buttons { grid-template-columns: 1fr; } }
