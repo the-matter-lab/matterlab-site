@@ -1435,3 +1435,12 @@ button {
    Publications: the round badge of a paper's research area
    ========================================================================== */
 .pub-badge { display: block; width: 72px; height: 72px; }
+
+/* ==========================================================================
+   Research page: a round illustration beside each section's text
+   ========================================================================== */
+.prose h1 { clear: both; }
+.prose img[src*="/images/research/"] { float: right; width: 270px; max-height: none; margin: 0 0 14px 34px; border-radius: 0; }
+@media (max-width: 700px) {
+  .prose img[src*="/images/research/"] { float: none; display: block; width: 220px; margin: 1em auto; }
+}

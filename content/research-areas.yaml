@@ -9,7 +9,7 @@
   label: quantum computing
   color: "#9ED8DC"
   icon: /images/areas/quantum.svg
-  badge: /images/badges/quantum.svg
+  badge: /images/badges/quantum.webp
   page: quantum-computing
 - id: energy-and-functional-materials
   title: Energy & Functional Materials
