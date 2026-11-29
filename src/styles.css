@@ -1426,6 +1426,8 @@ button {
 .profile-head img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .profile-titles p { margin: 0 0 3px; line-height: 1.4; font-size: 14.5px; white-space: nowrap; }
 .profile-titles p:first-child { font-size: 22px; margin-bottom: 8px; }
+/* A row of buttons under a profile (About Varinia: the communities Varinia built, and the personal website) */
+.profile-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 32px; }
 @media (max-width: 900px) { .profile-titles p { white-space: normal; } }
 @media (max-width: 600px) { .profile-head { grid-template-columns: 1fr; } .profile-head img { max-width: 260px; } }
 
