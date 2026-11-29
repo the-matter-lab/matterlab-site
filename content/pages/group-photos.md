@@ -4,6 +4,10 @@ title: Group Photos
 
 <div class="group-photos">
 <figure>
+<img src="/images/group-photos/ieee-quantum-week-2026-reunion.jpg" alt="Current and former Matter Lab members at IEEE Quantum Week 2026, Metro Toronto Convention Centre" loading="lazy">
+<figcaption>September 2026 · Matter Lab reunion of current and former group members at IEEE Quantum Week 2026 · Metro Toronto Convention Centre, Toronto</figcaption>
+</figure>
+<figure>
 <img src="/images/group-photos/matter-lab-international-conference-2026.jpg" alt="Group photo at the Matter Lab International Conference 2026, Antiguo Colegio de San Ildefonso, Mexico City" loading="lazy">
 <figcaption>August 2026 · Matter Lab International Conference 2026, honouring the 50th birthday of Professor Alán Aspuru-Guzik · Antiguo Colegio de San Ildefonso, Mexico City</figcaption>
 </figure>
