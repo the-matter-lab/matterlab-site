@@ -2,6 +2,8 @@
 title: Electronic Structure Methods
 ---
 
+![Electronic structure methods](/images/research/electronic.webp)
+
 The electronic structure work in this group is divided into three aspects:
 
 1.  Accelerating quantum mechanical calculation through the use of advanced tools. This includes work on automatic differentiation to produce fully developed Hartree-Fock such as in the DiffiQult package. It also includes developing variational quantum Monte Carlo methods through the use of advanced neural network ansatze.

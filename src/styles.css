@@ -1428,6 +1428,18 @@ button {
 .profile-titles p:first-child { font-size: 22px; margin-bottom: 8px; }
 /* A row of buttons under a profile (About Varinia: the communities Varinia built, and the personal website) */
 .profile-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 32px; }
+/* A photo mosaic (Gallery page): tiles of different sizes, packed densely; photos fill their tile */
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 170px; grid-auto-flow: dense; gap: 12px; margin: 0 0 40px; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); display: block; }
+.gallery .g-big { grid-column: span 2; grid-row: span 2; }
+.gallery .g-tall { grid-row: span 2; }
+.gallery .g-right { object-position: 78% 40%; }
+@media (max-width: 700px) { .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 140px; } }
+/* Gallery alternatives: masonry (photos keep their shape) and an even grid (same-size tiles) */
+.gallery-masonry { columns: 3 220px; column-gap: 12px; margin: 0 0 40px; }
+.gallery-masonry img { width: 100%; height: auto; margin: 0 0 12px; border-radius: var(--radius); display: block; break-inside: avoid; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 0 0 40px; }
+.gallery-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); display: block; }
 @media (max-width: 900px) { .profile-titles p { white-space: normal; } }
 @media (max-width: 600px) { .profile-head { grid-template-columns: 1fr; } .profile-head img { max-width: 260px; } }
 
