@@ -1458,3 +1458,6 @@ button {
 @media (max-width: 700px) {
   .prose img[src*="/images/research/"] { float: none; display: block; width: 220px; margin: 1em auto; }
 }
+
+/* Two buttons on one line (a heading-6 line with two links): side by side, below any floated figure */
+.prose h6:has(a + a) { display: flex; flex-wrap: wrap; gap: 12px; clear: both; }
