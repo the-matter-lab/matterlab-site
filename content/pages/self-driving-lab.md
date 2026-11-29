@@ -1,5 +1,14 @@
 ---
 title: Self-driving lab
+# papers: titles exactly as in content/publications.yaml, shown as cards under the text
+papers:
+  - "Self-Building Labs"
+  - "La Agente Óptima: Towards Agentic Self-Driving Laboratories"
+  - "A self-driving lab for discovering tunable and soluble organic lasers"
+  - "ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization"
+  - "Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters"
+  - "Steering towards safe self-driving laboratories"
+  - "ChemOS 2.0: an orchestration architecture for chemical self-driving laboratories"
 ---
 
 In the Aspuru-Guzik group, our mission is to drastically reduce the cost and time associated with discovering and optimizing functional materials by a factor of ten, transforming a process that typically requires over ten million dollars and ten years into one that can be achieved with one million dollars and in just one year. Our approach to addressing this challenge is the development of fully autonomous, self-driving laboratories.

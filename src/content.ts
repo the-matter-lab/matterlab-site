@@ -83,6 +83,7 @@ export interface Page extends MarkdownDoc {
   image?: string;
   buttons?: Link[];
   description?: string;
+  papers?: string[];
 }
 export interface NewsItem extends MarkdownDoc {
   date?: string;
