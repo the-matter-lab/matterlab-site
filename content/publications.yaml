@@ -4,7 +4,9 @@
 #   title, year, venue, authors, url, scholar, image, citation (Markdown)
 #   area: one of the ids in content/research-areas.yaml
 #   badge: optional; a badge from public/images/badges/ to show instead of the area's own
-#          (for example /images/badges/self-driving-labs.svg)
+#          (for example /images/badges/self-driving-labs.svg), or a list of two badges.
+#          House rule: a paper about El Agente or agents takes agents.svg; if it is also about
+#          self-driving labs it takes both, agents.svg first.
 #
 # To add a paper, copy an existing entry to the top of the list and edit it.
 
@@ -25,7 +27,9 @@
   year: 2026
   authors: Marcel Müller, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, Sujoy Das, Sergio Pablo García Carrillo, Yeonghun Kang, Juan B. Pérez-Sánchez, Simone Pilon, Martin Fitzner, Timothy Noël, Frank Gu, Varinia Bernales, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
-  badge: /images/badges/self-driving-labs.svg
+  badge:
+    - /images/badges/agents.svg
+    - /images/badges/self-driving-labs.svg
   url: https://arxiv.org/abs/2609.04564
   citation: "Müller, Marcel, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, et al. ‘La Agente Óptima: Towards Agentic Self-Driving Laboratories’. *arXiv \\[Cs.AI\\]*, 2026. arXiv. http://arxiv.org/abs/2609.04564."
 - title: MoSeS Enables Autonomous Chromatography Operation through Programmable Analytical Expertise
@@ -139,6 +143,7 @@
   venue: Polyhedron
   authors: Alan Aspuru-Guzik, Varinia Bernales
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/agents.svg
   url: https://www.sciencedirect.com/journal/polyhedron
   citation: Alan Aspuru-Guzik, Varinia Bernales. Polyhedron (2025)
 - title: Material intelligence by the convergence of artificial intelligence and robotic platforms
@@ -189,6 +194,7 @@
   venue: Matter
   authors: Yunheng Zou, Austin H. Cheng, Abdulrahman Aldossary, Jiaru Bai, Shi Xuan Leong, Jorge Arturo Campos-Gonzalez-Angulo, Changhyeok Choi, Cher Tian Ser, Gary Tom, Andrew Wang, Zijian Zhang, Ilya Yakavets, Han Hao, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/agents.svg
   url: https://www.cell.com/matter/fulltext/S2590-2385(25)00306-6
   citation: Yunheng Zou, Austin H. Cheng, Abdulrahman Aldossary, Jiaru Bai, Shi Xuan Leong, Jorge Arturo Campos-Gonzalez-Angulo, Changhyeok Choi, Cher Tian Ser, Gary Tom, Andrew Wang, Zijian Zhang, Ilya Yakavets, Han Hao, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik. Arxiv (2025)
 - title: A self-driving lab for discovering tunable and soluble organic lasers

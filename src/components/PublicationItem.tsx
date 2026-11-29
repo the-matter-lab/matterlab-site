@@ -6,6 +6,9 @@ export default function PublicationItem({ pub }: { pub: Publication }) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const area = pub.area ? areaById[pub.area] : undefined;
+  // One or two badges: the paper's own (publications.yaml: badge), else its area's.
+  const own = pub.badge ? (Array.isArray(pub.badge) ? pub.badge : [pub.badge]) : [];
+  const badges = own.length ? own.slice(0, 2) : area?.badge ? [area.badge] : [];
 
   const copy = async () => {
     const text = (pub.citationHtml ?? '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
@@ -20,7 +23,7 @@ export default function PublicationItem({ pub }: { pub: Publication }) {
 
   return (
     <li className="pub" style={area ? { ['--c' as string]: area.color } : undefined}>
-      <div className="pub-media">{pub.image ? <img src={pub.image} alt="" loading="lazy" /> : (pub.badge ?? area?.badge) ? <span className="area-tile"><img className="pub-badge" src={pub.badge ?? area?.badge} alt="" loading="lazy" /></span> : area ? <AreaIcon area={area} size={72} /> : <span className="area-tile" />}</div>
+      <div className="pub-media">{pub.image ? <img src={pub.image} alt="" loading="lazy" /> : badges.length ? <span className={`area-tile pub-badges${badges.length > 1 ? ' two' : ''}`}>{badges.map((b) => <img key={b} className="pub-badge" src={b} alt="" loading="lazy" />)}</span> : area ? <AreaIcon area={area} size={72} /> : <span className="area-tile" />}</div>
       <div className="pub-body">
         <p className="pub-meta">
           <span className="pub-year">{pub.year}</span>
