@@ -1493,24 +1493,22 @@ button {
    Home: the group photo shown large under the text, alternating between photos
    ========================================================================== */
 .hero-grid.stacked { grid-template-columns: 1fr; gap: clamp(26px, 3.5vw, 44px); }
-.hero-grid.stacked .hero-copy { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(28px, 5vw, 80px); align-items: end; }
-.hero-grid.stacked .hero-copy .eyebrow, .hero-grid.stacked .hero-copy .hero-title { grid-column: 1; }
-.hero-grid.stacked .hero-copy .hero-title { margin-bottom: 0; }
-.hero-grid.stacked .hero-copy .hero-text { grid-column: 2; grid-row: 1 / span 2; align-self: end; max-width: 46ch; }
-.hero-grid.stacked .hero-copy .btn-row { grid-column: 2; margin-top: 18px; }
+/* The photo comes first, then the title, then the text under it. */
+.hero-grid.stacked .hero-figure { order: -1; }
+.hero-grid.stacked .hero-copy .hero-title { margin-bottom: 18px; }
+.hero-grid.stacked .hero-copy .hero-text { max-width: 62ch; }
+.hero-grid.stacked .hero-copy .btn-row { margin-top: 24px; }
 .hero-figure.wide { aspect-ratio: 2.6 / 1; border-radius: var(--radius); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
 .hero-figure.wide .hero-photo { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); opacity: 0; transition: opacity 1.2s ease; }
 .hero-figure.wide .hero-photo.on { opacity: 1; }
-@media (max-width: 800px) {
-  .hero-grid.stacked .hero-copy { display: block; }
-  .hero-grid.stacked .hero-copy .hero-title { margin-bottom: 20px; }
-  .hero-figure.wide { aspect-ratio: 16 / 9; }
-}
+/* No dotted arc beside the wide photo; and on phones the photo keeps its shape, so nobody at the sides is cut off. */
+.hero-figure.wide .hero-dots { display: none; }
 
 /* ==========================================================================
    Menu on small screens: the two network buttons at the end
    ========================================================================== */
-.nav-extra { display: none; }
+/* On wide screens the two network buttons are not shown (the selector must outrank `.site-nav > ul`). */
+.site-nav > .nav-extra { display: none; }
 @media (max-width: 1180px) {
   .site-nav .nav-extra { display: flex; flex-wrap: wrap; gap: 20px 16px; margin: 30px 0 0; padding: 0; list-style: none; }
   .nav-extra a { display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 22px; border-radius: 999px; background: var(--pink); color: var(--dark-green); font-weight: 600; font-size: 16px; text-decoration: none; }
