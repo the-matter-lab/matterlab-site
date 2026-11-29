@@ -3,6 +3,7 @@ import { pages, areaByPage, publications } from '../content';
 import PageHero from '../components/PageHero';
 import Markdown from '../components/Markdown';
 import PublicationItem from '../components/PublicationItem';
+import ResearchBand from '../components/ResearchBand';
 import NotFound from './NotFound';
 
 export default function ContentPage() {
@@ -15,6 +16,7 @@ export default function ContentPage() {
   return (
     <>
       <PageHero title={page.title} subtitle={page.subtitle} image={page.image} buttons={page.buttons} accent={area?.color} />
+      {page.band?.length ? <ResearchBand items={page.band} /> : null}
       <section className="section light content-section">
         <div className="container narrow">
           <Markdown html={page.html} />

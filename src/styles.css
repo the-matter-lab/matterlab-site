@@ -1461,3 +1461,28 @@ button {
 
 /* Two buttons on one line (a heading-6 line with two links): side by side, below any floated figure */
 .prose h6:has(a + a) { display: flex; flex-wrap: wrap; gap: 12px; clear: both; }
+
+/* ==========================================================================
+   Research page: the band of research areas under the title
+   ========================================================================== */
+.prose a[id] { display: block; }
+.rband-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.rband-item { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.rband-item:hover { transform: translateY(-3px); }
+.rband-item span { font-family: var(--display); text-transform: uppercase; font-size: 14px; line-height: 1.15; letter-spacing: 0.02em; }
+/* A: on the dark green, figures in a row */
+.rband-a { background: var(--dark-green-2); padding: 26px 0 28px; }
+.rband-a .rband-item img { width: min(100%, 132px); }
+.rband-a .rband-item span { color: var(--white); }
+/* B: white cards on the light page */
+.rband-b { background: var(--gray); padding: 30px 0 0; }
+.rband-b .rband-item { background: var(--white); border-radius: var(--radius); padding: 16px 12px 18px; box-shadow: 0 6px 18px -14px rgba(0, 0, 0, 0.35); }
+.rband-b .rband-item img { width: min(100%, 120px); }
+.rband-b .rband-item span { color: var(--dark-green); }
+/* C: slide-like tinted cards, title beside the figure */
+.rband-c { background: var(--gray); padding: 30px 0 0; }
+.rband-c .rband-row { grid-template-columns: repeat(3, 1fr); }
+.rband-c .rband-item { flex-direction: row-reverse; justify-content: space-between; text-align: left; background: var(--tint); border-radius: var(--radius); padding: 14px 16px 14px 22px; }
+.rband-c .rband-item img { width: 104px; }
+.rband-c .rband-item span { color: var(--dark-green); font-size: 19px; max-width: 12ch; }
+@media (max-width: 900px) { .rband-row, .rband-c .rband-row { grid-template-columns: repeat(2, 1fr); } }
