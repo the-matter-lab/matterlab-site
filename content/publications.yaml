@@ -3,6 +3,8 @@
 # Fields (only title + year are required):
 #   title, year, venue, authors, url, scholar, image, citation (Markdown)
 #   area: one of the ids in content/research-areas.yaml
+#   badge: optional; a badge from public/images/badges/ to show instead of the area's own
+#          (for example /images/badges/self-driving-labs.svg)
 #
 # To add a paper, copy an existing entry to the top of the list and edit it.
 
@@ -10,6 +12,7 @@
   year: 2026
   authors: Jiaru Bai, Yuchi Zhao, Han Hao, Elia Savino, Miroslav Bogdanovic, Derk H.W. ten Klooster, Simone Pilon, Timothy Noël, Yang Cao, Varinia Bernales, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://arxiv.org/abs/2610.23826
   citation: Jiaru Bai, Yuchi Zhao, Han Hao, Elia Savino, Miroslav Bogdanovic, Derk H.W. ten Klooster, Simone Pilon, Timothy Noël, Yang Cao, Varinia Bernales, Alán Aspuru-Guzik. (2026). Self-Building Labs. 10.48550/arXiv.2610.23826.
 - title: "Colour me shocked: Exact Molecular Hessians from local MLIPs in O(N) time using sparse differentiation!"
@@ -22,12 +25,14 @@
   year: 2026
   authors: Marcel Müller, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, Sujoy Das, Sergio Pablo García Carrillo, Yeonghun Kang, Juan B. Pérez-Sánchez, Simone Pilon, Martin Fitzner, Timothy Noël, Frank Gu, Varinia Bernales, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://arxiv.org/abs/2609.04564
   citation: "Müller, Marcel, Jiaru Bai, Willi Gottstein, Abhijoy Mandal, Mohammad Nazeri, Elia Savino, Yanlin Fang, et al. ‘La Agente Óptima: Towards Agentic Self-Driving Laboratories’. *arXiv \\[Cs.AI\\]*, 2026. arXiv. http://arxiv.org/abs/2609.04564."
 - title: MoSeS Enables Autonomous Chromatography Operation through Programmable Analytical Expertise
   year: 2026
   authors: Mohammad Haddadnia, Malcolm Sim, Han Hao, Kazuhiro Hotta, Martin Seifrid, Dennis Fedotov, Tony C. Wu, Shi Xuan Leong, Felix Strieth-Kalthoff, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008042/v1
   citation: "Mohammad Haddadnia, Malcolm Sim, Han Hao, Kazuhiro Hotta, Martin Seifrid, Dennis Fedotov, Tony C. Wu, Shi Xuan Leong, Felix Strieth-Kalthoff, Alán Aspuru-Guzik MoSeS Enables Autonomous Chromatography Operation through Programmable Analytical Expertise. *ChemRxiv*. 30 August 2026.DOI: [https://doi.org/10.26434/chemrxiv.15008042/v1](https://doi.org/10.26434/chemrxiv.15008042/v1)"
 - title: Active Learning‐Accelerated Discovery of Fibrous Hydrogels with Tissue‐Mimetic Viscoelasticity
@@ -141,6 +146,7 @@
   venue: Nexus
   authors: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert L.Z. Hoye, Xiaobo Li, Samantha Y. Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.cell.com/nexus/fulltext/S2950-1601(25)00030-0
   citation: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert L.Z. Hoye, Xiaobo Li, Samantha Y. Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao. Nexus (2025)
 - title: Arbitrary Boundary Conditions and Constraints in Quantum Algorithms for Differential Equations via Penalty Projections
@@ -190,6 +196,7 @@
   venue: ChemRxiv
   authors: Hyun Suk Park, Mahdi Mazaheri, Changhyeok Choi, Han Hao, Davide Avagliano, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.26434/chemrxiv-2025-0vr9f
   citation: Hyun Suk Park, Mahdi Mazaheri, Changhyeok Choi, Han Hao, Davide Avagliano, and Alán Aspuru-Guzik. "A self-driving lab for discovering tunable and soluble organic lasers." (2025).
 - title: Faster Algorithmic Quantum and Classical Simulations by Corrected Product Formulas
@@ -204,6 +211,7 @@
   venue: arXiv preprint
   authors: Yuchi Zhao, Miroslav Bogdanovic, Chengyuan Luo, Steven Tohme, Kourosh Darvish, Alán Aspuru-Guzik, Florian Shkurti, Animesh Garg
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.arxiv.org/abs/2502.04531
   citation: 'Yuchi Zhao, Miroslav Bogdanovic, Chengyuan Luo, Steven Tohme, Kourosh Darvish, Alán Aspuru-Guzik, Florian Shkurti, and Animesh Garg. "AnyPlace: Learning Generalized Object Placement for Robot Manipulation." (2025).'
 - title: "ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization"
@@ -211,6 +219,7 @@
   venue: Matter
   authors: Kourosh Darvish, Marta Skreta, Yuchi Zhao, Naruki Yoshikawa, Sagnik Som, Miroslav Bogdanovic , Yang Cao, Han Hao, Haoping Xu, Al´an Aspuru-Guzik, Animesh Garg, Florian Shkurti
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.cell.com/matter/fulltext/S2590-2385(24)00542-3
   citation: "Darvish, Kourosh, Marta Skreta, Yuchi Zhao, Naruki Yoshikawa, Sagnik Som, Miroslav Bogdanovic, Yang Cao, et al. ‘ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization’. Matter 8, no. 2 (5 February 2025). https://doi.org/10.1016/j.matt.2024.10.015."
 - title: "Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts"
@@ -246,6 +255,7 @@
   venue: ChemRxiv
   authors: Shi Xuan Leong, Caleb E. Griesbach, Rui Zhang, Kourosh Darvish, Yuchi Zhao, Abhijoy Mandal, Yunheng Zou, Han Hao, Varinia Bernales, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.26434/chemrxiv-2024-2qx28
   citation: Shi Xuan Leong, Caleb E. Griesbach, Rui Zhang, Kourosh Darvish, Yuchi Zhao, Abhijoy Mandal, Yunheng Zou, Han Hao, Varinia Bernales, Alán Aspuru-Guzik. ChemRxiv (2024)
 - title: Stiefel Flow Matching for Moment-Constrained Structure Elucidation
@@ -281,6 +291,7 @@
   venue: Device
   authors: Sergio Pablo-García, Ángel García, Gun Deniz Akkoc, Malcolm Sim, Yang Cao, Maxine Somers, Chance Hattrick, Naruki Yoshikawa, Dominik Dworschak, Han Hao, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1016/j.device.2024.100567
   citation: Pablo-García, Sergio, Ángel García, Gun Deniz Akkoc, Dominik Dworschak, Han Hao, and Alán Aspuru-Guzik. "An Affordable Platform for Automated Synthesis and Electrochemical Characterization." Device, 2024
 - title: Automated electrosynthesis reaction mining with multimodal large language models (MLLMs)
@@ -295,6 +306,7 @@
   venue: Science
   authors: Felix Strieth-Kalthoff, Han Hao, Vandana Rathore, Joshua Derasp, Théophile Gaudin, Nicholas H. Angello, Martin Seifrid, Ekaterina Trushina, Mason Guy, Junliang Liu, Xun Tang, Masashi Mamada, Wesley Wang, Tuul Tsagaantsooj, Cyrille Lavigne, Robert Pollice, Tony C. Wu, Kazuhiro Hotta, Leticia Bodo, Shangyu Li, Mohammad Haddadnia, Agnieszka Wolos, Rafal Roszak, Cher-Tian Ser, Carlota Bozal-Ginesta, Riley J. Hickman, Jenya Vestfrid, Andrés Aguilar-Gránda, Elena L. Klimareva, Ralph C. Sigerson, Wenduan Hou, Daniel Gahler, Slawomir Lach, Adrian Warzybok, Oleg Borodin, Simon Rohrbach, Benjamin Sanchez-Lengeling, Chihaya Adachi, Bartosz A. Grzybowski, Leroy Cronin, Jason E. Hein, Martin D. Burke, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1126/science.adk9227
   citation: 'Felix Strieth-Kalthoff, Han Hao, et al., "Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters", Science (2024), 384, eadk9227. DOI: 10.1126/science.adk9227'
 - title: Application of Established Computational Techniques to Identify Potential SARS-CoV-2 Nsp14-MTase Inhibitors in Low Data Regimes
@@ -365,6 +377,7 @@
   venue: RSC Digital Discovery
   authors: Stanley Lo, Sterling Baird, Joshua Schrier, Ben J Blaiszik, Nessa Carson, Ian Foster, Andres Aguilar-Granda, Sergei V. Kalinin, Benji Maruyama, Maria Politi, Helen Tran, Taylor D. Sparks, Alan Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1039/D3DD00223C
   citation: "Lo, Stanley, Sterling Baird, Joshua Schrier, Ben J. Blaiszik, Nessa Carson, Ian Foster, Andrés Aguilar-Granda, et al. “Review of Low-Cost Self-Driving Laboratories in Chemistry and Materials Science: The ‘Frugal Twin’ Concept.” Digital Discovery, February 15, 2024. https://doi.org/10.1039/D3DD00223C."
 - title: Quantum Computing-Enhanced Algorithm Unveils Novel Inhibitors for KRAS
@@ -435,6 +448,7 @@
   venue: Autonomous Robots
   authors: Naruki Yoshikawa, Marta Skreta, Kourosh Darvish, Sebastian Arellano-Rubach, Zhi Ji, Lasse Bjørn Kristensen, Andrew Zou Li, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Florian Shkurti, Animesh Garg
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1007/s10514-023-10136-2
   citation: Yoshikawa, Naruki, Marta Skreta, Kourosh Darvish, Sebastian Arellano-Rubach, Zhi Ji, Lasse Bjørn Kristensen, Andrew Zou Li, et al. “Large Language Models for ChemistLarge language models for chemistry roboticsry Robotics.” Autonomous Robots, 2023. https://doi.org/10.1007/s10514-023-10136-2.
 - title: Towards equilibrium molecular conformation generation with GFlowNets
@@ -456,6 +470,7 @@
   venue: Digital Discovery
   authors: Naruki Yoshikawa, Kourosh Darvish, Mohammad Ghazi Vakili, Animesh Garg, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1039/D3DD00115F
   citation: "‌Yoshikawa, Naruki, Kourosh Darvish, Animesh Garg, and Alan Aspuru-Guzik. “Digital Pipette: Open Hardware for Liquid Transfer in Self-Driving Laboratories,” Digital Discovery, (2023). https://doi.org/10.1039/D3DD00115F."
 - title: Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters
@@ -463,6 +478,7 @@
   venue: ChemRxiv
   authors: Felix Strieth-Kalthoff, Han Hao, Vandana Rathore, Joshua Derasp, Théophile Gaudin, Nicholas H. Angello, Martin Seifrid, Ekaterina Trushina, Mason Guy, Junliang Liu, Xun Tang, Masashi Mamada, Wesley Wang, Tuul Tsagaantsooj, Cyrille Lavigne, Robert Pollice, Tony C. Wu, Kazuhiro Hotta, Leticia Bodo, Shangyu Li, Mohammad Haddadnia, Agnieszka Wolos, Rafal Roszak, Cher-Tian Ser, Carlota Bozal-Ginesta, Riley J. Hickman, Jenya Vestfrid, Andrés Aguilar-Gránda, Elena L. Klimareva, Ralph C. Sigerson, Wenduan Hou, Daniel Gahler, Slawomir Lach, Adrian Warzybok, Oleg Borodin, Simon Rohrbach, Benjamin Sanchez-Lengeling, Chihaya Adachi, Bartosz A. Grzybowski, Leroy Cronin, Jason E. Hein, Martin D. Burke, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://chemrxiv.org/engage/chemrxiv/article-details/6509b003ed7d0eccc3d2f70f
   citation: Felix Strieth-Kalthoff, Han Hao, et al., "Delocalized, Asynchronous, Closed-Loop Discovery of Organic Laser Emitters", ChemRxiv (2023), https://doi.org/10.26434/chemrxiv-2023-wqp0d
 - title: "DELFI: A computer oracle for recommending the best density functional for excited states calculations"
@@ -484,6 +500,7 @@
   venue: ChemRxiv
   authors: Malcolm Sim, Mohammad Ghazi Vakili, Felix Street-Kalthoff, Han Hao, Riley Hickman, Santiago Miret, Sergio Pablo-Garcia, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://chemrxiv.org/engage/chemrxiv/article-details/64cbe80adfabaf06ffa61204
   citation: 'Sim, Malcolm et al. "ChemOS 2.0: an orchestration architecture for chemical self-driving laboratories." ChemRxiv, 10.26434. https://chemrxiv.org/engage/chemrxiv/article-details/64cbe80adfabaf06ffa61204'
 - title: Partitioning Quantum Chemistry Simulations with Clifford Circuits
@@ -554,6 +571,7 @@
   venue: arXiv
   authors: Naruki Yoshikawa, Andrew Zou Li, Kourosh Darvish, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Animesh Garg, Florian Shkurti
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.48550/arXiv.2212.09672
   citation: Yoshikawa, Naruki, Andrew Zou Li, Kourosh Darvish, Yuchi Zhao, Haoping Xu, Artur Kuramshin, Alán Aspuru-Guzik, Animesh Garg, and Florian Shkurti. “Chemistry Lab Automation via Constrained Task and Motion Planning.” arXiv preprint. March, 2023. https://doi.org/10.48550/arXiv.2212.09672.
 - title: "Errors are Useful Prompts: Instruction Guided Task Programming with Verifier-Assisted Iterative Prompting"
@@ -582,6 +600,7 @@
   venue: Science
   authors: N.H. Angello, V. Rathore, W. Beker, A. Wolos, E.R. Jira, R. Roszak, T.C. Wu, C.M. Schroeder, A. Aspuru-Guzik, B.A. Grzybowski, M.D. Burke.
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.science.org/doi/10.1126/science.adc8743
   citation: "Angello, Nicholas H., Vandana Rathore, Wiktor Beker, Agnieszka Wołos, Edward R. Jira, Rafał Roszak, Tony C. Wu, et al. “Closed-Loop Optimization of General Reaction Conditions for Heteroaryl Suzuki-Miyaura Coupling.” *Science* 378, no. 6618 (October 28, 2022): 399–405. https://doi.org/10.1126/science.adc8743."
 - title: Reinforcement learning supercharges redox flow batteries
@@ -596,6 +615,7 @@
   venue: Accounts of Chemical Research
   authors: Martin Seifrid, Robert Pollice, Andrés Aguilar-Granda, Zamyla Morgan Chan, Kazuhiro Hotta, Cher Tian Ser, Jenya Vestfrid, Tony C. Wu, and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1021/acs.accounts.2c00220
   citation: "M. Seifrid, R. Pollice, A. Aguilar-Granda, Z. Morgan Chan, K. Hotta, C. T. Ser, J. Vestfrid, T. C. Wu, A. Aspuru-Guzik, Autonomous Chemical Experiments: Challenges and Perspectives on Establishing a Self-Driving Lab. Acc. Chem. Res. (2022)"
 - title: "Curiosity in exploring chemical spaces: intrinsic rewards for molecular reinforcement learning"
@@ -792,6 +812,7 @@
   venue: arXiv
   authors: Riley J. Hickman, Florian Häse, Loïc M. Roch, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://arxiv.org/abs/2103.03391
   citation: 'Riley J. Hickman, , Florian Häse, Loïc M. Roch, and Alán Aspuru-Guzik. "Gemini: Dynamic Bias Correction for Autonomous Experimentation and Molecular Simulation." (2021).'
 - title: Assigning Confidence to Molecular Property Prediction
@@ -960,6 +981,7 @@
   venue: Lab on a Chip
   authors: Zhong, Junjie, Jason, Riordon, Tony C., Wu, Harrison, Edwards, Aaron R., Wheeler, Keith, Pardee, Alán, Aspuru-Guzik, David, Sinton
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://pubs.rsc.org/en/content/articlelanding/2020/LC/C9LC01042D#!divAbstract
   citation: 'Zhong, Junjie, Jason, Riordon, Tony C., Wu, Harrison, Edwards, Aaron R., Wheeler, Keith, Pardee, Alán, Aspuru-Guzik, and David, Sinton. "When robotics met fluidics".*Lab Chip* 20 (2020): 709-716.'
 - title: Inverse Design of Nanoporous Crystalline Reticular Materials with Deep Generative Models
@@ -1022,6 +1044,7 @@
   venue: Current Opinion in Green and Sustainable Chemistry
   authors: Martha M. Flores-Leonar, Luis M. Mejía-Mendoza, Andrés Aguilar-Granda, Benjamin Sanchez-Lengeling, Hermann Tribukait, Carlos Amador-Bedolla, Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.sciencedirect.com/science/article/pii/S2452223620300596
   citation: 'Martha M. Flores-Leonar, , Luis M. Mejía-Mendoza, Andrés Aguilar-Granda, Benjamin Sanchez-Lengeling, Hermann Tribukait, Carlos Amador-Bedolla, and Alán Aspuru-Guzik. "Materials Acceleration Platforms: on the way to autonomous experimentation".*Current Opinion in Green and Sustainable Chemistry* (2020): 100370.'
 - title: "Quantum computer-aided design: digital quantum simulation of quantum processors"
@@ -1328,6 +1351,7 @@
   venue: Science Advances
   authors: Benjamin P. MacLeod, Fraser G. L. Parlane, Thomas D. Morrissey, Florian Häse, Loïc M. Roch, Kevan E. Dettelbach, Raphaell Moreira, Lars P. E. Yunker, Michael B. Rooney, Joseph R. Deeth, Veronica Lai, Gordon J. Ng, Henry Situ, Ray H. Zhang, Michael S. Elliott, Ted H. Haley, David J. Dvorak, Alán Aspuru-Guzik, Jason E. Hein and Curtis P. Berlinguette
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://advances.sciencemag.org/content/6/20/eaaz8867
   image: /images/publications/picture_315-11b3d7.png
   citation: B. P. MacLeod, F. G. L. Parlane, T. D. Morrissey, F. Häse, L. M. Roch, K. E. Dettelbach, R. Moreira, L. P. E. Yunker, M. B. Rooney, J. R. Deeth, V. Lai, G. J. Ng, H. Situ, R. H. Zhang, M. S. Elliott, T. H. Haley, D. J. Dvorak, A. Aspuru-Guzik, J. E. Hein and C. P. Berlinguette, *Self-driving laboratory for accelerated discovery of thin-film materials*, *Science Advances 6. 20(2020)*
@@ -1403,6 +1427,7 @@
   venue: Trends in Chemistry
   authors: Florian Häse, Loïc M. Roch and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.cell.com/trends/chemistry/fulltext/S2589-5974(19)30019-X?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS258959741930019X%3Fshowall%3Dtrue
   image: /images/publications/picture_278-5c3891.png
   citation: F. Häse, L. M. Roch and A. Aspuru-Guzik, *Next-Generation Experimentation with Self-Driving Laboratories*, Trends in Chemistry **1**, 282-291 (2019)
@@ -1490,6 +1515,7 @@
   venue: Expert Opinion on Drug Discovery
   authors: Semion K. Saikin, Christoph Kreisbeck, Dennis Sheberla, Jill S. Becker and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://www.tandfonline.com/doi/full/10.1080/17460441.2019.1546690
   image: /images/publications/picture_272-0d9b80.png
   citation: S. K. Saikin, C. Kreisbeck, D. Sheberla, J. S. Becker and A. Aspuru-Guzik, *Closed-loop discovery platform integration is needed for artificial intelligence to make an impact in drug discovery*, Expert Opinion on Drug Discovery **14**, 1–4 (2019)
@@ -1530,6 +1556,7 @@
   venue: Chemical Science
   authors: Florian Häse, Loïc M. Roch, and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://doi.org/10.1039/C8SC02239A
   image: /images/publications/picture_259-cb9f9b.png
   citation: "F. Häse, L. Roch, and A. Aspuru-Guzik, *Chimera: Enabling Hierarchy Based Multi-Objective Optimization for Self-Driving Laboratories*, Chemical Science 9, 7642–7655, (2018)"
@@ -1609,6 +1636,7 @@
   venue: Science Robotics
   authors: Loïc M. Roch, Florian Häse, Christoph Kreisbeck, Teresa Tamayo-Mendoza, Lars P. E. Yunker, Jason E. Hein and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://robotics.sciencemag.org/content/3/19/eaat5559
   image: /images/publications/picture_249-5647da.png
   citation: "L. M. Roch, F. Häse, C. Kreisbeck, T. Tamayo-Mendoza, L. P. E. Yunker, J. E. Hein, and A. Aspuru-Guzik, *ChemOS: Orchestrating autonomous experimentation*, Science Robotics **3**, aat5559, (2018)"
@@ -1689,6 +1717,7 @@
   venue: ChemRxiv
   authors: Loı̈c M. Roch, Florian Häse, Christoph Kreisbeck, Teresa Tamayo-Mendoza, Lars P. E. Yunker, Jason E. Hein and Alán Aspuru-Guzik
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: https://pubs.rsc.org/en/content/chapter/bk9781788015479-00349/978-1-78801-547-9
   image: /images/publications/picture_308-f39366.png
   citation: "L. M. Roch, F. Häse, C. Kreisbeck, T. Tamayo-Mendoza, L. P. E. Yunker, J. E. Hein and A. Aspuru-Guzik, *ChemOS: An Orchestration Software to Democratize Autonomous Discovery*, ChemRxiv: 5953606, (2018)"
@@ -3079,6 +3108,7 @@
   venue: Mission Innovation
   authors: Alán Aspuru-Guzik, and Kristin Persson
   area: ai-for-discovery-and-self-driving-labs
+  badge: /images/badges/self-driving-labs.svg
   url: http://aspuru.chem.harvard.edu/blog/wp-content/uploads/2018/01/Mission-Innovation-IC6-Report-Materials-Acceleration-Platform-Jan-2018.pdf
   image: /images/publications/picture_237-4c86e1.png
   citation: "A. Aspuru-Guzik, and K. Persson, *Materials Acceleration Platform: Accelerating Advanced Energy Materials Discovery by Integrating High-Throughput Methods and Artificial Intelligence*, Mission Innovation, Innovation Challenge **6**, (2018)"

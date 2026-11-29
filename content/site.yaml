@@ -15,16 +15,18 @@ nav:
   - label: Research
     url: /basic-content-page/research
     children:
-      - label: Quantum Computing
-        url: /basic-content-page/quantum-computing
-      - label: Energy and Functional Materials
-        url: /basic-content-page/energy-and-functional-materials
-      - label: AI for Discovery and Self-Driving Labs
-        url: /basic-content-page/ai-for-discovery-and-self-driving-labs
+      - label: Agents for Science
+        url: /basic-content-page/agents-for-science
+      - label: Drug Discovery
+        url: /basic-content-page/drug-discovery
       - label: Electronic Structure Methods
         url: /basic-content-page/electronic-structure-methods
-      - label: Biophysics, Molecular Computers, and Other Topics
-        url: /basic-content-page/biophysics-molecular-computers-and-other-topics
+      - label: Energy and Functional Materials
+        url: /basic-content-page/energy-and-functional-materials
+      - label: Quantum Computing
+        url: /basic-content-page/quantum-computing
+      - label: Self-Driving Labs
+        url: /basic-content-page/self-driving-lab
   - label: Publications
     url: /publications
   - label: News
