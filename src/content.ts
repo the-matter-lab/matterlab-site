@@ -93,6 +93,10 @@ export interface NewsItem extends MarkdownDoc {
   description?: string;
   image?: string;
   link?: string;
+  featured?: boolean;
+  /** order in the featured banner: 1 comes first */
+  priority?: number;
+  button?: string;
 }
 
 export const site = siteData as Site;

@@ -4,6 +4,7 @@ import { home, areas, areaById, pages, publications, news, site } from '../conte
 import SmartLink from '../components/SmartLink';
 import PublicationItem from '../components/PublicationItem';
 import NewsCard from '../components/NewsCard';
+import FeaturedNews from '../components/FeaturedNews';
 
 export default function Home() {
   // The circles show the areas of the Research page (its band), in that order.
@@ -20,7 +21,7 @@ export default function Home() {
     return () => window.clearInterval(t);
   }, [photos.length]);
   const latestPubs = publications.slice(0, home.latestPublications);
-  const latestNews = news.slice(0, home.latestNews);
+  const latestNews = news.filter((n) => !n.featured).slice(0, home.latestNews);
 
   return (
     <>
@@ -116,6 +117,7 @@ export default function Home() {
                 All news
               </Link>
             </div>
+            <FeaturedNews />
             <div className="news-grid">
               {latestNews.map((n, i) => (
                 <NewsCard key={n.slug} item={n} index={i} />
