@@ -428,6 +428,11 @@ button {
     background: none;
     color: var(--green);
   }
+  /* On a phone a tap leaves the item hovered and focused: the desktop rule would then shift its submenu half a screen left. */
+  .has-children:hover .submenu,
+  .has-children:focus-within .submenu {
+    transform: none;
+  }
 }
 
 /* ==========================================================================
@@ -1507,6 +1512,8 @@ button {
 .hero-grid.stacked { grid-template-columns: 1fr; gap: clamp(26px, 3.5vw, 44px); }
 /* The photo comes first, then the title, then the text under it. */
 .hero-grid.stacked .hero-figure { order: -1; }
+/* Room under the photo for its "See all group photos" link, which hangs below it, so it never runs into the line under it. */
+.hero-grid.stacked .hero-figure.wide { margin-bottom: 30px; }
 .hero-grid.stacked .hero-copy .hero-title { margin-bottom: 18px; }
 .hero-grid.stacked .hero-copy .hero-text { max-width: 62ch; }
 .hero-grid.stacked .hero-copy .btn-row { margin-top: 24px; }
