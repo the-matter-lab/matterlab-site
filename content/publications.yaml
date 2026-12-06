@@ -10,6 +10,144 @@
 #
 # To add a paper, copy an existing entry to the top of the list and edit it.
 
+- title: "Bright emitters, light computations: Screening TADF and INVEST emitters by excited-state extended general tight binding"
+  year: 2026
+  venue: "ChemRxiv"
+  authors: "B. Bädorf, J.A. Campos-Gonzalez-Angulo, A. Hansen, A. Aspuru-Guzik, S. Grimme, T. Froitzheim"
+  area: electronic-structure-methods
+  url: https://doi.org/10.26434/chemrxiv.15013339/v1
+- title: "Learning Quantum Circuit Structure for Born Machines with a Generative Transformer"
+  year: 2026
+  venue: "arXiv"
+  authors: "Y. Nakamura, J.-Y. Chang, M.G. Vakili, K.B. Bozkurt, N.Y. Chen, A.H. Cheng, Q. Gao, I. Hamamura, C.J. Zepeda, S. Kanno, H. Kawaguchi, K. Keithley, T. Kobayashi, E.-J. Kuo, T.-Y. Li, S. Minami, Y. Ogura, M. Ramprasad, M. Sugawara, Y. Suzuki, S. Uno, V. Bernales, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2612.01136
+- title: "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes"
+  year: 2026
+  venue: "arXiv"
+  authors: "I. Gustin, K. Shah, A. Cheng, J.B. Pérez-Sánchez, A. Chlyah, A. Aspuru-Guzik, V. Bernales"
+  area: agents-for-science
+  url: https://arxiv.org/abs/2611.37922
+- title: "Reducing T gates in product formulas with agent loops"
+  year: 2026
+  venue: "arXiv"
+  authors: "L. Mantilla Calderón, J.F. Gonthier, A. Zook, K. Nakaji, T.L. Patti, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2611.33509
+- title: "End-to-End Quantum Algorithm for Differential Equations: Application to Simulating a Biomolecular System"
+  year: 2026
+  venue: "arXiv"
+  authors: "M. Bagherimehrab, D. Farooqi, G.K. Brennen, B.C. Sanders, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2611.26582
+- title: "On the Selectivity of Generative Models in Structure-Based Drug Design"
+  year: 2026
+  venue: "arXiv"
+  authors: "E.M. Rajaonson, J. Lee, W. Chau, A. Aspuru-Guzik, B. Sanchez-Lengeling, D. Beaini, K. Neklyudov, M. Skreta"
+  area: drug-discovery
+  url: https://arxiv.org/abs/2610.24124
+- title: "Joint Neural Posterior Estimation and Model Selection for Chemical Reaction Networks"
+  year: 2026
+  venue: "arXiv"
+  authors: "J.A. Esquivel, J.A. Campos-Gonzalez-Angulo, S. Pablo-García, A. Aspuru-Guzik, V. Leos-Barajas"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2610.18825
+- title: "Grand Canonical Generators"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Burger, M. Franke, L. Mucko, K. Jorner, A. Aspuru-Guzik"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2610.00683
+- title: "Global Plane Waves From Local Gaussians: Periodic Charge Densities in a Blink"
+  year: 2026
+  venue: "ICML 2026"
+  authors: "J. Elsborg, F. Ærtebjerg, L. Thiede, A. Aspuru-Guzik, T. Vegge, A. Bhowmik"
+  area: electronic-structure-methods
+  url: https://arxiv.org/abs/2601.19966
+- title: "Derivative Informed Learning of Exchange-Correlation Functionals"
+  year: 2026
+  venue: "ICML 2026"
+  authors: "E.S. Eberhard, L.A. Thiede, A. Aldossary, A. Burger, N. Gao, V. Bhethanabotla, A. Aspuru-Guzik, S. Günnemann"
+  area: electronic-structure-methods
+  url: https://arxiv.org/abs/2606.04279
+- title: "Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions"
+  year: 2026
+  venue: "ICML 2026"
+  authors: "L. Thiede, A. Aldossary, A. Burger, J.A. Campos-Gonzalez-Angulo, N. Wang, A. Zook, M. Alkan, K. Nakaji, T.L. Patti, J.F. Gonthier, M.G. Vakili, A. Aspuru-Guzik"
+  area: electronic-structure-methods
+  url: https://arxiv.org/abs/2602.20232
+- title: "DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Sohal, Y. Zhao, M. Bogdanovic, A. Aspuru-Guzik"
+  area: self-driving-labs
+  url: https://arxiv.org/abs/2609.12245
+- title: "AI-enhanced adaptive virtual screening of large libraries for ligand discovery"
+  year: 2026
+  venue: "Nature Biotechnology"
+  authors: "D. Cecchini, A. Nigam, M. Tang, J. Reis, M. Koop, A. Gottinger, C.R. Nicoll, Y. Wang, A. Jayaraj, S.S. Çınaroğlu, R. Törner, Y. Malets, M. Gehev, K.M.P. Das, K. Churion, J. Kim, N. Thomas, Y. Li, H.-S. Seo, S. Dhe-Paganon, C. Secker, M. Haddadnia, A. Hasson, M. Li, A. Kumar, R. Levin-Konigsberg, E.-B. Choi, G.I. Shapiro, H. Cox, L. Sebastian, C. Braithwaite, P. Bashyal, D.S. Radchenko, L. Yang, P.-Y. Aquilanti, H. Gabb, A. Alhossary, E. O’Neill, G. Wagner, A. Aspuru-Guzik, Y.S. Moroz, C.G. Kalodimos, K. Fackeldey, J.D. Schuetz, A. Mattevi, H. Arthanari, C. Gorgulla"
+  area: drug-discovery
+  url: https://doi.org/10.1038/s41587-026-03217-x
+- title: "GPU Offload in Rust: Portable, Safe, and Fast"
+  year: 2026
+  venue: "arXiv"
+  authors: "M.S. Drehwald, M. Domínguez, K. Sala, A. Aspuru-Guzik, J. Doerfert"
+  area: electronic-structure-methods
+  url: https://arxiv.org/abs/2608.13759
+- title: "How Molecular Generative Models Organize Molecular Identity"
+  year: 2026
+  venue: "arXiv"
+  authors: "R. Ortega-Ochoa, T. Vegge, J.S. Bakander, L. Mantilla Calderón, A. Aspuru-Guzik, T. Buonassisi"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2608.06956
+- title: "From Global to Factor-Wise Expert Composition in Discrete Diffusion Models"
+  year: 2026
+  venue: "UAI 2026"
+  authors: "H. Huang, Y. Xu, A. Mandal, A. Aspuru-Guzik"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2607.11758
+- title: "Interpretable multi-output modeling of the catalyst–electrolyte–reactor design space for selective electrochemical CO2 reduction"
+  year: 2026
+  venue: "Chemical Engineering Science"
+  authors: "S.A. Seyedalikhani, S.A. Ghafarian Nia, H. Shahbeik, M. Golvirdizadeh, M. Ahmadi, S.M.T. Kalejahi, S.S. Mohtasebi, N. Marzban, W. Peng, M. Tabatabaei, M. Aghbashlo, A. Aspuru-Guzik"
+  area: energy-and-functional-materials
+  url: https://doi.org/10.1016/j.ces.2026.124832
+- title: "Rapid Evaluation of Glassy Carbon Electrode Surface with Machine Vision"
+  year: 2026
+  venue: "ChemRxiv"
+  authors: "G.D. Akkoc, N. Yoshikawa, C. Bozal-Ginesta, S. Pablo-García, H. Hao, A. Aspuru-Guzik, D. Dworschak"
+  area: self-driving-labs
+  url: https://doi.org/10.26434/chemrxiv.15004057/v2
+- title: "RoboCulture enables modular robotic plate-based cell automation"
+  year: 2026
+  venue: "Cell Reports Physical Science"
+  authors: "K. Angers, K. Darvish, N. Yoshikawa, S. Okhovatian, D. Bannerman, I. Yakavets, F. Shkurti, A. Aspuru-Guzik, M. Radisic"
+  area: self-driving-labs
+  url: https://doi.org/10.1016/j.xcrp.2026.103335
+- title: "Quantitative prediction of siRNA complexation by ionizable drugs enables their codelivery in nanoparticles"
+  year: 2026
+  venue: "Science Advances"
+  authors: "K.V. Slaughter, M. Dang, E.N. Donders, A.H. Cheng, G. Tom, X.O. Li, S. Han, E.S.Y. Chiu, O. Roland, A. Aspuru-Guzik, M.S. Shoichet"
+  area: drug-discovery
+  url: https://doi.org/10.1126/sciadv.aed2731
+- title: "QPILOTS: Efficient Test-Time Q-Steering for Flow Policies"
+  year: 2026
+  venue: "arXiv"
+  authors: "Y. Ruan, C. Cao, A. Burger, A. Pesaranghader, K. Kamali, J. Kim, N. Vijaykumar, A. Aspuru-Guzik, I. Gilitschenski, N. Rhinehart"
+  area: self-driving-labs
+  url: https://arxiv.org/abs/2606.14801
+- title: "Dynamic Execution Horizon Prediction for Chunk-based Robot Policies"
+  year: 2026
+  venue: "arXiv"
+  authors: "Y. Zhao, M. Bogdanovic, A. Sohal, L. Tao, K. Darvish, A. Aspuru-Guzik, F. Shkurti, A. Garg"
+  area: self-driving-labs
+  url: https://arxiv.org/abs/2606.11408
+- title: "Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Lo, L. Mucko, A.H. Cheng, A. Cai, A.J.A. Price, W. Matusik, A. Aspuru-Guzik"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2606.03199
 - title: "EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture"
   year: 2026
   venue: "Nature Communications"
