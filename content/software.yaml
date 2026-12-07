@@ -1,0 +1,405 @@
+# Open software and data, shown on /basic-content-page/open-software-data.
+# Only public code and data tied to a public paper or page. Every link was opened without a login on 7 Dec 2026.
+# El Agente is not open source and is not listed. Stars and dates were read from GitHub on 7 Dec 2026.
+
+categories:
+  - id: agents
+    title: "AI agents and tools for science"
+    items:
+      - name: "MolDraft"
+        desc: "Benchmark of 3D molecular structure generation from 2D chemical drawings."
+        code: "https://github.com/the-matter-lab/MolDraft"
+        site: "https://the-matter-lab.github.io/MolDraft/"
+        paper: "https://arxiv.org/abs/2611.25041"
+        stars: 1
+        updated: "2026-12-04"
+      - name: "La-Agente-Optima-artifacts"
+        desc: "Benchmark raw data, audits, plotting scripts and figures for La Agente Óptima."
+        code: "https://github.com/the-matter-lab/La-Agente-Optima-artifacts"
+        paper: "https://arxiv.org/abs/2609.04564"
+        stars: 3
+        updated: "2026-11-27"
+      - name: "ElAgenteEstructuralCaseStudies"
+        desc: "Raw results of the El Agente Estructural geometry-editing case studies."
+        code: "https://github.com/the-matter-lab/ElAgenteEstructuralCaseStudies"
+        paper: "https://arxiv.org/abs/2602.04849"
+        stars: 2
+        updated: "2026-11-22"
+      - name: "molecular-qubit-atlas"
+        desc: "Interactive figures and data for El Agente en acción: closed-loop prediction of longer molecular qubit lifetimes."
+        code: "https://github.com/the-matter-lab/molecular-qubit-atlas"
+        site: "https://the-matter-lab.github.io/molecular-qubit-atlas/"
+        paper: "https://arxiv.org/abs/2611.37922"
+        updated: "2026-11-27"
+      - name: "TreeReader"
+        desc: "Hierarchical reader of academic papers powered by language models: replace “arxiv” with “trxiv” in any arXiv link."
+        code: "https://github.com/the-matter-lab/TreeReader"
+        paper: "https://arxiv.org/abs/2507.18945"
+        stars: 5
+        updated: "2025-12-13"
+      - name: "TreeWriter"
+        desc: "AI-assisted hierarchical planning and writing of long documents."
+        code: "https://github.com/the-matter-lab/TreeWriter"
+        paper: "https://arxiv.org/abs/2601.12740"
+        stars: 12
+        updated: "2026-02-02"
+      - name: "MERMaid"
+        desc: "Multimodal mining of chemical reactions from PDFs."
+        code: "https://github.com/the-matter-lab/MERMaid"
+        stars: 41
+        updated: "2025-06-25"
+  - id: generative
+    title: "Molecular representation and generative design"
+    items:
+      - name: "selfies"
+        desc: "SELFIES: a molecular string representation in which every string is a valid molecule."
+        code: "https://github.com/the-matter-lab/selfies"
+        paper: "https://doi.org/10.1088/2632-2153/aba947"
+        stars: 865
+        updated: "2025-05-17"
+        featured: true
+      - name: "group-selfies"
+        desc: "Group SELFIES: a fragment-based molecular string representation."
+        code: "https://github.com/the-matter-lab/group-selfies"
+        paper: "https://arxiv.org/abs/2211.13322"
+        stars: 78
+        updated: "2023-07-12"
+      - name: "stoned-selfies"
+        desc: "STONED: fast traversal, optimization and exploration of chemical space with SELFIES, without training."
+        code: "https://github.com/the-matter-lab/stoned-selfies"
+        paper: "https://doi.org/10.1039/D1SC00231G"
+        stars: 136
+        updated: "2024-08-13"
+      - name: "chemical_vae"
+        desc: "Automatic chemical design using a data-driven continuous representation of molecules."
+        code: "https://github.com/the-matter-lab/chemical_vae"
+        paper: "https://doi.org/10.1021/acscentsci.7b00572"
+        stars: 565
+        updated: "2023-03-24"
+        featured: true
+      - name: "JANUS"
+        desc: "Parallel tempered genetic algorithm guided by deep neural networks for inverse molecular design."
+        code: "https://github.com/the-matter-lab/JANUS"
+        stars: 94
+        updated: "2022-07-27"
+      - name: "GA"
+        desc: "Genetic algorithms augmented with deep neural networks for exploring chemical space."
+        code: "https://github.com/the-matter-lab/GA"
+        paper: "https://arxiv.org/abs/1909.11655"
+        stars: 120
+        updated: "2021-07-09"
+      - name: "ORGANIC"
+        desc: "Optimizing distributions of molecules with generative adversarial networks and reinforcement learning."
+        code: "https://github.com/the-matter-lab/ORGANIC"
+        stars: 131
+        updated: "2019-04-09"
+      - name: "Tartarus"
+        desc: "Benchmarking platform for realistic and practical inverse molecular design."
+        code: "https://github.com/the-matter-lab/Tartarus"
+        site: "https://arxiv.org/abs/2209.12487"
+        stars: 86
+        updated: "2025-05-11"
+      - name: "Pasithea"
+        desc: "Deep molecular dreaming."
+        code: "https://github.com/the-matter-lab/Pasithea"
+        stars: 27
+        updated: "2024-05-25"
+      - name: "curiosity"
+        desc: "Intrinsic rewards for molecular reinforcement learning."
+        code: "https://github.com/the-matter-lab/curiosity"
+        stars: 11
+        updated: "2022-02-16"
+      - name: "quetzal"
+        desc: "A scalable architecture that generates 3D molecules atom by atom."
+        code: "https://github.com/the-matter-lab/quetzal"
+        site: "https://arxiv.org/abs/2505.13791"
+        paper: "https://arxiv.org/abs/2505.13791"
+        stars: 15
+        updated: "2025-09-06"
+      - name: "nahual"
+        desc: "Autoregressive diffusion over any sequence of text and 3D molecules."
+        code: "https://github.com/the-matter-lab/nahual"
+        paper: "https://arxiv.org/abs/2611.19072"
+        stars: 13
+        updated: "2026-11-17"
+      - name: "clari"
+        desc: "Fast organic crystal structure prediction with unit cell flow matching."
+        code: "https://github.com/the-matter-lab/clari"
+        paper: "https://arxiv.org/abs/2606.03199"
+        stars: 38
+        updated: "2026-12-04"
+      - name: "kreed"
+        desc: "Reflection-equivariant diffusion for 3D structure determination from isotopologue rotational spectra."
+        code: "https://github.com/the-matter-lab/kreed"
+        stars: 5
+        updated: "2026-02-02"
+      - name: "stiefelFM"
+        desc: "Stiefel flow matching for moment-constrained structure elucidation."
+        code: "https://github.com/the-matter-lab/stiefelFM"
+        stars: 11
+        updated: "2026-04-20"
+  - id: sdl
+    title: "Optimization and self-driving laboratories"
+    items:
+      - name: "atlas"
+        desc: "Atlas: a brain for self-driving laboratories."
+        code: "https://github.com/the-matter-lab/atlas"
+        stars: 57
+        updated: "2025-05-21"
+        featured: true
+      - name: "olympus"
+        desc: "Olympus: a benchmarking framework for noisy optimization and experiment planning."
+        code: "https://github.com/the-matter-lab/olympus"
+        site: "https://the-matter-lab.github.io/olympus/"
+        stars: 110
+        updated: "2024-11-24"
+      - name: "gryffin"
+        desc: "Gryffin: Bayesian optimization of continuous and categorical variables, informed by physical intuition."
+        code: "https://github.com/the-matter-lab/gryffin"
+        stars: 61
+        updated: "2023-03-14"
+      - name: "phoenics"
+        desc: "Phoenics: Bayesian optimization for efficient experiment planning."
+        code: "https://github.com/the-matter-lab/phoenics"
+        stars: 93
+        updated: "2019-07-03"
+      - name: "golem"
+        desc: "Golem: robust experiment and process optimization."
+        code: "https://github.com/the-matter-lab/golem"
+        site: "https://the-matter-lab.github.io/golem/"
+        stars: 18
+        updated: "2021-03-08"
+      - name: "chimera"
+        desc: "Chimera: hierarchy-based multi-objective optimization."
+        code: "https://github.com/the-matter-lab/chimera"
+        stars: 13
+        updated: "2022-08-27"
+      - name: "gemini"
+        desc: "Scalable multi-fidelity machine learning."
+        code: "https://github.com/the-matter-lab/gemini"
+        stars: 10
+        updated: "2021-07-16"
+      - name: "ChemOS"
+        desc: "ChemOS: orchestration software to democratize autonomous discovery."
+        code: "https://github.com/the-matter-lab/ChemOS"
+        stars: 66
+        updated: "2022-06-22"
+      - name: "acdc_laser"
+        desc: "Delocalized, asynchronous, closed-loop discovery of organic laser materials."
+        code: "https://github.com/the-matter-lab/acdc_laser"
+        stars: 11
+        updated: "2023-10-26"
+      - name: "Computer-vision-for-the-chemistry-lab"
+        desc: "Use convolutional neural net to detect segment and classify material phases and vessels in chemistry lab and other setting involving materials in mostly transparent vessels"
+        code: "https://github.com/the-matter-lab/Computer-vision-for-the-chemistry-lab"
+        stars: 29
+        updated: "2021-10-08"
+      - name: "dionysus"
+        desc: "Calibration, performance and generalizability of probabilistic models on small chemical datasets."
+        code: "https://github.com/the-matter-lab/dionysus"
+        stars: 22
+        updated: "2023-05-11"
+      - name: "Self-Building Labs"
+        desc: "Project page for Self-Building Labs."
+        site: "https://self-building-labs.github.io/"
+        paper: "https://arxiv.org/abs/2610.23826"
+  - id: quantum
+    title: "Quantum computing"
+    items:
+      - name: "Tequila"
+        desc: "An extensible quantum information and learning architecture for developing new quantum algorithms."
+        code: "https://github.com/tequilahub/tequila"
+        stars: 443
+        featured: true
+      - name: "GQCBM"
+        desc: "Code and data for learning quantum circuit structure for Born machines with a generative transformer."
+        code: "https://github.com/the-matter-lab/GQCBM"
+        paper: "https://arxiv.org/abs/2612.01136"
+        updated: "2026-12-01"
+      - name: "quantum-generative-models"
+        desc: "Quantum-computing-enhanced algorithm that proposed inhibitors of KRAS."
+        code: "https://github.com/the-matter-lab/quantum-generative-models"
+        paper: "https://www.nature.com/articles/s41587-024-02526-3"
+        stars: 33
+        updated: "2024-05-08"
+      - name: "qtorch"
+        desc: "qTorch: quantum tensor contraction handler."
+        code: "https://github.com/the-matter-lab/qtorch"
+        stars: 50
+        updated: "2019-03-06"
+      - name: "Theseus"
+        desc: "Inverse design of quantum optical experiments for conceptual understanding."
+        code: "https://github.com/the-matter-lab/Theseus"
+        stars: 31
+        updated: "2021-09-01"
+      - name: "SCILLA"
+        desc: "Automated discovery of superconducting circuits."
+        code: "https://github.com/the-matter-lab/SCILLA"
+        stars: 26
+        updated: "2019-12-10"
+      - name: "Meta-VQE"
+        desc: "Meta-VQE data and examples."
+        code: "https://github.com/the-matter-lab/Meta-VQE"
+        stars: 11
+        updated: "2020-10-13"
+      - name: "QNODE"
+        desc: "Latent neural ODEs for quantum dynamics."
+        code: "https://github.com/the-matter-lab/QNODE"
+        stars: 20
+        updated: "2022-05-26"
+      - name: "C-LBCS"
+        desc: "Machine learning of measurement schemes for efficient quantum observable estimation."
+        code: "https://github.com/the-matter-lab/C-LBCS"
+        updated: "2026-07-08"
+  - id: electronic
+    title: "Electronic structure and simulation"
+    items:
+      - name: "DiffiQult"
+        desc: "A fully autodifferentiable, variational Hartree–Fock."
+        code: "https://github.com/the-matter-lab/DiffiQult"
+        site: "https://the-matter-lab.github.io/DiffiQult"
+        stars: 43
+        updated: "2020-06-18"
+      - name: "sparse_hessian_ff"
+        desc: "Exact molecular Hessians from local machine-learned potentials in O(N) time."
+        code: "https://github.com/the-matter-lab/sparse_hessian_ff"
+        paper: "https://arxiv.org/abs/2609.24720"
+        stars: 2
+        updated: "2026-11-04"
+      - name: "HIP"
+        desc: "Hessian interatomic potentials without derivatives."
+        code: "https://github.com/BurgerAndreas/hip"
+        paper: "https://arxiv.org/abs/2509.21624"
+      - name: "waveflow"
+        desc: "Boundary-conditioned normalizing flows for electronic structure."
+        code: "https://github.com/the-matter-lab/waveflow"
+        stars: 6
+        updated: "2024-07-20"
+      - name: "xtb-gaussian"
+        desc: "A wrapper to run xtb inside Gaussian."
+        code: "https://github.com/the-matter-lab/xtb-gaussian"
+        stars: 30
+        updated: "2020-08-18"
+      - name: "cheapocrest"
+        desc: "Conformer generation on the cheap."
+        code: "https://github.com/the-matter-lab/cheapocrest"
+        stars: 9
+        updated: "2022-03-19"
+      - name: "kraken"
+        desc: "Electronic and steric features for a database of phosphine ligands and their properties."
+        code: "https://github.com/the-matter-lab/kraken"
+        stars: 19
+        updated: "2022-01-11"
+      - name: "Parallelized-DFT-ORCA"
+        desc: "Automated high-throughput quantum chemistry pipeline for organic laser molecules."
+        code: "https://github.com/the-matter-lab/Parallelized-DFT-ORCA"
+        stars: 7
+        updated: "2025-11-27"
+  - id: teaching
+    title: "Teaching and workshops"
+    items:
+      - name: "selfies_tutorial"
+        desc: "Tutorial notebooks for SELFIES."
+        code: "https://github.com/the-matter-lab/selfies_tutorial"
+        stars: 15
+        updated: "2021-08-13"
+      - name: "cdmx-tutorials"
+        desc: "Tutorials of the Matter Lab workshop in Mexico City."
+        code: "https://github.com/the-matter-lab/cdmx-tutorials"
+        stars: 1
+        updated: "2026-08-26"
+      - name: "cdmx-bayesopt"
+        desc: "Lightweight Bayesian optimization for the Mexico City workshop."
+        code: "https://github.com/the-matter-lab/cdmx-bayesopt"
+        stars: 1
+        updated: "2026-08-26"
+      - name: "cdmx-local-ai"
+        desc: "Local AI on a single-board computer, for the Mexico City workshop."
+        code: "https://github.com/the-matter-lab/cdmx-local-ai"
+        stars: 1
+        updated: "2026-08-20"
+datasets:
+  - name: "Harvard Clean Energy Project database"
+    desc: "Calculated properties of millions of candidate organic photovoltaic molecules (2012 and 2013 versions, with geometries)."
+    url: "/basic-content-page/data-download"
+  - name: "Molecular qubit atlas data"
+    desc: "Data for El Agente en acción: closed-loop prediction of longer molecular qubit lifetimes."
+    url: "https://doi.org/10.5683/SP4/SG6QHU"
+  - name: "CDK2 inhibitors with Boltz-2: computational outputs"
+    desc: "Outputs of the discovery of nanomolar CDK2 inhibitors using Boltz-2."
+    url: "https://doi.org/10.5281/zenodo.23406572"
+# The rotating banner at the top of the page: one tool or dataset every 3 seconds.
+# year: the year of its paper; cat: the colour and badge of its area; name must match an item above
+# (its links are taken from there), or give url for data.
+spotlight:
+  - name: "selfies"
+    title: "SELFIES"
+    year: 2019
+    cat: generative
+    blurb: "A way of writing molecules as text in which every string is a valid molecule. Models that generate SELFIES never produce broken structures, so they can explore chemical space freely."
+  - name: "chemical_vae"
+    title: "Chemical VAE"
+    year: 2018
+    cat: generative
+    blurb: "Maps molecules to points in a continuous space with a variational autoencoder, so that a molecule can be improved by moving through that space. One of the first deep generative models for molecular design."
+  - name: "atlas"
+    title: "Atlas"
+    year: 2025
+    cat: sdl
+    blurb: "The decision-making layer of a self-driving laboratory: Bayesian optimization that chooses the next experiment, with support for constraints, several objectives and several fidelities."
+  - name: "olympus"
+    title: "Olympus"
+    year: 2020
+    cat: sdl
+    blurb: "A benchmark of noisy optimization problems taken from real experiments, to test which experiment-planning algorithm suits a self-driving laboratory before running it in the lab."
+  - name: "Tequila"
+    title: "Tequila"
+    year: 2020
+    cat: quantum
+    blurb: "A Python library for writing and testing new quantum algorithms quickly: the same code runs on several quantum simulators and backends."
+  - name: "gryffin"
+    title: "Gryffin"
+    year: 2020
+    cat: sdl
+    blurb: "Bayesian optimization for categorical choices, such as which solvent or which catalyst, that uses chemical descriptors of the options to choose better ones sooner."
+  - name: "stoned-selfies"
+    title: "STONED"
+    year: 2021
+    cat: generative
+    blurb: "Explores chemical space by small edits of SELFIES strings, with no model to train: finds similar molecules, paths between two molecules and new candidates in seconds."
+  - name: "JANUS"
+    title: "JANUS"
+    year: 2022
+    cat: generative
+    blurb: "A genetic algorithm with two populations, one that explores and one that refines, guided by a neural network, for designing molecules with chosen properties."
+  - name: "Tartarus"
+    title: "Tartarus"
+    year: 2023
+    cat: generative
+    blurb: "Realistic benchmarks for molecular design, from organic solar cells to light emitters and drug candidates, each scored by a physics-based simulation."
+  - name: "clari"
+    title: "Clari"
+    year: 2026
+    cat: generative
+    blurb: "Predicts the crystal structures of organic molecules quickly by generating the unit cell with flow matching."
+  - name: "MolDraft"
+    title: "MolDraft"
+    year: 2026
+    cat: agents
+    blurb: "A benchmark that asks whether AI models can turn a 2D chemical drawing into the correct 3D structure."
+  - name: "molecular-qubit-atlas"
+    title: "Molecular qubit atlas"
+    year: 2026
+    cat: agents
+    blurb: "Interactive figures and data from El Agente en acción, in which AI agents and experiments together predicted molecules with longer qubit lifetimes."
+  - name: "GQCBM"
+    title: "G-QCBM"
+    year: 2026
+    cat: quantum
+    blurb: "Learns the structure of quantum circuits for Born machines with a generative transformer. Code and data to reproduce the paper."
+  - name: "Harvard Clean Energy Project database"
+    title: "Harvard Clean Energy Project"
+    year: 2011
+    cat: data
+    url: "/basic-content-page/data-download"
+    blurb: "Calculated electronic properties of millions of candidate molecules for organic solar cells, computed with the help of volunteers' computers on the World Community Grid."

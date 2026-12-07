@@ -5,6 +5,7 @@ import Markdown from '../components/Markdown';
 import PublicationItem from '../components/PublicationItem';
 import ResearchBand from '../components/ResearchBand';
 import NotFound from './NotFound';
+import SoftwareCatalog from '../components/SoftwareCatalog';
 
 export default function ContentPage() {
   const { slug = '' } = useParams();
@@ -23,6 +24,11 @@ export default function ContentPage() {
         <div className="container narrow">
           <Markdown html={page.html} />
         </div>
+        {slug === 'open-software-data' && (
+          <div className="container">
+            <SoftwareCatalog />
+          </div>
+        )}
       </section>
       {picked.length > 0 && (
         <section className="section light area-pubs">

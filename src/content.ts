@@ -5,6 +5,7 @@ import siteData from '../content/site.yaml';
 import homeData from '../content/home.yaml';
 import peopleData from '../content/people.yaml';
 import publicationsData from '../content/publications.yaml';
+import softwareData from '../content/software.yaml';
 import patentsData from '../content/patents.yaml';
 import areasData from '../content/research-areas.yaml';
 
@@ -154,3 +155,19 @@ export function formatDate(iso?: string) {
   const d = new Date(iso + 'T12:00:00Z');
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }
+
+export interface SoftwareItem {
+  name: string;
+  desc: string;
+  code?: string;
+  site?: string;
+  paper?: string;
+  stars?: number;
+  updated?: string;
+  featured?: boolean;
+}
+export const software = softwareData as {
+  categories: { id: string; title: string; items: SoftwareItem[] }[];
+  datasets: { name: string; desc: string; url: string }[];
+  spotlight: { name: string; title: string; year: number; cat: string; blurb: string; url?: string }[];
+};
