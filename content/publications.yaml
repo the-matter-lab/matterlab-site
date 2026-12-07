@@ -2,6 +2,7 @@
 #
 # Fields (only title + year are required):
 #   title, year, venue, authors, url, scholar, image, citation (Markdown)
+#   org: dow marks Varinia's Dow work: under her button only, never under Matter Lab
 #   area: one of the ids in content/research-areas.yaml
 #   badge: optional; a badge from public/images/badges/ to show instead of the area's own,
 #          or a list of two badges. Normally not needed: the area gives the badge.
@@ -394,6 +395,21 @@
   area: energy-and-functional-materials
   url: https://chemrxiv.org/doi/full/10.26434/chemrxiv-2025-t5xtc-v2
   citation: Stanley Lo, Angela Lin, Cher Tian Ser, Alan Aspuru-Guzik, Helen Tran. ChemRxiv (2026)
+- title: "La Agente Óptima – orchestrated Bayesian optimization and active learning for accelerated in silico compound discovery"
+  year: 2026
+  venue: "AI4X 2026 (oral)"
+  authors: "M. Müller, J. Bai, W. Gottstein, J.G. Brandenburg, S. Feng, M. Fitzner, S. Pablo-García, J. Valdés-Hernández, I. Yakavets, Y. Zhao, V. Bernales, A. Aspuru-Guzik"
+  area: agents-for-science
+- title: "From Model to Molecule: Rapid Discovery of Potent CDK2 Inhibitors Using Boltz-2"
+  year: 2026
+  venue: "AI4X 2026 (oral)"
+  authors: "S.M. Papidocha, S.R. Green, V. Bernales, A. Aspuru-Guzik"
+  area: drug-discovery
+- title: "El Agente Gráfico: Structured Execution Graph for Scientific Agents"
+  year: 2026
+  venue: "AI4X 2026 (oral)"
+  authors: "J. Bai, A. Aldossary, T. Swanick, M. Müller, Y. Kang, Z. Zhang, J.W. Lee, T.W. Ko, V. Bernales, A. Aspuru-Guzik"
+  area: agents-for-science
 - title: "Computer Vision for High-Throughput Materials Synthesis: A Tutorial for Experimentalists"
   year: 2025
   venue: "Digital Discovery"
@@ -434,13 +450,6 @@
   area: ai-for-discovery-and-self-driving-labs
   url: https://doi.org/10.26434/chemrxiv-2025-653md
   citation: Raul Ortega-Ochoa\*, Luis Mantilla Calderon\*, Juan Bernardo Perez Sanchez, Mohsen Bagherimehrab, Abdulrahman Aldossary, Tejs Vegge, Tonio Buonassisi, and Alán Aspuru-Guzik. ChemRxiv (2025)
-- title: Material intelligence by the convergence of artificial intelligence and robotic platforms
-  year: 2025
-  venue: Nexus
-  authors: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert LZ Hoye, Xiaobo Li, Samantha Y Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao
-  area: energy-and-functional-materials
-  url: https://www.cell.com/nexus/fulltext/S2950-1601(25)00030-0
-  citation: Xinyu Zhang, Zijian Chen, Feibei Chen, Billy Fanady, Boyuan Wang, Zongming Ni, Shumin Zhou, Junzhi Ye, GuanHua Chen, Jie Liu, Robert LZ Hoye, Xiaobo Li, Samantha Y Chong, Wei Feng, Chi-yung Chung, Ching-chuen Chan, Linjiang Chen, Han Hao, Alán Aspuru-Guzik, Jun Jiang, Haitao Zhao. Nexus (2025)
 - title: Learning with springs and sticks
   year: 2025
   venue: arXiv
@@ -588,13 +597,6 @@
   area: quantum-computing
   url: https://www.nature.com/articles/s41587-024-02526-3
   citation: 'Ghazi Vakili, Mohammad, Christoph Gorgulla, Jamie Snider, AkshatKumar Nigam, Dmitry Bezrukov, Daniel Varoli, Alex Aliper et al. "Quantum-computing-enhanced algorithm unveils potential KRAS inhibitors." Nature Biotechnology (2025): 1-6.'
-- title: Quantum-computing-enhanced algorithm unveils potential KRAS inhibitors
-  year: 2025
-  venue: Nature Biotechnology
-  authors: Ghazi Vakili, Mohammad and Gorgulla, Christoph and Snider, Jamie and Nigam, AkshatKumar and Bezrukov, Dmitry and Varoli, Daniel and Aliper, Alex and Polykovsky, Daniil and Padmanabha Das, Krishna M. and Cox III, Huel and Lyakisheva, Anna and Hosseini Mansob, Ardalan and Yao, Zhong and Bitar, Lela and Tahoulas, Danielle and Čerina, Dora and Radchenko, Eugene and Ding, Xiao and Liu, Jinxin and Meng, Fanye and Ren, Feng and Cao, Yudong and Stagljar, Igor and Aspuru-Guzik, Alán and Zhavoronkov, Alex
-  area: quantum-computing
-  url: https://www.nature.com/articles/s41587-024-02526-3
-  citation: 'Ghazi Vakili, Mohammad, Christoph Gorgulla, Jamie Snider, AkshatKumar Nigam, Dmitry Bezrukov, Daniel Varoli, Alex Aliper et al. "Quantum-computing-enhanced algorithm unveils potential KRAS inhibitors." Nature Biotechnology (2025): 1-6.'
 - title: Steering towards safe self-driving laboratories
   year: 2025
   venue: Nature Reviews Chemistry
@@ -602,6 +604,24 @@
   area: self-driving-labs
   url: https://doi.org/10.1038/s41570-025-00747-x
   citation: Shi Xuan Leong, Caleb E. Griesbach, Rui Zhang, Kourosh Darvish, Yuchi Zhao, Abhijoy Mandal, Yunheng Zou, Han Hao, Varinia Bernales, Alán Aspuru-Guzik. ChemRxiv (2024)
+- title: "Triarylborane-Catalyzed Ring-Opening Polymerization of Propylene Oxide: A Pathway to Superior Polyurethanes"
+  org: dow
+  year: 2025
+  venue: "Industrial & Engineering Chemistry Research"
+  authors: "A. Raghuraman, H.A. Spinney, D.R. Wilson, C. Villa, S.S. Arora, A. Majumder, J.M. Martínez de la Hoz, M. Paradkar, A.P. Gies, M. Suzuki, A.R. Keaton, S. Mukhopadhyay, V. Bernales, J.-P. Masy, R.D. Kennedy"
+  url: https://doi.org/10.1021/acs.iecr.5c01981
+- title: "High Throughput Computational and Experimental Methods for Accelerated Electrochemical Materials Discovery"
+  org: dow
+  year: 2025
+  venue: "Journal of Materials Chemistry A"
+  authors: "U. Nwabara, K. Yang, A. Talekar, V. Bernales, J. Gonzalez, S. Miller, J. Wu"
+  url: https://doi.org/10.1039/d5ta00331h
+- title: "Modeling of Protodeborylation of Tris(pentafluorophenyl)borane (BCF) under Conditions Relevant to Epoxide Ring-Opening Reactions"
+  org: dow
+  year: 2025
+  venue: "Chemical Engineering Journal"
+  authors: "G. Wang, H.T. Mekonnen, A. Shaw, X. Liu, C. Villa, A. Raghuraman, V. Bernales, S.S. Arora, S. Bhargava, J.M. Notestein, L.J. Broadbelt"
+  url: https://doi.org/10.1016/j.cej.2025.159851
 - title: Stiefel Flow Matching for Moment-Constrained Structure Elucidation
   year: 2024
   venue: ICLR 2025
@@ -767,16 +787,19 @@
   year: 2024
   venue: Matter
   authors: Andrew Wang, Alán Aspuru-Guzik, Geoffrey Ozin
-  area: energy-and-functional-materials
-  url: https://www.cell.com/matter/abstract/S2590-2385(23)00580-5
-  citation: Andrew Wang, Alán Aspuru-Guzik, Geoffrey Ozin. Matter (2024)
-- title: Challenges and opportunities for AI in synthetic solid-state inorganic chemistry
-  year: 2024
-  venue: Matter
-  authors: Andrew Wang, Alán Aspuru-Guzik, Geoffrey Ozin
   area: ai-for-discovery-and-self-driving-labs
   url: https://doi.org/10.1016/j.matt.2023.11.016
   citation: "Wang, Andrew, Alán Aspuru-Guzik, and Geoffrey Ozin. “Challenges and Opportunities for AI in Synthetic Solid-State Inorganic Chemistry.” *Matter* 7, no. 1 (January 3, 2024): 5–8. https://doi.org/10.1016/j.matt.2023.11.016."
+- title: "Discovering Chemical Structure: General Discussion"
+  year: 2024
+  venue: "Faraday Discussions"
+  authors: "A. Aspuru-Guzik, T. Bechtel, V. Bernales, P.C. Biggin, F. Bigi, I. Borges, K.R. Briling, J. Cheung, C.M. Collins, K.K. Darmawan, et al"
+  url: https://doi.org/10.1039/d4fd90061h
+- title: "Oxidation of Hydrosilanes to Silanols by Peracetic Acid"
+  year: 2024
+  venue: "ACS Sustainable Chemistry & Engineering"
+  authors: "Z.S. Kean, V. Bernales, R.R. Maar, J.M. Roberts, M.-A. Courtemanche"
+  url: https://doi.org/10.1021/acssuschemeng.3c07179
 - title: "Carbon photochemistry: towards a solar reverse Boudouard refinery"
   year: 2023
   venue: Energy & Environmental Science
@@ -1008,6 +1031,11 @@
   area: ai-for-discovery-and-self-driving-labs
   url: https://arxiv.org/abs/2202.00658
   citation: Flam-Shepherd, Daniel, Alexander Zhigalin, and Alán Aspuru-Guzik. "Scalable Fragment-Based 3D Molecular Design with Reinforcement Learning." arXiv preprint arXiv:2202.00658 (2022).
+- title: "Polyethylene Crosslinking Using the Epoxy-Anhydride Reaction I: A Strategy for a Curing Process with High Thermal Sensitivity"
+  year: 2022
+  venue: "Journal of Physical Organic Chemistry"
+  authors: "K. Lawry, V. Bernales, J.M. Cogen, D. Davies, K. Koh, J.R. Kramer, D. Ren, M.A. Rickard, T. Singh-Rachford, Y. Sun, T. Peterson"
+  url: https://doi.org/10.1002/poc.4414
 - title: A quantum computing view on unitary coupled cluster theory
   year: 2021
   venue: Chemical Society Reviews
@@ -1169,13 +1197,6 @@
   area: ai-for-discovery-and-self-driving-labs
   url: https://doi.org/10.1021/acscentsci.1c00108
   citation: M. Seifrid, A. Aspuru-Guzik, You Wouldn’t Download a Molecule! Now, ChemSCAD Makes It Possible. ACS Cent. Sci. 7, 228–230 (2021).
-- title: You Wouldn’t Download a Molecule! Now, ChemSCAD Makes It Possible
-  year: 2021
-  venue: ACS Central Science
-  authors: Martin Seifrid and Alán Aspuru-Guzik
-  area: ai-for-discovery-and-self-driving-labs
-  url: https://pubs.acs.org/doi/full/10.1021/acscentsci.1c00108
-  citation: Seifrid, Martin, and Alán, Aspuru-Guzik. "You Wouldn’t Download a Molecule! Now, ChemSCAD Makes It Possible".*ACS Central Science*
 - title: Noisy intermediate-scale quantum (NISQ) algorithms
   year: 2021
   venue: arXiv
@@ -1519,6 +1540,11 @@
   url: https://www.nature.com/articles/s41534-020-0278-0
   image: /images/publications/picture_320-794998.png
   citation: N. Sawaya, T. Menke, T. H. Kyaw, S. Johri, A. Aspuru-Guzik and G. Giacomo Guerreschi, *Resource-efficient digital quantum simulation of d-level systems for photonic, vibrational, and spin-s Hamiltonians*, npj Quantum Information, (2020), In Press
+- title: "Negative Cooperativity upon Hydrogen Bond-Stabilized O2 Adsorption in a Redox-Active Metal-Organic Framework"
+  year: 2020
+  venue: "Nature Communications"
+  authors: "J. Oktawiec, H.Z.H. Jiang, J.G. Vitillo, D.A. Reed, L.E. Darago, B.A. Trump, V. Bernales, H. Li, K.A. Colwell, H. Furukawa, C.M. Brown, L. Gagliardi, J.R. Long"
+  url: https://doi.org/10.1038/s41467-020-16897-z
 - title: "Generalized Kasha’s Model: T-Dependent Spectroscopy Reveals Short-Range Structures of 2D Excitonic Systems"
   year: 2019
   venue: Chem
@@ -1800,13 +1826,16 @@
   url: https://link.springer.com/book/10.1007/978-3-030-14082-3
   image: /images/publications/picture_276-73dcb2.png
   citation: E. R. Anschuetz, J. P. Olson, A. Aspuru-Guzik and Y. Cao, *Variational Quantum Factoring*, Lecture Notes in Computer Science Ch. 7, 11413 (2019)
-- title: Potential of quantum computing for drug discovery
-  year: 2018
-  venue: IBM Journal of Research and Development
-  authors: Yudong Cao, Jhonathan Romero, Alan Aspuru-Guzik
-  area: quantum-computing
-  url: https://ieeexplore.ieee.org/document/8585034
-  citation: 'Y. Cao, , J. Romero, and A. Aspuru-Guzik. "Potential of quantum computing for drug discovery".*IBM Journal of Research and Development* 62, no.6 (2018): 6:1-6:20.'
+- title: "The Role of Cations in Uranyl Nanocluster Association: A Molecular Dynamics Study"
+  year: 2019
+  venue: "Physical Chemistry Chemical Physics"
+  authors: "K. Newcomb, V. Bernales, S.P. Tiwari, L. Gagliardi, E.J. Maginn"
+  url: https://doi.org/10.1039/c9cp05138d
+- title: "Enhanced Fe-Centered Redox Flexibility in Fe-Ti Heterobimetallic Complexes"
+  year: 2019
+  venue: "Inorganic Chemistry"
+  authors: "J.T. Moore, S. Chatterjee, M. Tarrago, L.J. Clouston, S. Sproules, E. Bill, V. Bernales, L. Gagliardi, S. Ye, K.M. Lancaster, C.C. Lu"
+  url: https://doi.org/10.1021/acs.inorgchem.9b00442
 - title: How machine learning can assist the interpretation of ab initio molecular dynamics simulations and conceptual understanding of chemistry
   year: 2018
   venue: Chemical Science
@@ -1818,9 +1847,9 @@
 - title: Potential of quantum computing for drug discovery
   year: 2018
   venue: IBM Journal of Research and Development
-  authors: Yudong Cao , Jhonathan Romero, and Alan Aspuru-Guzik
+  authors: Yudong Cao, Jhonathan Romero, Alan Aspuru-Guzik
   area: quantum-computing
-  url: https://ieeexplore.ieee.org/document/8585034/authors#authors
+  url: https://ieeexplore.ieee.org/document/8585034
   image: /images/publications/picture_270-14bb8d.png
   citation: Y. Cao, J. Romero, and A. Aspuru-Guzik, *Potential of quantum computing for drug discovery*, IBM Journal of Research and Development, **62**, 1–6, (2018)
 - title: "qTorch: The Quantum Tensor Contraction Handler"
@@ -2094,6 +2123,41 @@
   url: https://doi.org/10.1039/C7TC05775J
   image: /images/publications/picture_253-896f7b.png
   citation: "J. Ly, S. Lopez, J. Lin, L. Zhang, A. Aspuru-Guzik, K. Houk, and A. Briseno, *The Oxidation of Rubrene Revisited: Unexpected Intramolecular Rearrangement*, Journal of Materials Chemistry C, **6**, 3757, (2018)"
+- title: "Valence ππ* Excitations in Benzene Studied by Multiconfiguration Pair-Density Functional Theory"
+  year: 2018
+  venue: "The Journal of Physical Chemistry Letters"
+  authors: "P. Sharma, V. Bernales, D.G. Truhlar, L. Gagliardi"
+  url: https://doi.org/10.1021/acs.jpclett.8b03277
+- title: "Density Matrix Renormalization Group Pair-Density Functional Theory (DMRG-PDFT): Singlet-Triplet Gaps in Polyacenes and Polyacetylenes"
+  year: 2018
+  venue: "Chemical Science"
+  authors: "P. Sharma, V. Bernales, S. Knecht, D.G. Truhlar, L. Gagliardi"
+  url: https://doi.org/10.1039/c8sc03569e
+- title: "Rhodium Catalyzed Hydroformylation of Olefins"
+  year: 2018
+  venue: "Journal of Computational Chemistry"
+  authors: "V. Bernales, R.D.J. Froese"
+  url: https://doi.org/10.1002/jcc.25605
+- title: "Can Density Matrix Embedding Theory with the Complete Activate Space Self-Consistent Field Solver Describe Single and Double Bond Breaking in Molecular Systems?"
+  year: 2018
+  venue: "Journal of Chemical Theory and Computation"
+  authors: "H.Q. Pham, V. Bernales, L. Gagliardi"
+  url: https://doi.org/10.1021/acs.jctc.7b01248
+- title: "C-H Bond Activation on Bimetallic Two-Atom Co-M Oxide Clusters Deposited on Zr-Based MOF Nodes: Effects of Doping at the Molecular Level"
+  year: 2018
+  venue: "ACS Catalysis"
+  authors: "M.C. Simons, M.Á. Ortuño, V. Bernales, C.A. Gaggioli, C.J. Cramer, A. Bhan, L. Gagliardi"
+  url: https://doi.org/10.1021/acscatal.8b00012
+- title: "Structure and Dynamics of Zr6O8 Metal-Organic Framework Node Surfaces Probed with Ethanol Dehydration as a Catalytic Test Reaction"
+  year: 2018
+  venue: "Journal of the American Chemical Society"
+  authors: "D. Yang, M.Á. Ortuño, V. Bernales, C.J. Cramer, L. Gagliardi, B.C. Gates"
+  url: https://doi.org/10.1021/jacs.7b13330
+- title: "Catalytic Descriptors and Electronic Properties of Single-Site Catalysts for Ethene Dimerization to 1-Butene"
+  year: 2018
+  venue: "Catalysis Today"
+  authors: "S. Pellizzeri, M. Barona, V. Bernales, P. Miró, P. Liao, L. Gagliardi, R.Q. Snurr, R.B. Getman"
+  url: https://doi.org/10.1016/j.cattod.2018.02.024
 - title: Exponentially more precise quantum simulation of fermions in the configuration interaction representation
   year: 2017
   venue: Quantum Science and Technology
@@ -2317,6 +2381,36 @@
   url: https://link.springer.com/article/10.1007/s11128-016-1489-3
   image: /images/publications/picture_213-f38e9c.png
   citation: S. Mostame, J. Huh, C. Kreisbeck, A. J. Kerman, T. Fujita, A. Eisfeld and A. Aspuru-Guzik, *Emulation of complex open quantum systems using superconducting qubits*, Quantum Information Processing **16**, 44 (2017)
+- title: "Computational Design of Functionalized Metal-Organic Framework Nodes for Catalysis"
+  year: 2017
+  venue: "ACS Central Science"
+  authors: "V. Bernales, M.Á. Ortuño, D.G. Truhlar, C.J. Cramer, L. Gagliardi"
+  url: https://doi.org/10.1021/acscentsci.7b00500
+- title: "Bridging Zirconia Nodes within a Metal-Organic Framework via Catalytic Ni-Hydroxo Clusters to Form Heterobimetallic Nanowires"
+  year: 2017
+  venue: "Journal of the American Chemical Society"
+  authors: "A.E. Platero-Prats, A.B. League, V. Bernales, J. Ye, L.C. Gallington, A. Vjunov, N.M. Schweitzer, Z. Li, J. Zheng, B.L. Mehdi, et al"
+  url: https://doi.org/10.1021/jacs.7b04997
+- title: "Molecular Rhodium Complexes Supported on the Metal-Oxide-Like Nodes of Metal Organic Frameworks and on Zeolite HY: Catalysts for Ethylene Hydrogenation and Dimerization"
+  year: 2017
+  venue: "ACS Applied Materials & Interfaces"
+  authors: "V. Bernales, D. Yang, J. Yu, G. Gumuslu Gur, C.J. Cramer, B.C. Gates, L. Gagliardi"
+  url: https://doi.org/10.1021/acsami.7b03858
+- title: "Uranyl Peroxide Cage Cluster Solubility in Water and the Role of the Electrical Double Layer"
+  year: 2017
+  venue: "Inorganic Chemistry"
+  authors: "K. Peruski, V. Bernales, M. Dembowski, H.L. Lobeck, K.L. Pellegrini, G.E. Sigmon, S. Hickam, C.M. Wallace, J.E.S. Szymanowski, E. Balboni, L. Gagliardi, P.C. Burns"
+  url: https://doi.org/10.1021/acs.inorgchem.6b02435
+- title: "Computationally-Guided Assignment of Unexpected Signals in the Raman Spectra of Uranyl Triperoxide Complexes"
+  year: 2017
+  venue: "Inorganic Chemistry"
+  authors: "M. Dembowski, V. Bernales, J. Qiu, S. Hickam, G. Gaspar, L. Gagliardi, P.C. Burns"
+  url: https://doi.org/10.1021/acs.inorgchem.6b02666
+- title: "Atomic Layer Deposition in a Metal-Organic Framework: Synthesis, Characterization, and Performance of a Solid Acid"
+  year: 2017
+  venue: "Chemistry of Materials"
+  authors: "M. Rimoldi, V. Bernales, J. Borycz, A. Vjunov, L.C. Gallington, A.E. Platero-Prats, I.S. Kim, J.L. Fulton, A.B.F. Martinson, J.A. Lercher, K.W. Chapman, C.J. Cramer, L. Gagliardi, J.T. Hupp, O.K. Farha"
+  url: https://doi.org/10.1021/acs.chemmater.6b03880
 - title: A Study of the Degree of Fluorination in Regioregular Poly(3-hexylthiophene)
   year: 2016
   venue: Macromolecules
@@ -2572,6 +2666,46 @@
   url: https://www.wiley.com/en-us/Electronic+Structure+Calculations+on+Graphics+Processing+Units%3A+From+Quantum+Chemistry+to+Condensed+Matter+Physics-p-9781118661789
   image: /images/publications/picture_187-f70458.png
   citation: "X. Andrade and A. Aspuru-Guzik, *Application of Graphics Processing Units to Accelerate Real‐Space Density Functional Theory and Time‐Dependent Density Functional Theory Calculations*, In Electronic Structure Calculations on Graphics Processing Units: From Quantum Chemistry to Condensed: edited by Ross C. Walker, and Andreas W. Goetz, John Wiley & Sons, 211-238 (2016)"
+- title: "Metal-Organic Framework Supported Cobalt Catalysts for the Oxidative Dehydrogenation of Propane at Low Temperature"
+  year: 2016
+  venue: "ACS Central Science"
+  authors: "Z. Li, A.W. Peters, V. Bernales, M.Á. Ortuño, N.M. Schweitzer, M.R. DeStefano, L.C. Gallington, A.E. Platero-Prats, K.W. Chapman, C.J. Cramer, L. Gagliardi, J.T. Hupp, O.K. Farha"
+  url: https://doi.org/10.1021/acscentsci.6b00290
+- title: "Unprecedented Selectivity in Molecular Recognition of Carbohydrates by a Metal-Organic Framework"
+  year: 2016
+  venue: "Chemical Communications"
+  authors: "M. Yabushita, P. Li, V. Bernales, H. Kobayashi, A. Fukuoka, L. Gagliardi, O.K. Farha, A. Katz"
+  url: https://doi.org/10.1039/c6cc03266d
+- title: "Structural and Spectroscopic Characterization of Reaction Intermediates Involved in a Dinuclear Co-Hbpp Water Oxidation Catalyst"
+  year: 2016
+  venue: "Journal of the American Chemical Society"
+  authors: "C. Gimbert-Suriñach, D. Moonshiram, L. Francàs, N. Planas, V. Bernales, F. Bozoglián, A.A. Guda, L. Mognon, I. López, M.A. Hoque, L. Gagliardi, C.J. Cramer, A. Llobet"
+  url: https://doi.org/10.1021/jacs.6b08532
+- title: "Tuning the Surface Chemistry of Metal Organic Framework Nodes: Proton Topology of the Metal-Oxide-Like Zr6 Nodes of UiO-66 and NU-1000"
+  year: 2016
+  venue: "Journal of the American Chemical Society"
+  authors: "D. Yang, V. Bernales, T. İslamoğlu, O.K. Farha, J.T. Hupp, C.J. Cramer, L. Gagliardi, B.C. Gates"
+  url: https://doi.org/10.1021/jacs.6b08273
+- title: "Computational Study of First-Row Transition Metals Supported on MOF NU-1000 for Catalytic Acceptorless Alcohol Dehydrogenation"
+  year: 2016
+  venue: "The Journal of Physical Chemistry C"
+  authors: "M.Á. Ortuño, V. Bernales, L. Gagliardi, C.J. Cramer"
+  url: https://doi.org/10.1021/acs.jpcc.6b06381
+- title: "Computationally Guided Discovery of a Catalytic Cobalt-Decorated Metal-Organic Framework for Ethylene Dimerization"
+  year: 2016
+  venue: "The Journal of Physical Chemistry C"
+  authors: "V. Bernales, A.B. League, Z. Li, N.M. Schweitzer, A.W. Peters, R.K. Carlson, J.T. Hupp, C.J. Cramer, O.K. Farha, L. Gagliardi"
+  url: https://doi.org/10.1021/acs.jpcc.6b07362
+- title: "Installing Heterobimetallic Cobalt-Aluminum Single Sites on a Metal Organic Framework Support"
+  year: 2016
+  venue: "Chemistry of Materials"
+  authors: "A.B. Thompson, D.R. Pahls, V. Bernales, L.C. Gallington, C.D. Malonzo, T.E. Webber, S.J. Tereniak, T.C. Wang, S.P. Desai, Z. Li, I.S. Kim, L. Gagliardi, R.L. Penn, K.W. Chapman, A. Stein, O.K. Farha, J.T. Hupp, A.B.F. Martinson, C.C. Lu"
+  url: https://doi.org/10.1021/acs.chemmater.6b03244
+- title: "Sintering-Resistant Single-Site Nickel Catalyst Supported by Metal-Organic Framework"
+  year: 2016
+  venue: "Journal of the American Chemical Society"
+  authors: "Z. Li, N.M. Schweitzer, A.B. League, V. Bernales, A.W. Peters, A. Getsoian, T.C. Wang, J.T. Miller, A. Vjunov, J.L. Fulton, J.A. Lercher, C.J. Cramer, L. Gagliardi, J.T. Hupp, O.K. Farha"
+  url: https://doi.org/10.1021/jacs.5b12515
 - title: "Adiabatic quantum optimization in the presence of discrete noise: Reducing the problem dimensionality"
   year: 2015
   venue: Physical Review A
@@ -2753,6 +2887,26 @@
   url: http://papers.nips.cc/paper/5954-convolutional-networks-on-graphs-for-learning-molecular-fingerprints
   image: /images/publications/picture_181-b65eb2.gif
   citation: D. Duvenaud, D. Maclaurin, J. Aguilera-Iparraguirre, R. Gómez-Bombarelli, T. Hirzel, A. Aspuru-Guzik, and R. P. Adams, *Convolutional Networks on Graphs for Learning Molecular Fingerprints*, Advances in Neural Information Processing Systems **28**, 2215-2223 (2015)
+- title: "Heterobimetallic Complexes That Bond Vanadium to Iron, Cobalt, and Nickel"
+  year: 2015
+  venue: "Inorganic Chemistry"
+  authors: "L.J. Clouston, V. Bernales, R.C. Cammarota, R.K. Carlson, E. Bill, L. Gagliardi, C.C. Lu"
+  url: https://doi.org/10.1021/acs.inorgchem.5b01631
+- title: "Bimetallic Cobalt-Dinitrogen Complexes: Impact of the Supporting Metal on N2 Activation"
+  year: 2015
+  venue: "Inorganic Chemistry"
+  authors: "L.J. Clouston, V. Bernales, R.K. Carlson, L. Gagliardi, C.C. Lu"
+  url: https://doi.org/10.1021/acs.inorgchem.5b00983
+- title: "Isobutane as a Probe of the Structure of 1-Alkyl-3-Methylimidazolium Bis(trifluoromethylsulfonyl)imide Ionic Liquids"
+  year: 2015
+  venue: "The Journal of Chemical Thermodynamics"
+  authors: "L. Pison, V. Bernales, P. Fuentealba, A.A.H. Pádua, M. Costa Gomes"
+  url: https://doi.org/10.1016/j.jct.2015.04.026
+- title: "Catalytic Silylation of Dinitrogen with a Dicobalt Complex"
+  year: 2015
+  venue: "Journal of the American Chemical Society"
+  authors: "R.B. Siedschlag, V. Bernales, K.D. Vogiatzis, N. Planas, L.J. Clouston, E. Bill, L. Gagliardi, C.C. Lu"
+  url: https://doi.org/10.1021/jacs.5b01445
 - title: Practical witness for electronic coherences
   year: 2014
   venue: Journal of Chemical Physics
@@ -3165,6 +3319,11 @@
   url: https://books.google.ca/books?hl=en&lr=&id=sHFRq3gDsqAC&oi=fnd&pg=PA423&ots=6lWzQWBCe-&sig=kNckEpaQOz3Ky3h-Gq81yosPqNY&redir_esc=y#v=onepage&q&f=false
   image: /images/publications/picture_122-8eed1f.png
   citation: "C. Amador-Bedolla, R. Olivares-Amaya, J. Hachmann, and A. Aspuru-Guzik, *Organic Photovoltaics,* Informatics for Materials Science and Engineering: Data-Driven Discovery for Accelerated Experimentation and Application, 423-442 (2013)"
+- title: "Effect of Unsaturation on the Absorption of Ethane and Ethylene in Imidazolium-Based Ionic Liquids"
+  year: 2013
+  venue: "The Journal of Physical Chemistry B"
+  authors: "L. Moura, M.R. Mishra, V. Bernales, P. Fuentealba, A.A.H. Pádua, C.C. Santini, M. Costa Gomes"
+  url: https://doi.org/10.1021/jp403074z
 - title: Positivity in the presence of initial system-environment correlation
   year: 2012
   venue: Physical Review A
@@ -3444,6 +3603,11 @@
   url: http://wgsi.org/sites/wgsi-live.pi.local/files/Equinox_Blueprint_-_Energy_2030_(WGSI_2012)_-_Medium_Res.pdf
   image: /images/publications/picture_85-15ef14.png
   citation: "J. Nathwani and J. Blackstock, with contributions by A. Aspuru-Guzik et al, *Equinox Blueprint – Equinox 2030: A technological roadmap for a low-carbon, electrified future*, Waterloo Global Science Initiative (2012)"
+- title: "Quantum Mechanical Continuum Solvation Models for Ionic Liquids"
+  year: 2012
+  venue: "The Journal of Physical Chemistry B"
+  authors: "V. Bernales, A.V. Marenich, R. Contreras, C.J. Cramer, D.G. Truhlar"
+  url: https://doi.org/10.1021/jp304365v
 - title: Tuning Charge Transport in Solution-sheared Organic Semiconductors Using Lattice Strain
   year: 2011
   venue: Nature

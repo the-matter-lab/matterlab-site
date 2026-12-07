@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
-import { areas, publications } from '../content';
+import { areas, publications, isAlan, isVarinia, isLab, patents, patentIn } from '../content';
 import PublicationItem from '../components/PublicationItem';
 import PageHero from '../components/PageHero';
 
@@ -10,8 +10,13 @@ const norm = (s: string) =>
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase();
 
+const patentIndex = patents.map((x) => norm([x.pub.title, x.pub.authors, x.pub.venue, x.pub.year].filter(Boolean).join(' ')));
 const index = publications.map((p) => norm([p.title, p.authors, p.venue, p.year].filter(Boolean).join(' ')));
-const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
+const scopes = [
+  { id: '', label: 'Matter Lab publications', test: isLab },
+  { id: 'alan', label: 'Alán’s publications', test: isAlan },
+  { id: 'varinia', label: 'Varinia’s publications', test: isVarinia },
+];
 
 export default function Publications() {
   const [params, setParams] = useSearchParams();
@@ -22,6 +27,11 @@ export default function Publications() {
   const q = mounted ? (params.get('q') ?? '') : '';
   const area = mounted ? (params.get('area') ?? '') : '';
   const year = mounted ? (params.get('year') ?? '') : '';
+  const who = mounted ? (params.get('who') ?? '') : '';
+  const scope = scopes.find((s) => s.id === who) ?? scopes[0];
+  const inScope = useMemo(() => publications.map((p) => scope.test(p)), [scope]);
+  const total = inScope.filter(Boolean).length;
+  const years = useMemo(() => [...new Set(publications.filter((_, i) => inScope[i]).map((p) => p.year))].sort((a, b) => b - a), [inScope]);
 
   const update = (key: string, value: string) => {
     // Read the live URL (not the render-time copy) so fast successive changes don't clobber each other.
@@ -34,11 +44,19 @@ export default function Publications() {
   const filtered = useMemo(() => {
     const terms = norm(q).split(/\s+/).filter(Boolean);
     return publications.filter((p, i) => {
+      if (!inScope[i]) return false;
       if (area && p.area !== area) return false;
       if (year && String(p.year) !== year) return false;
       return terms.every((t) => index[i].includes(t));
     });
-  }, [q, area, year]);
+  }, [q, area, year, inScope]);
+
+  const scopePatents = useMemo(() => patents.filter((x) => patentIn(scope.id, x)), [scope]);
+  const shownPatents = useMemo(() => {
+    if (area) return [];
+    const terms = norm(q).split(/\s+/).filter(Boolean);
+    return scopePatents.filter((x) => (!year || String(x.pub.year) === year) && terms.every((t) => patentIndex[patents.indexOf(x)].includes(t)));
+  }, [scopePatents, q, area, year]);
 
   const grouped = useMemo(() => {
     const m = new Map<number, typeof filtered>();
@@ -56,6 +74,13 @@ export default function Publications() {
       <PageHero title="Publications" light />
       <section className="section light pubs-section">
         <div className="container">
+          <div className="pub-scopes" role="group" aria-label="Whose publications">
+            {scopes.map((s) => (
+              <button key={s.id} className={`scope${scope.id === s.id ? ' on' : ''}`} aria-pressed={scope.id === s.id} onClick={() => update('who', s.id)}>
+                {s.label}
+              </button>
+            ))}
+          </div>
           <div className="pub-filters" role="search">
             <label className="search">
               <span className="sr-only">Search publications</span>
@@ -86,7 +111,7 @@ export default function Publications() {
             ))}
           </div>
           <p className="pub-count" aria-live="polite">
-            {filtered.length} of {publications.length} publications
+            {filtered.length} of {total} publications{scopePatents.length > 0 && <>, {shownPatents.length} of {scopePatents.length} patents</>}
             {active && (
               <button className="link-btn" onClick={() => setParams(new URLSearchParams(), { replace: true, preventScrollReset: true })}>
                 Clear filters
@@ -97,13 +122,23 @@ export default function Publications() {
             <div key={y} className="pub-year-group">
               <h2 className="pub-year-heading display">{y}</h2>
               <ul className="pub-list">
-                {list.map((p) => (
-                  <PublicationItem key={p.title + p.year} pub={p} />
+                {list.map((p, i) => (
+                  <PublicationItem key={`${p.title}|${p.year}|${i}`} pub={p} />
                 ))}
               </ul>
             </div>
           ))}
-          {filtered.length === 0 && <p className="empty">No publications match these filters.</p>}
+          {shownPatents.length > 0 && (
+            <div className="pub-year-group pub-patents">
+              <h2 className="pub-year-heading display">Patents</h2>
+              <ul className="pub-list">
+                {shownPatents.map((x) => (
+                  <PublicationItem key={x.pub.title} pub={x.pub} />
+                ))}
+              </ul>
+            </div>
+          )}
+          {filtered.length === 0 && shownPatents.length === 0 && <p className="empty">No publications match these filters.</p>}
         </div>
       </section>
     </>

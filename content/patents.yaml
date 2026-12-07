@@ -1,0 +1,137 @@
+# Patents, newest first. Shown on the Publications page under each of the three buttons:
+#   holder: alan or varinia (whose patent it is; both if both are inventors)
+#   The Matter Lab button shows Alán's from 2018 and Varinia's from 2025, as for papers,
+#   never one marked org: dow (Varinia's patents belong to Dow).
+# Fields: title, year, number, authors, holder, status, url. Only public, published numbers go here.
+
+- title: "Alkoxylation processes using phosphonium catalysts"
+  year: 2026
+  number: "US20260109813A1"
+  status: "Pending"
+  authors: "P.J. Waller, A.-C. Bédard, S.V. Bernales Candia, R. Maar, M.-A. Courtemanche, A. Raghuraman, C.H. Cummins, M.E. Belowich, R.D. Kennedy"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/US20260109813A1/en
+- title: "Alkoxylation processes using phosphonium dicatecholate catalysts"
+  year: 2026
+  number: "US20260109662A1"
+  status: "Pending"
+  authors: "P.J. Waller, S.V. Bernales Candia, R.D. Kennedy, A. Raghuraman, C.H. Cummins, M.E. Belowich"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/US20260109662A1/en
+- title: "Method and System for Efficient Quantum Optical Design Using Non-Linear Mappings"
+  year: 2025
+  number: "U.S. Patent 12,511,571"
+  status: "Granted"
+  authors: "A. Aspuru-Guzik, M. Krenn, J. Kottmann"
+  holder: alan
+  url: https://patents.google.com/patent/US20230040234A1
+- title: "Cationic Viologen Derivatives and Use Thereof in Redox Flow Batteries"
+  year: 2025
+  number: "US20250309306A1"
+  status: "Application"
+  authors: "A. Aguilar Granda, R.A. Batey, Y. Cao, T.R.S. Corlett, L. Fortier, H. Hao, L.J.K. Jorner, C.T. Ser, M. Skreta, A. Aspuru-Guzik"
+  holder: alan
+  url: https://patents.google.com/patent/US20250309306A1/en
+- title: "Indole-functionalized bisphosphoramidites, methods for the preparation thereof, and rhodium-ligand complex"
+  year: 2025
+  number: "EP4508056B1 · US20250257088A1"
+  status: "Granted in EP; pending in US"
+  authors: "S. Biswas, M.A. Brammer, H. Spinney, R.D.J. Froese, V. Bernales, R. Figueroa"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/US20250257088A1/en
+- title: "Alkoxylation processes using monocationic and dicationic cyclopentadienyl phosphorus catalysts"
+  year: 2025
+  number: "EP4638555A1"
+  status: "Pending in EP and US"
+  authors: "P.J. Waller, V. Bernales, D.S. Laitar, C.H. Cummins, M.E. Belowich"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/EP4638555A1/en
+- title: "Alkoxylation process using dipyridinium catalysts"
+  year: 2025
+  number: "WO2025049091A1"
+  status: "Pending in EP and CN"
+  authors: "P.J. Waller, M.E. Belowich, V. Bernales, C.H. Cummins, A. Raghuraman, D.K. Steelman, A.J. Kosanovich"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/WO2025049091A1/en
+- title: "Olefin polymerization activators"
+  year: 2025
+  number: "WO2025029545A1"
+  status: "Pending in EP, CN and KR"
+  authors: "T.D. Senecal, J. Klosin, V. Bernales, P.P. Fontaine, D.M. Pearson, J.E. Delorbe"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/WO2025029545A1/en
+- title: "Alkylene oxide polymerization using phosphonium catalysts"
+  year: 2024
+  number: "WO2024086488A1"
+  status: "Pending in EP and US"
+  authors: "P.J. Waller, A.-C. Bédard, S.V. Bernales Candia, A. Raghuraman, C.H. Cummins, M.E. Belowich"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/WO2024086488A1/en
+- title: "Phosphonium catalysts"
+  year: 2024
+  number: "WO2024086487A1"
+  status: "PCT application"
+  authors: "P.J. Waller, A.-C. Bédard, S.V. Bernales Candia, R. Maar, M.-A. Courtemanche, A. Raghuraman, C.H. Cummins, M.E. Belowich"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/WO2024086487A1/en
+- title: "Alkylene oxide polymerization using aluminum compounds and cyclic amidines"
+  year: 2023
+  number: "EP4097168B1 · US12637541B2"
+  status: "Granted in US, EP and CN"
+  authors: "A.-C. Bédard, M.E. Belowich, M.S. Rosen, S.V. Bernales Candia, D.A. Babb, C.H. Cummins, R.J. Keaton, M.M. Yonkey"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/US20230095201A1/en
+- title: "Quinone and hydroquinone-based flow battery"
+  year: 2022
+  number: "CA2925478C"
+  status: "Granted"
+  holder: alan
+  url: https://patents.google.com/patent/CA2925478C/en
+- title: "Alkylene oxide polymerization using aluminum compounds and phosphorus-nitrogen bases"
+  year: 2021
+  number: "US12600816B2 · WO2021154783A1"
+  status: "Granted in US, JP and CN"
+  authors: "A.-C. Bédard, M.E. Belowich, M.S. Rosen, S.V. Bernales Candia, D.A. Babb, C.H. Cummins, R.J. Keaton, M.M. Yonkey, P.J. Waller"
+  holder: varinia
+  assignee: "Dow Global Technologies LLC"
+  org: dow
+  url: https://patents.google.com/patent/WO2021154783A1/en
+- title: "Organic Light-Emitting Diode Materials"
+  year: 2018
+  number: "U.S. Patent 9,972,795"
+  status: "Granted"
+  authors: "A. Aspuru-Guzik, R. Gomez-Bombarelli, J. Aguilera-Iparraguirre, M. Baldo, T. Van Voorhis, T.D. Hirzel, M. Bahlke, D. McMahon, T.C. Wu"
+  holder: alan
+  url: https://patents.google.com/patent/US20170244049A1/en
+- title: "Quantum processor schedule control"
+  year: 2016
+  number: "WO2016011440A1"
+  status: "PCT application"
+  authors: "A. Aspuru-Guzik, S. Mandrà, G.G. Guerreschi"
+  holder: alan
+  url: https://patents.google.com/patent/WO2016011440A1/en
+- title: "Air-stable, high hole mobility thieno-thiophene derivatives"
+  year: 2009
+  number: "WO2009009790A1"
+  status: "PCT application"
+  authors: "A. Aspuru-Guzik, et al."
+  holder: alan
+  url: https://patents.google.com/patent/WO2009009790A1/en
