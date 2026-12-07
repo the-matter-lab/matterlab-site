@@ -5,6 +5,9 @@ band:
   - title: Agents for science
     anchor: agents-for-science
     image: /images/research/agents.webp
+  - title: AI & machine learning for chemistry
+    anchor: ai-for-discovery-and-self-driving-labs
+    image: /images/research/ai.webp
   - title: Drug discovery
     anchor: drug-discovery
     image: /images/research/drug-discovery.webp
@@ -31,6 +34,16 @@ band:
 One central research direction of our group is **building intelligent, accessible scientific agents that accelerate scientific discovery**. We explore how large language models, tool-augmented reasoning, and modular agentic architectures can be combined to create systems that understand scientific intent and orchestrate complex workflows. Our work aims to enable researchers to leverage state-of-the-art methods in fields such as chemistry, physics, and materials science.
 
 ###### [More about Agents for Science](/basic-content-page/agents-for-science) [To learn more about El Agente](https://elagente.ca/)
+
+<a id="ai-for-discovery-and-self-driving-labs"></a>
+
+# AI & Machine Learning for Chemistry
+
+![AI and machine learning for chemistry](/images/research/ai.webp)
+
+We develop machine-learning methods that represent molecules and materials, predict their properties and propose new ones. The group introduced automatic chemical design from a continuous representation of molecules, and SELFIES, a molecular string in which every string is a valid molecule. We build optimizers that search chemical space, such as Gryffin for Bayesian optimization and genetic algorithms guided by neural networks. Current work includes generative models for molecules and crystals, from language models that build molecules in three dimensions to flow matching for organic crystal structure prediction, machine-learned interatomic potentials, and statistical inference of chemical reaction networks. These methods run inside our self-driving laboratories and El Agente.
+
+###### [More about AI & Machine Learning for Chemistry](/basic-content-page/ai-for-discovery-and-self-driving-labs)
 
 <a id="drug-discovery"></a>
 
@@ -81,7 +94,3 @@ In our quantum subgroup within the Matter Lab, we focus on advancing both NISQ a
 Our Self-driving Lab subgroup explores a wide range of topics, including AI-driven optimization techniques, autonomous robotics systems for performing experiments, and automated characterization methods for data analysis. A growing area of research is the application of computer vision in creating visually-aware robotic systems capable of conducting complex chemical and materials science experiments autonomously.
 
 ###### [Self-Driving Labs](/basic-content-page/self-driving-lab)
-
-More topics
-
-###### [AI and Machine Learning for Chemistry](/basic-content-page/ai-for-discovery-and-self-driving-labs)
