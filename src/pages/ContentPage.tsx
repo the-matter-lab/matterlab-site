@@ -21,12 +21,13 @@ export default function ContentPage() {
       <PageHero title={page.title} subtitle={page.subtitle} image={page.image} buttons={page.buttons} accent={area?.color} />
       {page.band?.length ? <ResearchBand items={page.band} /> : null}
       <section className="section light content-section">
-        <div className="container narrow">
-          <Markdown html={page.html} />
-        </div>
-        {slug === 'open-software-data' && (
+        {slug === 'open-software-data' ? (
           <div className="container">
-            <SoftwareCatalog />
+            <SoftwareCatalog introHtml={page.html} />
+          </div>
+        ) : (
+          <div className="container narrow">
+            <Markdown html={page.html} />
           </div>
         )}
       </section>

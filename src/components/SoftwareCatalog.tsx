@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { software } from '../content';
+import Markdown from './Markdown';
 
 const COLORS: Record<string, string> = {
   agents: '#9FD3B8',
@@ -116,11 +117,12 @@ function Datasets() {
 }
 
 /** Featured tools, then one card grid per area. */
-function Catalogue() {
+function Catalogue({ introHtml }: { introHtml?: string }) {
   const featured = all.filter((it) => it.featured);
   return (
     <>
       <Spotlight />
+      {introHtml?.trim() && <Markdown html={introHtml} className="sw-intro" />}
       <Stats />
       <section className="sw-section">
         <h2 className="display sw-heading">Featured</h2>
@@ -163,10 +165,10 @@ function Catalogue() {
   );
 }
 
-export default function SoftwareCatalog() {
+export default function SoftwareCatalog({ introHtml }: { introHtml?: string }) {
   return (
     <div className="sw">
-      <Catalogue />
+      <Catalogue introHtml={introHtml} />
     </div>
   );
 }
