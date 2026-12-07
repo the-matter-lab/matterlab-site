@@ -1580,7 +1580,7 @@ button {
   .pub-media .area-disc img { width: 100% !important; height: 100% !important; }
 }
 
-/* The banner of featured news (News page and home page): image and text side by side, slides change every 8 s */
+/* The banner of featured news (News page and home page): image and text side by side, slides change every 5 s */
 .featured-news { margin: 0 0 36px; }
 .featured-slide { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0; background: var(--white); color: var(--text-dark); border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.45); min-height: 300px; animation: featured-in 0.6s ease; }
 /* contain, not cover: a featured image is often a flyer with text to its edges, so it is shown whole; any spare room is dark green */
