@@ -41,7 +41,7 @@ Among other recognitions, Varinia was named a 2024 Trailblazer in Chemistry by [
 
 Varinia mentors students and researchers from computer science, chemistry, engineering and physics, and brings students from Latin America to train in the Matter Lab in AI for science.
 
-## In the media
+## Interviews and press
 
 -   [**While Scientists Sleep, the Machine Keeps Researching: Are We Approaching the Age of Autonomous Scientific Discovery? (in Arabic)**](https://www.aljazeera.net/tech/2026/11/16/%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D9%8A%D9%86%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A2%D9%84%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB)  
     Nisreen Bakarra, *Al Jazeera*, 16 November 2026
