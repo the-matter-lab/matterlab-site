@@ -862,6 +862,32 @@ button {
 .pubs-section {
   padding-top: 0;
 }
+.pub-scopes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.scope {
+  min-height: 46px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 2px solid var(--dark-green);
+  background: var(--white);
+  color: var(--dark-green);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.scope:hover {
+  background: var(--light-gray, #f0f0ec);
+}
+.scope.on {
+  background: var(--dark-green);
+  color: var(--white);
+}
 .pub-filters {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 200px;

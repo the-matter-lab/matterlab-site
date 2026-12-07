@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { home, areas, areaById, pages, publications, news, site } from '../content';
+import { home, areas, areaById, pages, labPublications, news, site } from '../content';
 import SmartLink from '../components/SmartLink';
 import PublicationItem from '../components/PublicationItem';
 import NewsCard from '../components/NewsCard';
@@ -20,7 +20,7 @@ export default function Home() {
     const t = window.setInterval(() => setPhoto((p) => (p + 1) % photos.length), 6000);
     return () => window.clearInterval(t);
   }, [photos.length]);
-  const latestPubs = publications.slice(0, home.latestPublications);
+  const latestPubs = labPublications.slice(0, home.latestPublications);
   const latestNews = news.filter((n) => !n.featured).slice(0, home.latestNews);
 
   return (
@@ -97,7 +97,7 @@ export default function Home() {
           <div className="section-head">
             <h2 className="display section-title dark">Recent publications</h2>
             <Link to="/publications" className="btn btn-dark">
-              All {publications.length} publications
+              All {labPublications.length} publications
             </Link>
           </div>
           <ul className="pub-list">
