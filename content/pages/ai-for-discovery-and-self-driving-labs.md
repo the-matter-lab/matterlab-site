@@ -1,17 +1,26 @@
 ---
-title: AI for Discovery and Self-Driving Labs
+title: AI & Machine Learning for Chemistry
+# papers: titles exactly as in content/publications.yaml, shown as cards under the text
+papers:
+  - "Can Language Models Build Molecules in Three Dimensions?"
+  - "Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching"
+  - "Grand Canonical Generators"
+  - "How Molecular Generative Models Organize Molecular Identity"
+  - "Self-Referencing Embedded Strings (SELFIES): A 100% robust molecular string representation"
+  - "Automatic chemical design using a data-driven continuous representation of molecules"
+  - "Inverse molecular design using machine learning: Generative models for matter engineering"
 ---
 
-![](/images/pages/figure-1688e3.png)
+![AI and machine learning for chemistry](/images/research/ai.webp)
 
-In our research group we aim to reduce the time and money required to discover a new functional material or optimize a known one by a factor of ten, namely from ran estimated ten million dollars and ten years of development to one million dollars and one year. We suggest that the solution for this challenge is the development of self-driving laboratories.
+We develop machine-learning methods that represent molecules and materials, predict their properties and propose new ones. The aim is to shorten the path from a target property to a molecule or material that can be made and tested.
 
-Self-driving laboratories combine artificial intelligence with automated robotic platforms for the autonomous discovery of new materials. The Aspuru-Guzik group sees in these laboratories the potential to increase the rate of experimentation and scientific discovery, which will eventually change the way we do science. The concept of interconnected autonomous robotic platforms with specific tools to tune materials properties allows accessing the realm of novel fabrication strategies.
+**Representing molecules.** A model can only learn what its representation can express. The group introduced automatic chemical design from a continuous representation of molecules, in which a neural network maps molecules to points in a space where optimization is possible. We then introduced SELFIES, a molecular string in which every string is a valid molecule, and Group SELFIES, which builds molecules from chemically meaningful fragments.
 
-Creating a fully autonomous self-driving lab is a multidisciplinary task that combines a diverse set of research fields. Machine learning and modeling methods are used for predicting materials properties and suggesting new experiments. While robotics, computer vision, and automated characterization methods are used to perform the experiments and analyzing the results. A key element for designing autonomous laboratories consists of closing the loop between experiments and computational modeling by bridging these independent technologies into a single platform.
+**Generating and optimizing.** We build methods that search chemical space for molecules with chosen properties: genetic algorithms guided by deep neural networks, the STONED algorithm for fast exploration without training, and Gryffin, a Bayesian optimizer for categorical variables informed by physical intuition. Current work includes generative models for molecules and crystals, language models that build molecules in three dimensions, flow matching for organic crystal structure prediction, and grand canonical generators.
 
-The Self-driving lab subgroup explores a diverse range of fields, including Artificial intelligence and optimization methods for controlling and designing experiments. Robotics systems for performing these experiments, and automatic characterization methods for analyzing the results.
+**Learning physics and chemistry from data.** We train machine-learned interatomic potentials and study foundational potentials for molecules and materials, and we use statistical inference to recover chemical reaction networks from measurements.
 
-A novel research direction is the use of computer vision for the creation of visually-aware robotic systems that can carry out chemical and materials science experiments.
+These methods run inside our [self-driving laboratories](/basic-content-page/self-driving-lab) and [El Agente](https://elagente.ca/), where a model's proposal is made and measured.
 
-###### [PUBLICATION LIST](/publications)
+###### [PUBLICATION LIST](/publications?area=ai-for-discovery-and-self-driving-labs)

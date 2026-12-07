@@ -4,7 +4,7 @@ import type { Page } from '../content';
 export default function ResearchBand({ items }: { items: NonNullable<Page['band']> }) {
   return (
     <nav className="rband" aria-label="Research areas">
-      <div className="container rband-row">
+      <div className="container rband-row" style={{ ['--n' as string]: items.length }}>
         {items.map((it) => (
           <a key={it.anchor} href={`#${it.anchor}`} className="rband-item">
             <img src={it.image} alt="" loading="lazy" />
