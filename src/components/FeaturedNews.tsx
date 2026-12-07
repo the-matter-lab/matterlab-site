@@ -10,7 +10,7 @@ export default function FeaturedNews() {
   const n = featuredNews.length;
   useEffect(() => {
     if (n < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const t = window.setInterval(() => setI((k) => (k + 1) % n), 8000);
+    const t = window.setInterval(() => setI((k) => (k + 1) % n), 5000);
     return () => window.clearInterval(t);
   }, [n]);
   if (!n) return null;
