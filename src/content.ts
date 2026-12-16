@@ -109,11 +109,13 @@ export const publications = publicationsData as Publication[];
 
 // Who a paper belongs to, for the three buttons of the Publications page.
 // Alán: every paper that names him (a paper with no author list is his: the list began as his).
-// Varinia: every paper that names her. Matter Lab: Alán's from 2018 and Varinia's from 2025.
+// Varinia: every paper that names her. Matter Lab: Alán's from 2018 and Varinia's from 2025, the
+// years each came to Toronto, minus anything done at another institution (see `org` below).
 export const isAlan = (p: Publication) => !p.authors || /Aspuru/.test(p.authors);
 export const isVarinia = (p: Publication) => !!p.authors && /Bernales/.test(p.authors);
-// Work done at Dow (org: dow) is Varinia's own and never counts as the Matter Lab's.
-export const isLab = (p: Publication) => p.org !== 'dow' && ((isAlan(p) && p.year >= 2018) || (isVarinia(p) && p.year >= 2025));
+// A paper carries `org` when the work was done somewhere other than Toronto (org: dow, org: harvard).
+// It stays under its author's own button and never counts as the Matter Lab's, whatever its year.
+export const isLab = (p: Publication) => !p.org && ((isAlan(p) && p.year >= 2018) || (isVarinia(p) && p.year >= 2025));
 export const labPublications = publications.filter(isLab);
 
 export interface Patent {
@@ -132,10 +134,10 @@ export const patents = (patentsData as Patent[]).map((p) => ({
   pub: { title: p.title, year: p.year, venue: [p.number, p.assignee, p.status].filter(Boolean).join(' · '), authors: p.authors, url: p.url } as Publication,
   alan: p.holder !== 'varinia',
   varinia: p.holder !== 'alan',
-  dow: p.org === 'dow',
+  elsewhere: !!p.org,
 }));
 export const patentIn = (scope: string, p: (typeof patents)[number]) =>
-  scope === 'alan' ? p.alan : scope === 'varinia' ? p.varinia : !p.dow && ((p.alan && p.pub.year >= 2018) || (p.varinia && p.pub.year >= 2025));
+  scope === 'alan' ? p.alan : scope === 'varinia' ? p.varinia : !p.elsewhere && ((p.alan && p.pub.year >= 2018) || (p.varinia && p.pub.year >= 2025));
 export const areas = areasData as ResearchArea[];
 export const areaById = Object.fromEntries(areas.map((a) => [a.id, a])) as Record<string, ResearchArea>;
 export const areaByPage = Object.fromEntries(areas.map((a) => [a.page, a])) as Record<string, ResearchArea>;

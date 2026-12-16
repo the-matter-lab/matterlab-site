@@ -1,7 +1,7 @@
 # Patents, newest first. Shown on the Publications page under each of the three buttons:
 #   holder: alan or varinia (whose patent it is; both if both are inventors)
 #   The Matter Lab button shows Alán's from 2018 and Varinia's from 2025, as for papers,
-#   never one marked org: dow (Varinia's patents belong to Dow).
+#   never one marked org: (work done at another institution; Varinia's Dow patents belong to Dow).
 # Fields: title, year, number, authors, holder, status, url. Only public, published numbers go here.
 
 - title: "Alkoxylation processes using phosphonium catalysts"
