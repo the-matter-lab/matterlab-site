@@ -11,6 +11,42 @@
 #
 # To add a paper, copy an existing entry to the top of the list and edit it.
 
+- title: "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Aspuru-Guzik, V. Bernales"
+  area: agents-for-science
+  url: https://arxiv.org/abs/2612.21331
+- title: "El Agente Creativo: The Many Ways an Idea Begins"
+  year: 2026
+  venue: "arXiv"
+  authors: "Z. Zhang, J.F. Gonthier, K. Nakaji, A. Zook, A. Aspuru-Guzik, V. Bernales"
+  area: agents-for-science
+  url: https://arxiv.org/abs/2612.21016
+- title: "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation"
+  year: 2026
+  venue: "arXiv"
+  authors: "K. Nakaji, A. Zook, J.F. Gonthier, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2612.13434
+- title: "Self-Driving Laboratories for Liquid Electrolyte Discovery: From Diffusion-Conductivity Correlations to Autonomous Formulation"
+  year: 2026
+  venue: "ChemRxiv"
+  authors: "M. Karbak, S. Matsuda, Y. Cao, H. Petersen, R. Feng, H. Job, J. Xiao, A. Aspuru-Guzik, W. Wang, Y. Liang"
+  area: self-driving-labs
+  url: https://doi.org/10.26434/chemrxiv.15013441/v1
+- title: "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery"
+  year: 2026
+  venue: "arXiv"
+  authors: "G. Zhang, X. Huang, H. He, J. Yee, T. Lv, S. Yang, H. Hao, S. Raj, B. Cao, Z. Zhang, B. Hoex, D.M. Segura, G. Gibberd, H. Zhou, M. Hart, Q. Sun, S. Tang, W. Zhang, Y. Song, Y. Cao, Y. Wang, Y. Zeng, Q. Li, T. Shi, K. Hippalgaonkar, T. Bednarz, A. van den Hengel, J. Wang, C.P. Gomes, T. Buonassisi, G. Ceder, P. Torr, J.Y. Jiang, V. Bernales, D. Gong, Z. Ren, A. Aspuru-Guzik, I. Foster, P. Schwaller, T. Xie"
+  area: agents-for-science
+  url: https://arxiv.org/abs/2612.09490
+- title: "Thinking Needs Forgetting: A Quantum Language Model Cannot Afford To"
+  year: 2026
+  venue: "arXiv"
+  authors: "Z. Zhang, V. Bernales, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2612.03170
 - title: "Bright emitters, light computations: Screening TADF and INVEST emitters by excited-state extended general tight binding"
   year: 2026
   venue: "ChemRxiv"
@@ -319,10 +355,10 @@
   url: https://doi.org/10.1016/j.chempr.2025.102921
 - title: "El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents"
   year: 2026
-  venue: "arXiv"
+  venue: "Chemical Science"
   authors: "J. Bai, A. Aldossary, T. Swanick, M. Müller, Y. Kang, C. Choi, N. Yoshikawa, Z. Zhang, J.W. Lee, T.W. Ko, A. Yin, M. Ghazi Vakili, C. Crebolder, V. Bernales, A. Aspuru-Guzik"
   area: agents-for-science
-  url: https://arxiv.org/abs/2602.17902v2
+  url: https://doi.org/10.1039/d6sc06851k
 - title: "El Agente Sólido: A New Age(nt) for Solid State Simulations"
   year: 2026
   venue: "arXiv"
@@ -331,10 +367,10 @@
   url: https://arxiv.org/abs/2602.17886
 - title: "El Agente Estructural: An Artificially Intelligent Molecular Editor"
   year: 2026
-  venue: "Angewandte Chemie International Edition (accepted)"
+  venue: "Angewandte Chemie International Edition"
   authors: "C. Choi, Y. Zou, M. Müller, H. Hao, Y. Kang, J.B. Pérez-Sánchez, I. Gustin, H. Xu, A. Wang, M. Ghazi Vakili, C. Crebolder, A. Aspuru-Guzik, V. Bernales"
   area: agents-for-science
-  url: https://arxiv.org/abs/2602.04849
+  url: https://doi.org/10.1002/anie.8919170
 - title: "Accelerating Catalytic Advancements through the Precision of High-Throughput Experiments & Calculations"
   year: 2026
   venue: "Digital Discovery"
@@ -410,6 +446,102 @@
   venue: "AI4X 2026 (oral)"
   authors: "J. Bai, A. Aldossary, T. Swanick, M. Müller, Y. Kang, Z. Zhang, J.W. Lee, T.W. Ko, V. Bernales, A. Aspuru-Guzik"
   area: agents-for-science
+- title: "Evaluating global optimization and generative methods for low-energy and diverse conformer generation"
+  year: 2026
+  venue: "Digital Discovery"
+  authors: "S. An, S. Kim, J. Ko, J. Noh, Z. Allahyari, A.R. Oganov, A. Aspuru-Guzik, C.J. Pickard, Y. Jung"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://doi.org/10.1039/d6dd00136j
+- title: "De novo molecular generation with optical property preconditioning at the token level"
+  year: 2026
+  venue: "arXiv"
+  authors: "H. Huang, M.G. Lastre, H.S. Park, J.A. Campos-Gonzalez-Angulo, X. Liu, A. Aspuru-Guzik"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2606.08221
+- title: "MōLe-Λ: Learning the Coupled-Cluster Response State for Energies, Gradients, and Properties"
+  year: 2026
+  venue: "arXiv"
+  authors: "A. Burger, L. Thiede, A. Aldossary, J.A. Campos-Gonzalez-Angulo, A. Zook, J.F. Gonthier, A. Aspuru-Guzik"
+  area: electronic-structure-methods
+  url: https://arxiv.org/abs/2605.29622
+- title: "Adsorption Hysteresis Under Control: Tuning Host-Guest Interactions via a Generative Model"
+  year: 2026
+  venue: "ACS Nano"
+  authors: "J.L. Prelesnik, F. Formalik, S. Corapi, S. Pablo-García, A. Aspuru-Guzik, R.Q. Snurr, J.I. Siepmann"
+  area: energy-and-functional-materials
+  url: https://doi.org/10.1021/acsnano.5c21643
+- title: "RAISE: a self-driving laboratory for interfacial property formulation discovery"
+  year: 2026
+  venue: "Digital Discovery"
+  authors: "M. Nazeri, S. Mei, J. Watchorn, A. Zhang, E. Ng, T. Wen, A. Mandal, K. Golovin, A. Aspuru-Guzik, F. Gu"
+  area: self-driving-labs
+  url: https://doi.org/10.1039/d5dd00531k
+- title: "An end-to-end framework for reactivity in heterogeneous catalysis"
+  year: 2026
+  venue: "Nature Chemical Engineering"
+  authors: "S. Morandi, O. Loveday, T. Renningholtz, S. Pablo-García, R.A. Vargas-Hernández, R.R. Seemakurthi, P. Sanz Berman, R. García-Muelas, A. Aspuru-Guzik, N. López"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://doi.org/10.1038/s44286-026-00361-8
+- title: "Auger Spectroscopy via Generative Quantum Eigensolver: A Quantum Approach to Molecular Core-Hole States"
+  year: 2026
+  venue: "arXiv"
+  authors: "K. Keithley, S. Yamamoto, R. Kemmoku, I. Hamamura, K. Nakaji, S. Kanno, T. Kobayashi, Q. Gao, S. Uno, K. Oshio, N. Watanabe, T. Sato, N. Yamamoto, S. Minami, Y. Suzuki, Y. Nakamura, J.A. Campos-Gonzalez-Angulo, M. Ghazi Vakili, A. Aspuru-Guzik"
+  area: quantum-computing
+  url: https://arxiv.org/abs/2603.12859
+- title: "Discovery of tunable and soluble organic emitters for solid-state lasers with machine learning"
+  year: 2026
+  venue: "Nature Communications"
+  authors: "H.S. Park, M. Mazaheri, C. Choi, H. Hao, D. Avagliano, E. Isbrandt, B.S.B. Karunathilaka, C. Adachi, A. Aspuru-Guzik"
+  area: energy-and-functional-materials
+  url: https://doi.org/10.1038/s41467-026-69233-2
+- title: "MATTERIX: toward a digital twin for robotics-assisted chemistry laboratory automation"
+  year: 2026
+  venue: "arXiv"
+  authors: "K. Darvish, A. Sohal, A. Mandal, H. Fakhruldeen, N. Radulov, Z. Zhou, S. Veeramani, J. Choi, S. Han, B. Zhang, J. Chae, A. Wright, Y. Wang, H. Darvish, Y. Zhao, G. Tom, H. Hao, M. Bogdanovic, A. Aspuru-Guzik, F. Shkurti, A. Garg"
+  area: self-driving-labs
+  url: https://arxiv.org/abs/2601.13232
+- title: "TreeWriter: AI-Assisted Hierarchical Planning and Writing for Long-Form Documents"
+  year: 2026
+  venue: "arXiv"
+  authors: "Z. Zhang, F. Du, X. Liu, P. Chen, O. Huang, R. Ye, M. Liut, A. Aspuru-Guzik"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2601.12740
+- title: "Discrete Feynman-Kac Correctors"
+  year: 2026
+  venue: "arXiv"
+  authors: "M. Hasan, V. Ohanesian, A. Gazizov, Y. Bengio, A. Aspuru-Guzik, R. Bondesan, M. Skreta, K. Neklyudov"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://arxiv.org/abs/2601.10403
+- title: "Bayesian Optimized Electrosynthesis of Azobenzenes in a Self-Optimizing Flow Reactor"
+  year: 2026
+  venue: "ChemRxiv"
+  authors: "A.H.J. Lohmann, T. Kerackian, A. Burger, J. Pickenbrock, D. Nater, S.X. Leong, A. Aspuru-Guzik, S.R. Waldvogel"
+  area: self-driving-labs
+  url: https://doi.org/10.26434/chemrxiv-2026-8rd5c
+- title: "Context-aware computer vision for chemical reaction state detection"
+  year: 2026
+  venue: "Digital Discovery"
+  authors: "J. Ren, A. Mandal, R. El-khawaldeh, S.X. Leong, J. Hein, A. Aspuru-Guzik, L. Nalpantidis, K. Darvish"
+  area: self-driving-labs
+  url: https://doi.org/10.1039/d5dd00346f
+- title: "SynTwins: a retrosynthesis-guided framework for synthesizable molecular analogue design"
+  year: 2026
+  venue: "Chemical Science"
+  authors: "S. Chen, G. Nam, A. Aspuru-Guzik, Y. Jung"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://doi.org/10.1039/d5sc05225d
+- title: "Methane photolysis to clean hydrogen and carbon nanotubes"
+  year: 2026
+  venue: "Energy & Environmental Science"
+  authors: "A. Gouda, J.M. Restrepo-Flórez, A. Mohan, O.A.T. Dias, A. Wang, C.J. Viasus Perez, J. Ye, T. Slocombe, V.K. Tomer, J. Shen, N.T. Nguyen, N. Kherani, M. Hmadeh, A. Aspuru-Guzik"
+  area: energy-and-functional-materials
+  url: https://doi.org/10.1039/d5ee02120k
+- title: "Grammar-driven SMILES standardization with TokenSMILES"
+  year: 2026
+  venue: "Chemical Science"
+  authors: "L.A. Gonzalez-Ortiz, L. Noriega, F. Ortiz-Chi, G. Vidales-Ayala, E. Soberanis-Cáceres, A. Meneses-Viveros, A. Aspuru-Guzik, G. Merino"
+  area: ai-for-discovery-and-self-driving-labs
+  url: https://doi.org/10.1039/d5sc05004a
 - title: "Computer Vision for High-Throughput Materials Synthesis: A Tutorial for Experimentalists"
   year: 2025
   venue: "Digital Discovery"
