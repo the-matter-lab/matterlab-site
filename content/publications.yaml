@@ -2,7 +2,8 @@
 #
 # Fields (only title + year are required):
 #   title, year, venue, authors, url, scholar, image, citation (Markdown)
-#   org: dow marks Varinia's Dow work: under her button only, never under Matter Lab
+#   org: the institution where the work was done, when it was not Toronto (dow, harvard).
+#        Such a paper shows under its author's own button only, never under Matter Lab.
 #   area: one of the ids in content/research-areas.yaml
 #   badge: optional; a badge from public/images/badges/ to show instead of the area's own,
 #          or a list of two badges. Normally not needed: the area gives the badge.
@@ -1727,6 +1728,7 @@
   citation: J. Noh, J. Kim, H. S. Stein, B. Sanchez-Lengeling, J. M. Gregoire, A. Aspuru-Guzik and Y. Jung, *Inverse Design of Solid-State Materials via a Continuous Representation*, Matter **1**, 1−15, (2019)
 - title: Computational Discovery of Organic LED Materials
   year: 2019
+  org: harvard
   venue: Royal Chemistry Society
   authors: Rafael Gómez-Bombarelli, and Alan Aspuru-Guzik
   area: energy-and-functional-materials
@@ -1821,6 +1823,7 @@
   citation: X. Wang, Z. Yao, S. Hwang, Y. Pan, H. Dong, M. Fu, N. Li, K. Sun, H. Gan, Y. Yao, A. Aspuru-Guzik, Q. Xu, and D. Su, *In Situ Electron Microscopy Investigation of Sodiation of Titanium Disulfide Nanoflakes*, ACS Nano **13**, 9421−9430, (2019)
 - title: Design rules for high mobility xanthene-based hole transport materials
   year: 2019
+  org: harvard
   venue: Chemical Science
   authors: Daniel P. Tabor, Valerie A. Chiykowski, Pascal Friederich, Yang Cao, David J. Dvorak, Curtis P. Berlinguette and Alán Aspuru-Guzik
   area: energy-and-functional-materials
@@ -1880,6 +1883,7 @@
   citation: "A. Jinich, B. Sanchez-Lengeling, H. Ren, J. E. Goldford, E. Noor, J. N. Sanders, D. Segrè and A. Aspuru-Guzik, *A thermodynamic atlas of carbon redox chemical space*, bioRxiv: 245811, (2019)"
 - title: "Mapping the frontiers of quinone stability in aqueous media: implications for organic aqueous redox flow batteries"
   year: 2019
+  org: harvard
   venue: Journal of Materials Chemistry A
   authors: Daniel P. Tabor, Rafael Gómez-Bombarelli, Liuchuan Tong, Roy G. Gordon, Michael J. Aziz and Alán Aspuru-Guzik
   area: energy-and-functional-materials
@@ -2042,6 +2046,7 @@
   citation: A. Jinich, A. Flamholz, H. Ren, S. Kim, B. Sanchez-Lengeling, C. A. R. Cotton, E. Noor, A. Aspuru-Guzik, and A. Bar-Even, *Quantum chemistry reveals thermodynamic principles of redox biochemistry*, PLoS Computational Biology **14**, e1006471, (2018)
 - title: "Chimera: Enabling Hierarchy Based Multi-Objective Optimization for Self-Driving Laboratories"
   year: 2018
+  org: harvard
   venue: Chemical Science
   authors: Florian Häse, Loïc M. Roch, and Alán Aspuru-Guzik
   area: self-driving-labs
@@ -2137,6 +2142,7 @@
   citation: "N. P. D. Sawaya, D. Rappoport, D. Tabor, and A. Aspuru-Guzik, *Excitonics: A Set of Gates for Molecular Exciton Processing and Signaling*, Nano Letters. 12, 6410, (2018)"
 - title: Automatic differentiation in quantum chemistry with an application to fully variational Hartree-Fock
   year: 2018
+  org: harvard
   venue: ACS Central Science
   authors: Teresa Tamayo-Mendoza, Christoph Kreisbeck, Roland Lindh, and Alan Aspuru-Guzik
   area: electronic-structure-methods
@@ -2249,6 +2255,7 @@
   citation: P. Pagano, Qi Guo, F. Häse, H. Ye, K. Wickersham, A. Aspuru-Guzik, D. T. Major, L. Gakhar, A. Kohen, and C. M. Cheatum, *Oscillatory Active-site Motions Correlate with Kinetic Isotope Effects in Enzymes*, Submitted, (2018)
 - title: "The Oxidation of Rubrene Revisited: Unexpected Intramolecular Rearrangement"
   year: 2018
+  org: harvard
   venue: Journal of Materials Chemistry C
   authors: Jack T. Ly, Steven A. Lopez, Janice B. Lin, Jae Joon Kim, Hyunbok Lee, Edmund K. Burnett, Lei Zhang, Alán Aspuru-Guzik, K. N. Houk, and Alejandro L. Briseno
   area: electronic-structure-methods
