@@ -126,7 +126,7 @@ Put files in `public/images/<folder>/` and reference them as `/images/<folder>/<
 
 One-time setup:
 
-1. Push this repo to GitHub (for example `aspuru-guzik-group/matterlab-site`).
+1. Push this repo to GitHub (for example `the-matter-lab/matterlab-site`).
 2. Repo **Settings → Pages → Source: GitHub Actions**.
    The site is then live at `https://<org>.github.io/<repo>/` (the build sets `BASE_PATH=/<repo>/` automatically).
 3. Repo **Settings → Pages → Custom domain:** `www.matter.toronto.edu`, then enable **Enforce HTTPS**.
