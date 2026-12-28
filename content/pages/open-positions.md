@@ -27,13 +27,19 @@ Department of Computer Science
 
 See also: [Award Opportunities | University of Toronto | School of Graduate Studies](https://www.sgs.utoronto.ca/awards/)
 
-## Research Visitors and Internships:
+## Undergraduate Students:
 
-The Matter Lab typically hosts undergraduate students over the summer from a variety of programs. If you are a UofT student and are interested in summer research, please fill out the [Matter Lab Undergraduate Research Application Form](https://forms.gle/b5qoVJyuMDeqv3tt9). Some of the summer programs that our students have applied in the past are listed here:  
+The Matter Lab hosts undergraduate researchers during the summer and during the Fall/Winter terms. Every undergraduate joins the lab through one of the pathways below.
 
--   IVGS: [International Visiting Graduate Students – School of Graduate Studies](https://www.sgs.utoronto.ca/future-students/international/international-visiting-graduate-students/)
--   Mitacs Programs : [Research Opportunities for Students and Postdocs](https://www.mitacs.ca/program-types/students-post-docs/)
--   Research Opportunities Program @ UofT: [Chemistry](https://www.chemistry.utoronto.ca/undergraduate/current-students/research-opportunities), [Computer Science](https://www.artsci.utoronto.ca/current/academics/research-opportunities/research-opportunities-program)
--   USRA: [NSERC - Undergraduate Student Research Awards](https://www.nserc-crsng.gc.ca/students-etudiants/ug-pc/usra-brpc_eng.asp)
--   UTEA: [Find Funding | Faculty of Arts & Science](https://www.artsci.utoronto.ca/faculty-staff/research-supports-services/find-funding#u-of-t-excellence-award-undergrad)
--   Vector internship: [https://vectorinstitute.ai/programs/internships/](https://vectorinstitute.ai/programs/internships/)
+-   **Research Opportunities Program (ROP).** For-credit research for Arts & Science students, in the summer or in Fall/Winter. Projects are posted each year by the Faculty of Arts & Science: [Research Opportunities Program](https://www.artsci.utoronto.ca/current/experiential-learning/research-opportunities/research-opportunities-program)
+-   **Research courses in Chemistry or Computer Science.** For-credit research projects. You enrol in the course, and the undergraduate office or the department helps with the application: [CHM499: Introduction to Research in Chemistry](https://www.chemistry.utoronto.ca/undergraduate/current-students/research-opportunities/chm499-intro-research-chemistry), [CSC494H1](https://artsci.calendar.utoronto.ca/course/csc494h1)
+-   **Co-op and work-study.** Paid placements. They are not offered year-round, so plan ahead: [Work-Study Positions, Department of Chemistry](https://www.chemistry.utoronto.ca/employment-opportunities/work-study-positions), [Engineering PEY Co-op](https://engineeringcareers.utoronto.ca/about-pey-co-op/pey-co-op-overview/)
+-   **Student research trainee.** For students who meet the University's eligibility criteria. The lab confirms eligibility before a position is offered.
+-   **Vector Institute internship.** In person or remote; apply through the Vector portal: [Vector Applied AI Internships](https://vectorinstitute.ai/research-talent/students/applied-ai-internships/)
+-   **Chemistry students only:** summer research in the Department of Chemistry: [Undergraduate Summer Research](https://www.chemistry.utoronto.ca/undergraduate/current-students/research-opportunities/summer-research)
+
+To tell us you're interested, fill in the [Matter Lab Undergraduate Research Application Form](https://forms.gle/b5qoVJyuMDeqv3tt9).
+
+## Research Visitors:
+
+Visiting graduate students can apply through [International Visiting Graduate Students – School of Graduate Studies](https://www.sgs.utoronto.ca/future-students/international/international-visiting-graduate-students/).
